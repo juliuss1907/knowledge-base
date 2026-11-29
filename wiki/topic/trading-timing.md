@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: trading-timing
 auto_generated: true
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 # Topic: trading-timing
 
 Auto-generated index of all content with topic `trading-timing`.
 
-Last updated: 2026-11-28 21:02:15
+Last updated: 2026-11-29 21:01:02
 
 ---
 
@@ -24,7 +24,3 @@ Last updated: 2026-11-28 21:02:15
 ## Sources (1)
 
 - [[src_the-next-generation-of-trading-wont]] — main: #economic, sub: [#opinion]
-
-## Related topics
-
-No related topics by shared files.

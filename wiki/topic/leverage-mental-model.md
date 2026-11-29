@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: leverage-mental-model
 auto_generated: true
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 # Topic: leverage-mental-model
 
 Auto-generated index of all content with topic `leverage-mental-model`.
 
-Last updated: 2026-11-28 21:02:15
+Last updated: 2026-11-29 21:01:02
 
 ---
 
@@ -25,7 +25,3 @@ Last updated: 2026-11-28 21:02:15
 ## Sources (1)
 
 - [[src_leverage]] — main: #productivity, sub: [#psychology, #tools]
-
-## Related topics
-
-No related topics by shared files.

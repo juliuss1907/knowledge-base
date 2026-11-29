@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: labels-identity-perception
 auto_generated: true
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 # Topic: labels-identity-perception
 
 Auto-generated index of all content with topic `labels-identity-perception`.
 
-Last updated: 2026-11-28 21:02:15
+Last updated: 2026-11-29 21:01:02
 
 ---
 
@@ -24,7 +24,3 @@ Last updated: 2026-11-28 21:02:15
 ## Sources (1)
 
 - [[src_living-beyond-the-labels]] — main: #productivity, sub: [#psychology, #opinion]
-
-## Related topics
-
-No related topics by shared files.

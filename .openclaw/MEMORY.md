@@ -3313,3 +3313,11 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 - Orphans deleted: 0
 - Errors: 0
 - Invalid tags flagged: 0
+
+## 2026-11-29 21:01:16 +07:00 — Indexed
+- Scanned: 649 concepts + 234 sources = 883 total
+- Tags indexed: 24 (9 main-tags + 18 active sub-tags; overlapping taxonomy tags counted once)
+- Topics indexed: 285
+- Orphans deleted: 0
+- Errors: 0
+- Invalid tags flagged: 0

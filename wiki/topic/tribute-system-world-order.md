@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: tribute-system-world-order
 auto_generated: true
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 # Topic: tribute-system-world-order
 
 Auto-generated index of all content with topic `tribute-system-world-order`.
 
-Last updated: 2026-11-28 21:02:15
+Last updated: 2026-11-29 21:01:02
 
 ---
 
@@ -24,7 +24,3 @@ Last updated: 2026-11-28 21:02:15
 ## Sources (1)
 
 - [[src_tribute-system-new-world-order]] — main: #politic, sub: [#geopolitics, #opinion]
-
-## Related topics
-
-No related topics by shared files.

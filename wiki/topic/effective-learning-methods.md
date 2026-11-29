@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: effective-learning-methods
 auto_generated: true
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 # Topic: effective-learning-methods
 
 Auto-generated index of all content with topic `effective-learning-methods`.
 
-Last updated: 2026-11-28 21:02:15
+Last updated: 2026-11-29 21:01:02
 
 ---
 
@@ -26,7 +26,3 @@ Last updated: 2026-11-28 21:02:15
 ## Sources (1)
 
 - [[src_how-to-remember-everything-you-read-dan-koe]] — main: #productivity, sub: [#tutorial, #psychology]
-
-## Related topics
-
-No related topics by shared files.

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: activation-energy-mental-model
 auto_generated: true
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 # Topic: activation-energy-mental-model
 
 Auto-generated index of all content with topic `activation-energy-mental-model`.
 
-Last updated: 2026-11-28 21:02:15
+Last updated: 2026-11-29 21:01:02
 
 ---
 
@@ -24,7 +24,3 @@ Last updated: 2026-11-28 21:02:15
 ## Sources (1)
 
 - [[src_activation-energy]] — main: #productivity, sub: [#psychology, #automation]
-
-## Related topics
-
-No related topics by shared files.

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: self-driving-products
 auto_generated: true
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 # Topic: self-driving-products
 
 Auto-generated index of all content with topic `self-driving-products`.
 
-Last updated: 2026-11-28 21:02:15
+Last updated: 2026-11-29 21:01:02
 
 ---
 
@@ -22,7 +22,3 @@ Last updated: 2026-11-28 21:02:15
 ## Sources (1)
 
 - [[src_posthog]] — main: #tech, sub: [#tools, #automation]
-
-## Related topics
-
-No related topics by shared files.

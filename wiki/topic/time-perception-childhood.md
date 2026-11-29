@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: time-perception-childhood
 auto_generated: true
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 # Topic: time-perception-childhood
 
 Auto-generated index of all content with topic `time-perception-childhood`.
 
-Last updated: 2026-11-28 21:02:15
+Last updated: 2026-11-29 21:01:02
 
 ---
 
@@ -25,7 +25,3 @@ Last updated: 2026-11-28 21:02:15
 ## Sources (1)
 
 - [[src_why-time-felt-slower-when-we-were-kids]] — main: #health, sub: [#psychology, #research, #tutorial]
-
-## Related topics
-
-No related topics by shared files.

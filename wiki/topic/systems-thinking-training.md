@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: systems-thinking-training
 auto_generated: true
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 # Topic: systems-thinking-training
 
 Auto-generated index of all content with topic `systems-thinking-training`.
 
-Last updated: 2026-11-28 21:02:15
+Last updated: 2026-11-29 21:01:02
 
 ---
 
@@ -26,7 +26,3 @@ Last updated: 2026-11-28 21:02:15
 ## Sources (1)
 
 - [[src_markus-systems-thinking-roadmap]] — main: #productivity, sub: [#tutorial, #opinion]
-
-## Related topics
-
-No related topics by shared files.

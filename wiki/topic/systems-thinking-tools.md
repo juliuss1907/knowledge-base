@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: systems-thinking-tools
 auto_generated: true
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 # Topic: systems-thinking-tools
 
 Auto-generated index of all content with topic `systems-thinking-tools`.
 
-Last updated: 2026-11-28 21:02:15
+Last updated: 2026-11-29 21:01:02
 
 ---
 
@@ -26,7 +26,3 @@ Last updated: 2026-11-28 21:02:15
 ## Sources (1)
 
 - [[src_systems-thinking-tools-deepdive]] — main: #productivity, sub: [#tools, #research, #tutorial]
-
-## Related topics
-
-No related topics by shared files.

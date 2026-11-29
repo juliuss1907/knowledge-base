@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: vectors-fundamentals
 auto_generated: true
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 # Topic: vectors-fundamentals
 
 Auto-generated index of all content with topic `vectors-fundamentals`.
 
-Last updated: 2026-11-28 21:02:15
+Last updated: 2026-11-29 21:01:02
 
 ---
 
@@ -25,7 +25,3 @@ Last updated: 2026-11-28 21:02:15
 ## Sources (1)
 
 - [[src_vectors-what-even-are-they-3b1b]] — main: #ai, sub: [#tutorial, #research, #coding]
-
-## Related topics
-
-No related topics by shared files.

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-lab-business-model
 auto_generated: true
-last_updated: 2026-11-28
+last_updated: 2026-11-29
 ---
 
 # Topic: ai-lab-business-model
 
 Auto-generated index of all content with topic `ai-lab-business-model`.
 
-Last updated: 2026-11-28 21:02:15
+Last updated: 2026-11-29 21:01:02
 
 ---
 
@@ -22,7 +22,3 @@ Last updated: 2026-11-28 21:02:15
 ## Sources (1)
 
 - [[src_how-ai-labs-eventually-make-money]] — main: #ai, sub: [#research, #strategy]
-
-## Related topics
-
-No related topics by shared files.

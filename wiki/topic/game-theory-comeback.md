@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `game-theory-comeback`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -26,3 +26,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_how-to-come-back-from-anything-game-theory]] — main: #productivity, sub: [#strategy, #psychology, #research]
+
+## Related topics
+
+Topics that share concepts/sources with `game-theory-comeback`:
+No topics share files with `game-theory-comeback` yet.

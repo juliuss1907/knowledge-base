@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `pareto-principle-priorities`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -22,3 +22,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_you-need-a-mindset-shift-on-priorities]] — main: #productivity, sub: [#psychology, #opinion]
+
+## Related topics
+
+Topics that share concepts/sources with `pareto-principle-priorities`:
+No topics share files with `pareto-principle-priorities` yet.

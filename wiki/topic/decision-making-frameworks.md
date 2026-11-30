@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `decision-making-frameworks`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -22,3 +22,11 @@ Last updated: 2026-11-30 21:00:51
 - [[optionality-principle]] — main: #productivity, sub: [#psychology, #strategy]
 - [[small-bets-strategy]] — main: #productivity, sub: [#psychology]
 - [[type-1-vs-type-2-decisions]] — main: #productivity, sub: [#psychology]
+
+## Sources (0)
+
+
+## Related topics
+
+Topics that share concepts/sources with `decision-making-frameworks`:
+No topics share files with `decision-making-frameworks` yet.

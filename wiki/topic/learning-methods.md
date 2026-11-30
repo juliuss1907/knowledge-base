@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `learning-methods`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -19,3 +19,11 @@ Last updated: 2026-11-30 21:00:51
 
 - [[retrieval-practice]] — main: #productivity, sub: [#psychology, #research]
 - [[spacing-effect]] — main: #productivity, sub: [#psychology, #research]
+
+## Sources (0)
+
+
+## Related topics
+
+Topics that share concepts/sources with `learning-methods`:
+No topics share files with `learning-methods` yet.

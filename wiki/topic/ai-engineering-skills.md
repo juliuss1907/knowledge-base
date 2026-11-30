@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `ai-engineering-skills`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -25,3 +25,8 @@ Last updated: 2026-11-30 21:00:51
 - [[src_ai-eng-skills-map-se-fundamentals]] — main: #ai, sub: [#coding, #research]
 - [[src_ai-engineering-skills-map]] — main: #ai, sub: [#coding, #vibecode]
 - [[src_ai-skills-map-building-deploying-ai-apps]] — main: #ai, sub: [#coding, #research]
+
+## Related topics
+
+Topics that share concepts/sources with `ai-engineering-skills`:
+No topics share files with `ai-engineering-skills` yet.

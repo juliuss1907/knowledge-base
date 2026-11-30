@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `claude-power-user-system`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -23,3 +23,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_claude-best-practices-power-user-guide]] — main: #ai, sub: [#tools, #tutorial]
+
+## Related topics
+
+Topics that share concepts/sources with `claude-power-user-system`:
+No topics share files with `claude-power-user-system` yet.

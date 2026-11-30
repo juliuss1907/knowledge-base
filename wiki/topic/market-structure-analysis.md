@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `market-structure-analysis`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -28,3 +28,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_how-the-market-warns-you-before-the-crash]] — main: #economic, sub: [#research, #tools, #opinion]
+
+## Related topics
+
+Topics that share concepts/sources with `market-structure-analysis`:
+No topics share files with `market-structure-analysis` yet.

@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `creative-process`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -19,3 +19,11 @@ Last updated: 2026-11-30 21:00:51
 
 - [[creative-overwhelm]] — main: #productivity, sub: [#psychology]
 - [[separation-of-creation-and-judgment]] — main: #productivity, sub: [#psychology]
+
+## Sources (0)
+
+
+## Related topics
+
+Topics that share concepts/sources with `creative-process`:
+No topics share files with `creative-process` yet.

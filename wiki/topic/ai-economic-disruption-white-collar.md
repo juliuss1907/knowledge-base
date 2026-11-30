@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `ai-economic-disruption-white-collar`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -23,3 +23,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_ai-will-destroy-world-economy]] — main: #ai, sub: [#news, #opinion]
+
+## Related topics
+
+Topics that share concepts/sources with `ai-economic-disruption-white-collar`:
+No topics share files with `ai-economic-disruption-white-collar` yet.

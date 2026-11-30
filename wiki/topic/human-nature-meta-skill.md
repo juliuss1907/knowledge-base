@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `human-nature-meta-skill`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -23,3 +23,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_most-profitable-skill-human-nature-dan-koe]] — main: #productivity, sub: [#psychology, #opinion]
+
+## Related topics
+
+Topics that share concepts/sources with `human-nature-meta-skill`:
+No topics share files with `human-nature-meta-skill` yet.

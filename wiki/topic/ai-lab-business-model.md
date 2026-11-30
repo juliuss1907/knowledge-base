@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `ai-lab-business-model`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -22,3 +22,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_how-ai-labs-eventually-make-money]] — main: #ai, sub: [#research, #strategy]
+
+## Related topics
+
+Topics that share concepts/sources with `ai-lab-business-model`:
+No topics share files with `ai-lab-business-model` yet.

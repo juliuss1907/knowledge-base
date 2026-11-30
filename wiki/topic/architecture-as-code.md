@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `architecture-as-code`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -22,3 +22,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_archify]] — main: #tech, sub: [#tools, #coding, #automation]
+
+## Related topics
+
+Topics that share concepts/sources with `architecture-as-code`:
+No topics share files with `architecture-as-code` yet.

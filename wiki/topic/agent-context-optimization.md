@@ -11,10 +11,18 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `agent-context-optimization`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
 ## Concepts (1)
 
 - [[progressive-disclosure]] — main: #ai, sub: [#tools, #automation]
+
+## Sources (0)
+
+
+## Related topics
+
+Topics that share concepts/sources with `agent-context-optimization`:
+No topics share files with `agent-context-optimization` yet.

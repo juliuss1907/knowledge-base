@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `personal-excellence-mindset`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -26,3 +26,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_ill-make-you-believe-you-can-achieve]] — main: #productivity, sub: [#psychology, #opinion]
+
+## Related topics
+
+Topics that share concepts/sources with `personal-excellence-mindset`:
+No topics share files with `personal-excellence-mindset` yet.

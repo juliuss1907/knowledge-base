@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `independent-investment-research`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -23,3 +23,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_an-all-too-common-investment-story]] — main: #investment, sub: [#opinion, #psychology]
+
+## Related topics
+
+Topics that share concepts/sources with `independent-investment-research`:
+No topics share files with `independent-investment-research` yet.

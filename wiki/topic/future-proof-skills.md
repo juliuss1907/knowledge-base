@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `future-proof-skills`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -23,3 +23,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_youre-trained-for-world-that-no-longer-exists]] — main: #ai, sub: [#opinion, #tutorial, #coding]
+
+## Related topics
+
+Topics that share concepts/sources with `future-proof-skills`:
+No topics share files with `future-proof-skills` yet.

@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `metacognition`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -22,3 +22,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_thinking-about-thinking-metacognition]] — main: #productivity, sub: [#psychology]
+
+## Related topics
+
+Topics that share concepts/sources with `metacognition`:
+No topics share files with `metacognition` yet.

@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `strategic-thinking`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -23,3 +23,8 @@ Last updated: 2026-11-30 21:00:51
 
 - [[src_strategy-vs-tactics-dan-koe]] — main: #productivity, sub: [#strategy, #psychology]
 - [[src_the-art-of-strategic-thinking]] — main: #productivity, sub: [#strategy, #psychology]
+
+## Related topics
+
+Topics that share concepts/sources with `strategic-thinking`:
+No topics share files with `strategic-thinking` yet.

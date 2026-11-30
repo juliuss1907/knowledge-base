@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `math-mafia-olympiad-founders`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -24,3 +24,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_why-the-math-mafia-is-doing-well-jesse-zhang]] — main: #tech, sub: [#opinion, #psychology]
+
+## Related topics
+
+Topics that share concepts/sources with `math-mafia-olympiad-founders`:
+No topics share files with `math-mafia-olympiad-founders` yet.

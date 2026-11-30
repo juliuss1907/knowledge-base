@@ -11,10 +11,18 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `cognitive-biases-learning`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
 ## Concepts (1)
 
 - [[fluency-illusion]] — main: #productivity, sub: [#psychology]
+
+## Sources (0)
+
+
+## Related topics
+
+Topics that share concepts/sources with `cognitive-biases-learning`:
+No topics share files with `cognitive-biases-learning` yet.

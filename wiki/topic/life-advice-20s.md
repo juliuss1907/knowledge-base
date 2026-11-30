@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `life-advice-20s`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -25,3 +25,8 @@ Last updated: 2026-11-30 21:00:51
 
 - [[src_if-i-had-to-start-over-at-20-heres-what-id-do]] — main: #productivity, sub: [#psychology, #opinion]
 - [[src_im-57-if-youre-in-your-20s-please-watch-this]] — main: #productivity, sub: [#psychology, #opinion]
+
+## Related topics
+
+Topics that share concepts/sources with `life-advice-20s`:
+No topics share files with `life-advice-20s` yet.

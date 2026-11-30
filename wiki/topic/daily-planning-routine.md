@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `daily-planning-routine`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -24,3 +24,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_daily-planning-routine-creativity-productivity]] — main: #productivity, sub: [#tutorial, #psychology, #strategy]
+
+## Related topics
+
+Topics that share concepts/sources with `daily-planning-routine`:
+No topics share files with `daily-planning-routine` yet.

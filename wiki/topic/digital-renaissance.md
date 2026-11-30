@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `digital-renaissance`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -25,3 +25,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_we-are-in-the-middle-of-the-digital-renaissance]] — main: #productivity, sub: [#opinion, #psychology]
+
+## Related topics
+
+Topics that share concepts/sources with `digital-renaissance`:
+No topics share files with `digital-renaissance` yet.

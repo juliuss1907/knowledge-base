@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `procrastination-nervous-system`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -22,3 +22,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_why-you-never-start-its-not-about-motivation]] — main: #health, sub: [#psychology, #research]
+
+## Related topics
+
+Topics that share concepts/sources with `procrastination-nervous-system`:
+No topics share files with `procrastination-nervous-system` yet.

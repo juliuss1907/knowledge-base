@@ -11,10 +11,18 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `pareto-principle`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
 ## Concepts (1)
 
 - [[pareto-principle]] — main: #productivity, sub: [#psychology, #system]
+
+## Sources (0)
+
+
+## Related topics
+
+Topics that share concepts/sources with `pareto-principle`:
+No topics share files with `pareto-principle` yet.

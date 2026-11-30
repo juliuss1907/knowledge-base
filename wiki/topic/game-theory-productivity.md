@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `game-theory-productivity`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -24,3 +24,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_max-results-minimum-effort-game-theory]] — main: #productivity, sub: [#strategy, #opinion]
+
+## Related topics
+
+Topics that share concepts/sources with `game-theory-productivity`:
+No topics share files with `game-theory-productivity` yet.

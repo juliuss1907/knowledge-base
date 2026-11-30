@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `career-advice-ai-age`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -26,3 +26,8 @@ Last updated: 2026-11-30 21:00:51
 
 - [[src_2026-advice]] — main: #productivity, sub: [#opinion, #psychology, #automation]
 - [[src_career-advice-age-of-ai-phil-chen]] — main: #productivity, sub: [#ai, #opinion]
+
+## Related topics
+
+Topics that share concepts/sources with `career-advice-ai-age`:
+No topics share files with `career-advice-ai-age` yet.

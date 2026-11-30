@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `counterinsurgency-warfare`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -24,3 +24,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_counterinsurgency-fighting-back]] — main: #politic, sub: [#research, #hack]
+
+## Related topics
+
+Topics that share concepts/sources with `counterinsurgency-warfare`:
+No topics share files with `counterinsurgency-warfare` yet.

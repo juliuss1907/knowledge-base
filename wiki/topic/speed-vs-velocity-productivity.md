@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `speed-vs-velocity-productivity`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -23,3 +23,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_speed-velocity]] — main: #productivity, sub: [#automation, #tutorial]
+
+## Related topics
+
+Topics that share concepts/sources with `speed-vs-velocity-productivity`:
+No topics share files with `speed-vs-velocity-productivity` yet.

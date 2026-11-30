@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `brain-health`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -19,3 +19,11 @@ Last updated: 2026-11-30 21:00:51
 
 - [[brain-rot]] — main: #health, sub: [#psychology, #research]
 - [[cognitive-load-theory]] — main: #health, sub: [#psychology, #research]
+
+## Sources (0)
+
+
+## Related topics
+
+Topics that share concepts/sources with `brain-health`:
+No topics share files with `brain-health` yet.

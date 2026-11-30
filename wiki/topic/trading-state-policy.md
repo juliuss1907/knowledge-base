@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `trading-state-policy`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -23,3 +23,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_setup-is-not-an-edge]] — main: #economic, sub: [#opinion, #research]
+
+## Related topics
+
+Topics that share concepts/sources with `trading-state-policy`:
+No topics share files with `trading-state-policy` yet.

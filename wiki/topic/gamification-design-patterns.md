@@ -11,7 +11,7 @@ last_updated: 2026-11-30
 
 Auto-generated index of all content with topic `gamification-design-patterns`.
 
-Last updated: 2026-11-30 21:00:51
+Last updated: 2026-11-30 21:01:55
 
 ---
 
@@ -25,3 +25,8 @@ Last updated: 2026-11-30 21:00:51
 ## Sources (1)
 
 - [[src_gamification-app-truth]] — main: #tech, sub: [#tools, #psychology, #research]
+
+## Related topics
+
+Topics that share concepts/sources with `gamification-design-patterns`:
+No topics share files with `gamification-design-patterns` yet.

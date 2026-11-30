@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: three-levels-of-thinking
 auto_generated: true
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 ---
 
 # Topic: three-levels-of-thinking
 
 Auto-generated index of all content with topic `three-levels-of-thinking`.
 
-Last updated: 2026-11-29 21:01:02
+Last updated: 2026-11-30 21:00:51
 
 ---
 

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-engineering
 auto_generated: true
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 ---
 
 # Topic: ai-engineering
 
 Auto-generated index of all content with topic `ai-engineering`.
 
-Last updated: 2026-11-29 21:01:02
+Last updated: 2026-11-30 21:00:51
 
 ---
 
@@ -19,6 +19,3 @@ Last updated: 2026-11-29 21:01:02
 
 - [[alignment-engineering]] — main: #ai, sub: [#system, #research]
 - [[loop-native-factory]] — main: #ai, sub: [#vibecode, #system]
-
-## Sources (0)
-

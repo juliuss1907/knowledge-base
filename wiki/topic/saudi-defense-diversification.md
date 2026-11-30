@@ -4,20 +4,17 @@ scope: topic
 parent: "[[topic]]"
 topic: saudi-defense-diversification
 auto_generated: true
-last_updated: 2026-11-29
+last_updated: 2026-11-30
 ---
 
 # Topic: saudi-defense-diversification
 
 Auto-generated index of all content with topic `saudi-defense-diversification`.
 
-Last updated: 2026-11-29 21:01:02
+Last updated: 2026-11-30 21:00:51
 
 ---
 
 ## Concepts (1)
 
 - [[saudi-pakistan-defense-agreement]] — main: #politic, sub: [#news, #opinion]
-
-## Sources (0)
-

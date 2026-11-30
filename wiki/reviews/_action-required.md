@@ -10,7 +10,7 @@
 
 **Last updated (Output 2026-11-19 23:00):** Thêm báo cáo Output: 4 WARNING; 5 tệp ngày 11-07 được kiểm tra chi tiết. Số chờ bên dưới cần đối soát: trước lượt này ghi 53 nhưng mục Pending Reports có 60 tiêu đề, một mục thiếu trạng thái.
 
-**Last updated:** 2026-11-29 23:16 +0700 — Thêm báo cáo Format: 394 WARNING; các mục chờ cũ có trạng thái không nhất quán cần đối soát riêng.
+**Last updated:** 2026-11-30 23:16 +0700 — Thêm báo cáo Format: 394 WARNING; các mục chờ cũ có trạng thái không nhất quán cần đối soát riêng.
 
 **Last updated:** 2026-11-06
 
@@ -162,7 +162,7 @@
 
 **Lần duyệt gần nhất:** 2 đợt — (1) 2026-09-17 08:57: 7 báo cáo (09-14→09-16). (2) 2026-10-02: 3 báo cáo 10-01 (Output/Format/Hygiene). Cả hai đều là **duyệt để xử lý**, không phải xác nhận đã sửa. Lưu ý: 3 báo cáo 10-01 đã được Fix Agent **áp dụng** 10-02 10:52 — xem cột Action.
 
-**Pending reports awaiting review:** 10 theo bảng trạng thái; các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+**Pending reports awaiting review:** 11 theo bảng trạng thái; các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
 
 **Last updated (Hygiene 2026-11-29 23:31 +0700):** Thêm báo cáo Hygiene: 8 nhóm (4 ERROR, 4 WARNING); 313 phát hiện máy chưa gộp. Các nhóm tiếp tục từ báo cáo 11-28 đang chờ duyệt.
 
@@ -195,6 +195,7 @@
 
 | Status | Date | Type | Issues | Action |
 |---|---|---|---|---|
+| 🔍 PENDING | 11-30 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-30_format-report.md](2026-11-30_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
 | 🔍 PENDING | 11-29 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-11-29_hygiene-report.md): giữ dữ liệu, xử lý tiến trình tạo trước. |
 | 🔍 PENDING | 11-29 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-29_format-report.md](2026-11-29_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
 | 🔍 PENDING | 11-28 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-11-28_hygiene-report.md): xem artifact Format ngoài whitelist; giữ dữ liệu và xử lý tiến trình tạo trước. |
@@ -427,6 +428,14 @@
 | ✅ APPLIED | 08-22 | Format | 392W | Applied 2026-08-24 — forward-ref only, archived; `archive/2026-08/` |
 | ✅ APPLIED | 08-22 | Hygiene | 2 (1E+1W) | Applied inline by Connor 08-23; report archived by Fix Agent 2026-08-24 — `archive/2026-08/` |
 ## Pending Reports
+
+### 🔍 Format Validation — 2026-11-30
+
+- **Báo cáo:** [wiki/reviews/2026-11-30_format-report.md](2026-11-30_format-report.md)
+- **Tóm tắt:** 1.202 tệp; 0 ERROR, 394 WARNING, 0 INFO. Gồm 375 mục liên kết đơn và 19 nhóm.
+- **So với 11-29:** đầu ra trùng từng byte; 267 đích riêng trong mục đơn không đổi. Git ghi nhận sửa tag/topic và thêm 3 tệp raw.
+- **Hành động:** xem báo cáo và xác minh từng đích trước khi phê duyệt xử lý. Không coi 0 ERROR là chứng nhận đầy đủ; script có giới hạn được nêu trong báo cáo.
+- **Trạng thái:** PENDING.
 
 ### 🔍 Hygiene Inspection — 2026-11-29
 

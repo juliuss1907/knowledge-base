@@ -1318,6 +1318,12 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 - **Source:** YouTube / AI Engineer
 - **Status:** unprocessed
 
+## 2026-11-30 — Ingested
+- **Raw:** raw/articles/2026-11-30_building-reliable-ai-agents-gemini-neon-4.md
+- **URL:** https://docs.google.com/document/d/1hf0lKt1NqZoJ8pdXcOgArjJULEgaFw5a/preview
+- **Source:** Google Docs
+- **Status:** unprocessed
+
 ## 2026-08-23 08:15:00 +07:00 — Compiled (batch 4 files, catch-up cho cron 08:00 miss)
 
 - **Raw:** raw/articles/2026-08-08_strategy-vs-tactics-dan-koe.md

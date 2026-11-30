@@ -5,7 +5,7 @@ scope: videos
 parent: "[[raw]]"
 auto_generated: false
 items_managed_by: ingest-agent
-last_updated: 2026-11-26
+last_updated: 2026-11-30
 ---
 
 # Posts Index
@@ -20,12 +20,13 @@ Video content from YouTube and other platforms.
 
 ## Stats
 
-- Total: 14 files
-- By status: 10 processed, 4 unprocessed
-- By date: 2 this week, 3 this month
-- Last updated: 2026-11-26
+- Total: 15 files
+- By status: 10 processed, 5 unprocessed
+- By date: 3 this week, 4 this month
+- Last updated: 2026-11-30
 
 ## Items
+- [[2026-11-29_true-cost-of-ai-coding]] — The True Cost of AI Coding — Scott Tolinski, Syntax (unprocessed)
 - [[2026-11-25_how-21-people-built-100m-agent-company]] — How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp (unprocessed)
 - [[2026-11-14_all-code-is-slop-except-mine]] — All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI by AI Engineer (unprocessed)
 - [[2026-11-14_ultimate-guide-rule-files-ai-coding]] — The Ultimate Guide to Rule Files for AI-Assisted Coding by Alex (Grit AI Studio) (unprocessed)

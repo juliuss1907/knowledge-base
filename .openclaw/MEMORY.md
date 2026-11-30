@@ -1324,6 +1324,12 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 - **Source:** Google Docs
 - **Status:** unprocessed
 
+## 2026-11-30 — Ingested
+- **Raw:** raw/videos/2026-11-29_true-cost-of-ai-coding.md
+- **URL:** https://youtu.be/6zJIyE-Wy_8
+- **Source:** YouTube / AI Engineer
+- **Status:** unprocessed
+
 ## 2026-08-23 08:15:00 +07:00 — Compiled (batch 4 files, catch-up cho cron 08:00 miss)
 
 - **Raw:** raw/articles/2026-08-08_strategy-vs-tactics-dan-koe.md

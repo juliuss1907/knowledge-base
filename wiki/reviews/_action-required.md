@@ -162,7 +162,9 @@
 
 **Lần duyệt gần nhất:** 2 đợt — (1) 2026-09-17 08:57: 7 báo cáo (09-14→09-16). (2) 2026-10-02: 3 báo cáo 10-01 (Output/Format/Hygiene). Cả hai đều là **duyệt để xử lý**, không phải xác nhận đã sửa. Lưu ý: 3 báo cáo 10-01 đã được Fix Agent **áp dụng** 10-02 10:52 — xem cột Action.
 
-**Pending reports awaiting review:** 11 theo bảng trạng thái; các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+**Pending reports awaiting review:** 12 theo bảng trạng thái; các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+
+**Last updated (Hygiene 2026-11-30 23:31 +0700):** Thêm báo cáo Hygiene: 8 nhóm (4 ERROR, 4 WARNING); 313 phát hiện máy chưa gộp. Các nhóm tiếp tục từ báo cáo 11-29 đang chờ duyệt.
 
 **Last updated (Hygiene 2026-11-29 23:31 +0700):** Thêm báo cáo Hygiene: 8 nhóm (4 ERROR, 4 WARNING); 313 phát hiện máy chưa gộp. Các nhóm tiếp tục từ báo cáo 11-28 đang chờ duyệt.
 
@@ -195,6 +197,7 @@
 
 | Status | Date | Type | Issues | Action |
 |---|---|---|---|---|
+| 🔍 PENDING | 11-30 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-11-30_hygiene-report.md): giữ dữ liệu, xử lý tiến trình tạo trước. |
 | 🔍 PENDING | 11-30 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-30_format-report.md](2026-11-30_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
 | 🔍 PENDING | 11-29 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-11-29_hygiene-report.md): giữ dữ liệu, xử lý tiến trình tạo trước. |
 | 🔍 PENDING | 11-29 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-29_format-report.md](2026-11-29_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
@@ -428,6 +431,10 @@
 | ✅ APPLIED | 08-22 | Format | 392W | Applied 2026-08-24 — forward-ref only, archived; `archive/2026-08/` |
 | ✅ APPLIED | 08-22 | Hygiene | 2 (1E+1W) | Applied inline by Connor 08-23; report archived by Fix Agent 2026-08-24 — `archive/2026-08/` |
 ## Pending Reports
+ 
+### 🔍 Hygiene Inspection — 2026-11-30
+
+**Status:** pending. **8 nhóm:** 4 ERROR, 4 WARNING. Bộ quét ghi 313 phát hiện máy chưa gộp; các nhóm tiếp tục từ báo cáo 11-29. Giữ dữ liệu, xử lý tiến trình tạo trước. [Báo cáo](2026-11-30_hygiene-report.md).
 
 ### 🔍 Format Validation — 2026-11-30
 

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: seed-vs-machine-architecture
 auto_generated: true
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Topic: seed-vs-machine-architecture
 
 Auto-generated index of all content with topic `seed-vs-machine-architecture`.
 
-Last updated: 2026-11-30 21:01:55
+Last updated: 2026-12-01 21:00:00
 
 ---
 
@@ -24,5 +24,4 @@ Last updated: 2026-11-30 21:01:55
 
 ## Related topics
 
-Topics that share concepts/sources with `seed-vs-machine-architecture`:
 No topics share files with `seed-vs-machine-architecture` yet.

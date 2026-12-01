@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-future-skills
 auto_generated: true
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Topic: ai-future-skills
 
 Auto-generated index of all content with topic `ai-future-skills`.
 
-Last updated: 2026-11-30 21:01:55
+Last updated: 2026-12-01 21:00:00
 
 ---
 
@@ -27,5 +27,4 @@ Last updated: 2026-11-30 21:01:55
 
 ## Related topics
 
-Topics that share concepts/sources with `ai-future-skills`:
 No topics share files with `ai-future-skills` yet.

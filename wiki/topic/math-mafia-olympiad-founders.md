@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: math-mafia-olympiad-founders
 auto_generated: true
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Topic: math-mafia-olympiad-founders
 
 Auto-generated index of all content with topic `math-mafia-olympiad-founders`.
 
-Last updated: 2026-11-30 21:01:55
+Last updated: 2026-12-01 21:00:00
 
 ---
 
@@ -27,5 +27,4 @@ Last updated: 2026-11-30 21:01:55
 
 ## Related topics
 
-Topics that share concepts/sources with `math-mafia-olympiad-founders`:
 No topics share files with `math-mafia-olympiad-founders` yet.

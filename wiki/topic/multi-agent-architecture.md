@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: multi-agent-architecture
 auto_generated: true
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Topic: multi-agent-architecture
 
 Auto-generated index of all content with topic `multi-agent-architecture`.
 
-Last updated: 2026-11-30 21:01:55
+Last updated: 2026-12-01 21:00:00
 
 ---
 
@@ -25,5 +25,4 @@ Last updated: 2026-11-30 21:01:55
 
 ## Related topics
 
-Topics that share concepts/sources with `multi-agent-architecture`:
 No topics share files with `multi-agent-architecture` yet.

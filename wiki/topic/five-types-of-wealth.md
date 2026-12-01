@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: five-types-of-wealth
 auto_generated: true
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Topic: five-types-of-wealth
 
 Auto-generated index of all content with topic `five-types-of-wealth`.
 
-Last updated: 2026-11-30 21:01:55
+Last updated: 2026-12-01 21:00:00
 
 ---
 
@@ -26,5 +26,4 @@ Last updated: 2026-11-30 21:01:55
 
 ## Related topics
 
-Topics that share concepts/sources with `five-types-of-wealth`:
 No topics share files with `five-types-of-wealth` yet.

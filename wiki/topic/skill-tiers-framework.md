@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: skill-tiers-framework
 auto_generated: true
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Topic: skill-tiers-framework
 
 Auto-generated index of all content with topic `skill-tiers-framework`.
 
-Last updated: 2026-11-30 21:01:55
+Last updated: 2026-12-01 21:00:00
 
 ---
 
@@ -27,5 +27,4 @@ Last updated: 2026-11-30 21:01:55
 
 ## Related topics
 
-Topics that share concepts/sources with `skill-tiers-framework`:
 No topics share files with `skill-tiers-framework` yet.

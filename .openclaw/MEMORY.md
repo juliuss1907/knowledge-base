@@ -3364,3 +3364,11 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 - **Concepts:** [agentic-coding, ai-dependency]
 - **Tags applied:** main=#health, sub=[#psychology, #ai, #coding], topic=ai-coding-wellbeing
 - **Action:** updated 2 concept files
+
+## 2026-12-01 21:00:00 +07:00 — Indexed
+- Scanned: 649 concepts + 237 sources = 886 total
+- Tags indexed: 24 (9 main-tags + 20 sub-tags in taxonomy)
+- Topics indexed: 288
+- Orphans deleted: 0
+- Errors: 0
+- Invalid tags flagged: 0

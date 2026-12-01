@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-landing-page-discovery
 auto_generated: true
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Topic: ai-landing-page-discovery
 
 Auto-generated index of all content with topic `ai-landing-page-discovery`.
 
-Last updated: 2026-11-30 21:01:55
+Last updated: 2026-12-01 21:00:00
 
 ---
 
@@ -27,5 +27,4 @@ Last updated: 2026-11-30 21:01:55
 
 ## Related topics
 
-Topics that share concepts/sources with `ai-landing-page-discovery`:
 No topics share files with `ai-landing-page-discovery` yet.

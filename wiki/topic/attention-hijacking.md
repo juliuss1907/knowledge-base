@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: attention-hijacking
 auto_generated: true
-last_updated: 2026-11-30
+last_updated: 2026-12-01
 ---
 
 # Topic: attention-hijacking
 
 Auto-generated index of all content with topic `attention-hijacking`.
 
-Last updated: 2026-11-30 21:01:55
+Last updated: 2026-12-01 21:00:00
 
 ---
 
@@ -24,5 +24,4 @@ Last updated: 2026-11-30 21:01:55
 
 ## Related topics
 
-Topics that share concepts/sources with `attention-hijacking`:
 No topics share files with `attention-hijacking` yet.

@@ -4,8 +4,8 @@ status: draft
 main_tag: ai
 sub_tags: [coding, tools]
 topic: fable-finding-unknowns
-sources: ["[[src_field-guide-to-fable-finding-unknowns]]", "[[src_ai-engineering-skills-map]]", "[[src_unreasonable-effectiveness-of-html]]", "[[src_pstack-cursor-engineer-ships-code-with-ai]]", "[[src_all-code-is-slop-except-mine]]"]
-last_updated: 2026-10-03
+sources: ["[[src_field-guide-to-fable-finding-unknowns]]", "[[src_ai-engineering-skills-map]]", "[[src_unreasonable-effectiveness-of-html]]", "[[src_pstack-cursor-engineer-ships-code-with-ai]]", "[[src_all-code-is-slop-except-mine]]", "[[src_true-cost-of-ai-coding]]"]
+last_updated: 2026-12-01
 ---
 
 # Agentic Coding
@@ -30,6 +30,7 @@ Agentic Coding là kỹ năng lập trình với AI agent — không chỉ đơn
 - **Exploration thay cho jumping to plan:** nhiều hướng khác nhau được sinh ra và so sánh cạnh nhau trước khi chốt hướng, thay vì plan một phương án ngay — xem [[multi-file-artifact-workflow]]
 - Workflow chuyên biệt như Pstack kết hợp tìm hiểu codebase, thiết kế đa model, TDD, verification và giao PR để giảm việc agent phải tự suy đoán quy trình.
 - Khi tăng tự động hóa, chất lượng phụ thuộc vào guardrails có thể thực thi và verification artifacts hơn là chỉ tăng số lượng agent hoặc PR.
+- Tăng parallelism không mặc định tăng hiệu quả: nhiều agent cùng lúc có thể làm tăng context switching, decision fatigue và kéo người dùng vào vòng kiểm tra liên tục; cần giới hạn luồng theo khả năng review thực tế.
 
 ## Related concepts
 
@@ -49,5 +50,6 @@ Agentic Coding là kỹ năng lập trình với AI agent — không chỉ đơn
 - [[src_unreasonable-effectiveness-of-html]] — Thariq Shihipar, Anthropic (2026-05-20)
 - [[src_pstack-cursor-engineer-ships-code-with-ai]]
 - [[src_all-code-is-slop-except-mine]]
+- [[src_true-cost-of-ai-coding]]
 
 ## Notes

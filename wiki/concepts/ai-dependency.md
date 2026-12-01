@@ -6,7 +6,8 @@ sub_tags: [psychology, ai]
 topic: never-enough-culture
 sources:
   - "[[src_never-enough-ronacher]]"
-last_updated: 2026-07-23
+  - "[[src_true-cost-of-ai-coding]]"
+last_updated: 2026-12-01
 ---
 
 # AI Dependency
@@ -26,6 +27,7 @@ AI Dependency (Phụ thuộc AI) là tình trạng khi con người ngày càng 
 - AI dependency ảnh hưởng đến các lĩnh vực cá nhân nhất: hẹn hò, nuôi dạy con, sáng tạo, quyết định nghề nghiệp
 - Mất khả năng presence — không thể có mặt trong khoảnh khắc hiện tại khi luôn có agent chạy ngầm
 - Giải pháp: Những kẻ lập dị biết khi nào để cuộc trò chuyện không bị ghi âm, chơi với con không có agent chạy ngầm
+- Trong AI coding, dependence có thể biểu hiện thành việc liên tục prompt hoặc kiểm tra agent ngoài giờ nghỉ; variable rewards và áp lực năng suất làm việc dừng lại khó hơn, nên cần thiết kế habit và ranh giới sử dụng.
 
 ## Related concepts
 
@@ -38,5 +40,6 @@ AI Dependency (Phụ thuộc AI) là tình trạng khi con người ngày càng 
 ## Sources
 
 - [[src_never-enough-ronacher]]
+- [[src_true-cost-of-ai-coding]]
 
 ## Notes

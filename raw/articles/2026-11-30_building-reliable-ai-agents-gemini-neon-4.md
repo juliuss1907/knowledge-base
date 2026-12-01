@@ -4,7 +4,9 @@ title: Building Reliable AI Agents with Gemini Neon 4
 url: https://docs.google.com/document/d/1hf0lKt1NqZoJ8pdXcOgArjJULEgaFw5a/preview?pru=AAABok_igww*cCXbZM85gDVLVaaZ-shY-Q
 author: [unknown]
 date_ingested: 2026-11-30
-status: unprocessed
+status: processed
+compiled_at: 2026-12-01
+compiled_to: "[[src_building-reliable-ai-agents-gemini-neon-4]]"
 source: Google Docs
 ---
 

@@ -4,8 +4,8 @@ status: draft
 main_tag: ai
 sub_tags: [coding, automation, research]
 topic: deterministic-agent-guardrails
-sources: ["[[src_all-code-is-slop-except-mine]]"]
-last_updated: 2026-11-21
+sources: ["[[src_all-code-is-slop-except-mine]]", "[[src_building-reliable-ai-agents-gemini-neon-4]]"]
+last_updated: 2026-12-01
 ---
 
 # Deterministic Agent Guardrails
@@ -21,6 +21,7 @@ Deterministic agent guardrails là các ràng buộc thực thi được trong c
 - Hạn chế primitive khó dùng đúng giúp loại cả một lớp lỗi thay vì phát hiện muộn trong review.
 - Runtime và formal verification cung cấp evidence về hành vi, không chỉ niềm tin vào diff hoặc mô tả.
 - Verification mạnh là điều kiện để agent tự xử lý nhiều PR mà không làm tăng revert rate.
+- Guardrails production nên bao gồm validation schema, authorization server-side, budget thời gian/token/chi phí, allowlist cho tool và path, cùng confirmation và audit cho thao tác không thể đảo ngược.
 
 ## Related concepts
 
@@ -32,4 +33,4 @@ Deterministic agent guardrails là các ràng buộc thực thi được trong c
 ## Sources
 
 - [[src_all-code-is-slop-except-mine]]
-
+- [[src_building-reliable-ai-agents-gemini-neon-4]]

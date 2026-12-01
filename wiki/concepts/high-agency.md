@@ -7,7 +7,8 @@ topic: ai-future-skills
 sources:
   - "[[src_ai-future-skills]]"
   - "[[src_youre-trained-for-world-that-no-longer-exists]]"
-last_updated: 2026-07-01
+  - "[[src_execution-is-free-how-ambitious-are-you-jason-liu]]"
+last_updated: 2026-12-01
 ---
 
 # High Agency (Năng lực Chủ thể Cao)
@@ -29,6 +30,7 @@ High Agency là khả năng tự đặt mục tiêu và tìm cách đạt đư�
 - **Ba thành phần cốt lõi:** (1) Learn to hunt — xác định vấn đề, (2) Learn to solve — dùng AI cho technical side, dành năng lượng cho big-picture thinking, (3) Learn to earn — build solutions cho người khác để đổi lấy tiền
 - **Delusion requirement:** Để high-agency cần slightly delusional trong mắt người khác — failing hàng tháng/năm trong khi mọi người bảo bạn quit
 - **Không thể dạy trong trường:** Phải phát triển qua tự học, tự thử nghiệm, và tự phản chiếu — không thể truyền đạt theo cách thông thường
+- Trong môi trường execution rẻ, high agency thể hiện ở việc chọn vấn đề đáng làm, sở hữu output và dùng AI để quay lại các lĩnh vực liên ngành từng bị giới hạn bởi chi phí kỹ thuật.
 - **Liên quan đến chủ quyền:** Cá nhân chủ quyền (sovereign individual) là người có agency cao, tự đặt mục tiêu và giải quyết vấn đề của mình
 
 ## Related concepts
@@ -43,5 +45,6 @@ High Agency là khả năng tự đặt mục tiêu và tìm cách đạt đư�
 
 - [[src_ai-future-skills]]
 - [[src_youre-trained-for-world-that-no-longer-exists]]
+- [[src_execution-is-free-how-ambitious-are-you-jason-liu]]
 
 ## Notes

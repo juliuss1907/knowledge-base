@@ -7,7 +7,8 @@ topic: ai-token-workforce
 sources:
   - "[[src_you-just-hired-a-million-bad-employees-a16z]]"
   - "[[src_gemini-4-argon-explained-in-5min]]"
-last_updated: 2026-10-02
+  - "[[src_building-reliable-ai-agents-gemini-neon-4]]"
+last_updated: 2026-12-01
 ---
 
 # AI Evals
@@ -30,6 +31,7 @@ AI evals (evaluations) là hệ thống đo lường objective để xác địn
 - **Chất lượng eval cũng suy giảm:** Epoch phát hiện 23 task lỗi trong bộ benchmark đó; số liệu do lab tự báo cáo cần "healthy skepticism"
 - **Benchmark saturate nhanh hơn trước**, buộc refresh thường xuyên hơn → gánh nặng đánh giá tiến bộ thật chuyển sang người dùng
 - **Hệ quả chiến lược:** khoảng cách giữa model đang đua benchmark và model thực sự được dùng phải đo bằng adoption (harness + model adoption), xem [[model-vs-harness-adoption]]
+- Evals cho agent cần đo cả trajectory: tool có được chọn đúng, arguments và thứ tự gọi có đúng, side effect có bị lặp hay không, và hành vi có ổn định qua các lần chạy hay không.
 
 ## Related concepts
 
@@ -42,6 +44,6 @@ AI evals (evaluations) là hệ thống đo lường objective để xác địn
 
 - [[src_you-just-hired-a-million-bad-employees-a16z]]
 - [[src_gemini-4-argon-explained-in-5min]]
+- [[src_building-reliable-ai-agents-gemini-neon-4]]
 
 ## Notes
-

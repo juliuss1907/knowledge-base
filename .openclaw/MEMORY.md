@@ -3341,3 +3341,26 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 - Orphans deleted: 0
 - Errors: 0
 - Invalid tags flagged: 0
+## 2026-12-01 08:00:00 — Compiled
+
+- **Raw:** raw/articles/2026-11-30_building-reliable-ai-agents-gemini-neon-4.md
+- **Source note:** wiki/sources/src_building-reliable-ai-agents-gemini-neon-4.md
+- **Concepts:** [agent-harness, deterministic-agent-guardrails, ai-evals]
+- **Tags applied:** main=#ai, sub=[#system, #tools, #research], topic=reliable-ai-agents
+- **Action:** updated 3 concept files
+
+## 2026-12-01 08:00:00 — Compiled
+
+- **Raw:** raw/videos/2026-11-26_execution-is-free-how-ambitious-are-you-jason-liu.md
+- **Source note:** wiki/sources/src_execution-is-free-how-ambitious-are-you-jason-liu.md
+- **Concepts:** [high-agency, human-judgment-ai]
+- **Tags applied:** main=#ai, sub=[#coding, #opinion, #research], topic=ai-ambition-human-judgment
+- **Action:** updated 2 concept files
+
+## 2026-12-01 08:00:00 — Compiled
+
+- **Raw:** raw/videos/2026-11-29_true-cost-of-ai-coding.md
+- **Source note:** wiki/sources/src_true-cost-of-ai-coding.md
+- **Concepts:** [agentic-coding, ai-dependency]
+- **Tags applied:** main=#health, sub=[#psychology, #ai, #coding], topic=ai-coding-wellbeing
+- **Action:** updated 2 concept files

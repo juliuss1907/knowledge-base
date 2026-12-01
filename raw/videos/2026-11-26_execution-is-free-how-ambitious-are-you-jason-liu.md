@@ -5,7 +5,9 @@ url: https://youtu.be/bFcob2p6u3A
 author: Jason Liu
 date_published: 2026-11-26
 date_ingested: 2026-11-30
-status: unprocessed
+status: processed
+compiled_at: 2026-12-01
+compiled_to: "[[src_execution-is-free-how-ambitious-are-you-jason-liu]]"
 source: YouTube / AI Engineer
 ---
 
@@ -43,4 +45,3 @@ Timestamps:
 - 13:09 — Pursue the fields you gave up
 - 16:13 — Drums, 3D printing and chips
 - 17:43 — Inspire the next generation
-

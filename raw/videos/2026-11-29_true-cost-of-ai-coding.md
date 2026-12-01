@@ -5,7 +5,9 @@ url: https://youtu.be/6zJIyE-Wy_8
 author: Scott Tolinski
 date_published: 2026-11-29
 date_ingested: 2026-11-30
-status: unprocessed
+status: processed
+compiled_at: 2026-12-01
+compiled_to: "[[src_true-cost-of-ai-coding]]"
 source: YouTube / AI Engineer
 ---
 
@@ -36,4 +38,3 @@ Hey, what's up? My name is Scott Tolinski, co-host of Syntax. It was a great int
 - 19:30 — Reducing overload and stepping away
 - 21:21 — Phone agents and work boundaries
 - 23:33 — Q&A: status updates and context switching
-

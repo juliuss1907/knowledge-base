@@ -4,8 +4,8 @@ status: reviewed
 main_tag: ai
 sub_tags: [opinion, research]
 topic: ai-systems-thinking-augmentation
-sources: ["[[src_will-ai-replace-systems-thinking]]", "[[src_unreasonable-effectiveness-of-html]]", "[[src_what-becomes-valuable-when-intelligence-is-cheap]]"]
-last_updated: 2026-11-26
+sources: ["[[src_will-ai-replace-systems-thinking]]", "[[src_unreasonable-effectiveness-of-html]]", "[[src_what-becomes-valuable-when-intelligence-is-cheap]]", "[[src_execution-is-free-how-ambitious-are-you-jason-liu]]"]
+last_updated: 2026-12-01
 ---
 
 # Human Judgment AI
@@ -25,6 +25,7 @@ Human Judgment AI là khả năng con người duy trì vai trò quyết định
 - **Tương tác hai chiều giữ lại quyền quyết định:** slider, knob, editor throwaway cho phép điều chỉnh và xem hậu quả ngay, với nút export đưa thay đổi ngược lại thành prompt — xem [[throwaway-editing-interface]]
 - Theo dự báo của Houda Nait El Barj, nếu AI đảm nhận phần lớn chu trình tạo dịch vụ trong một số lĩnh vực, human judgment có thể chuyển sang đặt hướng, review, audit và chịu accountability cho reliability, security và alignment của output.
 - Agency không nhất thiết giảm khi ủy quyền cho AI; nó phụ thuộc vào việc con người chủ động xác định những quyết định nào vẫn thuộc về mình.
+- Khi model trở thành generator mạnh hơn, con người cần nâng năng lực discriminator: mô tả cụ thể điều tốt, phát hiện output chưa đạt và đưa judgment từ trải nghiệm ngoài công cụ AI vào vòng review.
 
 ## Related concepts
 
@@ -40,6 +41,7 @@ Human Judgment AI là khả năng con người duy trì vai trò quyết định
 - [[src_will-ai-replace-systems-thinking]]
 - [[src_unreasonable-effectiveness-of-html]] — Thariq Shihipar, Anthropic (2026-05-20)
 - [[src_what-becomes-valuable-when-intelligence-is-cheap]]
+- [[src_execution-is-free-how-ambitious-are-you-jason-liu]]
 
 ## Backlinks
 

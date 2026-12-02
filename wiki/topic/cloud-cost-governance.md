@@ -1,27 +1,28 @@
 ---
 type: index
 scope: topic
-parent: "[[topic]]"
+parent: [[topic]]
 topic: cloud-cost-governance
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Topic: cloud-cost-governance
 
 Auto-generated index of all content with topic `cloud-cost-governance`.
 
-Last updated: 2026-12-01 21:00:00
+Last updated: 2026-12-02 21:01:39
 
 ---
 
 ## Concepts (1)
 
-- [[cloud-cost-governance]] — main: #tech, sub: [#tools, #hack, #system]
+- [[cloud-cost-governance]] — Cloud Cost Governance (concept, main: #tech, sub: [#tools, #hack, #system])
 
 ## Sources (0)
 
+None.
 
 ## Related topics
 
-No topics share files with `cloud-cost-governance` yet.
+No related topics.

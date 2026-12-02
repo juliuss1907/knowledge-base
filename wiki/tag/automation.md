@@ -2,13 +2,19 @@
 type: index
 level: 3
 scope: tag
-parent: "[[tag]]"
+parent: [[tag]]
 tag: automation
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Tag: #automation
+
+Auto-generated index of all content tagged with `#automation`.
+
+Last updated: 2026-12-02 21:01:39
+
+---
 
 ## Parent
 
@@ -19,7 +25,7 @@ last_updated: 2026-12-01
 - Total files: 119
 - Sources: 28
 - Concepts: 91
-- Last updated: 2026-12-01
+- Last updated: 2026-12-02
 
 ## Files with this tag
 
@@ -145,6 +151,7 @@ last_updated: 2026-12-01
 
 ## Co-occurring tags
 
+Tags that frequently appear with `#automation`:
 - [[tools]] — 84 co-occurrences
 - [[ai]] — 79 co-occurrences
 - [[productivity]] — 21 co-occurrences

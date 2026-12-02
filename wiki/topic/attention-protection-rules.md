@@ -1,29 +1,29 @@
 ---
 type: index
 scope: topic
-parent: "[[topic]]"
+parent: [[topic]]
 topic: attention-protection-rules
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Topic: attention-protection-rules
 
 Auto-generated index of all content with topic `attention-protection-rules`.
 
-Last updated: 2026-12-01 21:00:00
+Last updated: 2026-12-02 21:01:39
 
 ---
 
 ## Concepts (2)
 
-- [[boredom-as-dopamine-reset]] — main: #productivity, sub: [#psychology]
-- [[dopamine-wanting-vs-liking]] — main: #productivity, sub: [#psychology, #research]
+- [[boredom-as-dopamine-reset]] — Boredom as Dopamine Reset (concept, main: #productivity, sub: [#psychology])
+- [[dopamine-wanting-vs-liking]] — Dopamine Wanting vs Liking (concept, main: #productivity, sub: [#psychology, #research])
 
 ## Sources (1)
 
-- [[src_thiet-ke-quy-tac-bao-ve-su-chu-y]] — main: #productivity, sub: [#psychology, #opinion]
+- [[src_thiet-ke-quy-tac-bao-ve-su-chu-y]] — Thiết kế quy tắc bảo vệ sự chú ý thay vì dựa vào ý chí (source, main: #productivity, sub: [#psychology, #opinion])
 
 ## Related topics
 
-No topics share files with `attention-protection-rules` yet.
+No related topics.

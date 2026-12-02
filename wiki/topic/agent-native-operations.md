@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: "[[topic]]"
+parent: [[topic]]
 topic: agent-native-operations
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Topic: agent-native-operations
 
 Auto-generated index of all content with topic `agent-native-operations`.
 
-Last updated: 2026-12-01 21:00:00
+Last updated: 2026-12-02 21:01:39
 
 ---
 
 ## Concepts (1)
 
-- [[agent-native-operations]] — main: #ai, sub: [#automation, #tools, #opinion]
+- [[agent-native-operations]] — Agent-Native Operations (concept, main: #ai, sub: [#automation, #tools, #opinion])
 
 ## Sources (1)
 
-- [[src_how-21-people-built-100m-agent-company]] — main: #ai, sub: [#automation, #tools, #opinion]
+- [[src_how-21-people-built-100m-agent-company]] — How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp (source, main: #ai, sub: [#automation, #tools, #opinion])
 
 ## Related topics
 
-No topics share files with `agent-native-operations` yet.
+No related topics.

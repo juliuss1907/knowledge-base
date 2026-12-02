@@ -2,13 +2,19 @@
 type: index
 level: 3
 scope: tag
-parent: "[[tag]]"
+parent: [[tag]]
 tag: vibecode
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Tag: #vibecode
+
+Auto-generated index of all content tagged with `#vibecode`.
+
+Last updated: 2026-12-02 21:01:39
+
+---
 
 ## Parent
 
@@ -19,7 +25,7 @@ last_updated: 2026-12-01
 - Total files: 18
 - Sources: 7
 - Concepts: 11
-- Last updated: 2026-12-01
+- Last updated: 2026-12-02
 
 ## Files with this tag
 
@@ -44,6 +50,7 @@ last_updated: 2026-12-01
 
 ## Co-occurring tags
 
+Tags that frequently appear with `#vibecode`:
 - [[tools]] — 11 co-occurrences
 - [[ai]] — 10 co-occurrences
 - [[tech]] — 8 co-occurrences

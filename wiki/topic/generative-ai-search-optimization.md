@@ -1,27 +1,28 @@
 ---
 type: index
 scope: topic
-parent: "[[topic]]"
+parent: [[topic]]
 topic: generative-ai-search-optimization
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Topic: generative-ai-search-optimization
 
 Auto-generated index of all content with topic `generative-ai-search-optimization`.
 
-Last updated: 2026-12-01 21:00:00
+Last updated: 2026-12-02 21:01:39
 
 ---
 
 ## Concepts (0)
 
+None.
 
 ## Sources (1)
 
-- [[src_generative-ai-search-optimization]] — main: #ai, sub: [#research, #tools]
+- [[src_generative-ai-search-optimization]] — How to Optimize Content for Generative AI Search Engines (source, main: #ai, sub: [#research, #tools])
 
 ## Related topics
 
-No topics share files with `generative-ai-search-optimization` yet.
+No related topics.

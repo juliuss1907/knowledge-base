@@ -2,13 +2,19 @@
 type: index
 level: 3
 scope: tag
-parent: "[[tag]]"
+parent: [[tag]]
 tag: research
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Tag: #research
+
+Auto-generated index of all content tagged with `#research`.
+
+Last updated: 2026-12-02 21:01:39
+
+---
 
 ## Parent
 
@@ -16,10 +22,10 @@ last_updated: 2026-12-01
 
 ## Stats
 
-- Total files: 317
+- Total files: 319
 - Sources: 82
-- Concepts: 235
-- Last updated: 2026-12-01
+- Concepts: 237
+- Last updated: 2026-12-02
 
 ## Files with this tag
 
@@ -228,6 +234,7 @@ last_updated: 2026-12-01
 - [[second-derivative-thinking]] — Second Derivative Thinking (concept, main: #economic, sub: [#opinion, #research], topic: ai-credit-cycle)
 - [[second-order-effects]] — Second-Order Effects (concept, main: #system, sub: [#research, #opinion], topic: post-systems-thinking)
 - [[self-reinforcing-systems]] — Self-Reinforcing Systems (concept, main: #economic, sub: [#research, #research], topic: system-dynamics)
+- [[self-reinforcing-systems]] — Self-Reinforcing Systems (concept, main: #economic, sub: [#research, #research], topic: system-dynamics)
 - [[semantic-memory]] — Semantic Memory (concept, main: #ai, sub: [#tools, #research], topic: agent-memory-systems)
 - [[setting-mental-model]] — Setting (Mental Model) (concept, main: #productivity, sub: [#research, #psychology], topic: mental-models-art)
 - [[sizing-policy-trading]] — Sizing Policy (Trading) (concept, main: #economic, sub: [#research, #tools], topic: trading-risk-management)
@@ -329,6 +336,7 @@ last_updated: 2026-12-01
 - [[thermodynamics]] — Thermodynamics (concept, main: #productivity, sub: [#psychology, #research], topic: mental-models)
 - [[tokenization]] — Tokenization (concept, main: #ai, sub: [#research, #tools], topic: tokenization-llm)
 - [[trading-policy-pi]] — Trading Policy (π) (concept, main: #economic, sub: [#research, #research], topic: trading-state-policy)
+- [[trading-policy-pi]] — Trading Policy (π) (concept, main: #economic, sub: [#research, #research], topic: trading-state-policy)
 - [[transfer-of-learning]] — Transfer of Learning (concept, main: #ai, sub: [#psychology, #research], topic: ai-cognitive-offloading-education)
 - [[transformer-architecture]] — Transformer Architecture (concept, main: #ai, sub: [#research, #coding], topic: attention-mechanism-foundation)
 - [[uae-saudi-rivalry]] — UAE-Saudi Rivalry (concept, main: #politic, sub: [#research, #opinion], topic: uae-opec-exit-geopolitics)
@@ -343,6 +351,7 @@ last_updated: 2026-12-01
 
 ## Co-occurring tags
 
+Tags that frequently appear with `#research`:
 - [[ai]] — 127 co-occurrences
 - [[productivity]] — 88 co-occurrences
 - [[psychology]] — 81 co-occurrences

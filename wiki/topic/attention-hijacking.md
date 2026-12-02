@@ -1,27 +1,28 @@
 ---
 type: index
 scope: topic
-parent: "[[topic]]"
+parent: [[topic]]
 topic: attention-hijacking
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Topic: attention-hijacking
 
 Auto-generated index of all content with topic `attention-hijacking`.
 
-Last updated: 2026-12-01 21:00:00
+Last updated: 2026-12-02 21:01:39
 
 ---
 
 ## Concepts (1)
 
-- [[curiosity-hijacking]] — main: #health, sub: [#psychology]
+- [[curiosity-hijacking]] — Curiosity Hijacking (concept, main: #health, sub: [#psychology])
 
 ## Sources (0)
 
+None.
 
 ## Related topics
 
-No topics share files with `attention-hijacking` yet.
+No related topics.

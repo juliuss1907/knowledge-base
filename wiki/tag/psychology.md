@@ -2,13 +2,19 @@
 type: index
 level: 3
 scope: tag
-parent: "[[tag]]"
+parent: [[tag]]
 tag: psychology
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Tag: #psychology
+
+Auto-generated index of all content tagged with `#psychology`.
+
+Last updated: 2026-12-02 21:01:39
+
+---
 
 ## Parent
 
@@ -19,7 +25,7 @@ last_updated: 2026-12-01
 - Total files: 357
 - Sources: 101
 - Concepts: 256
-- Last updated: 2026-12-01
+- Last updated: 2026-12-02
 
 ## Files with this tag
 
@@ -383,6 +389,7 @@ last_updated: 2026-12-01
 
 ## Co-occurring tags
 
+Tags that frequently appear with `#psychology`:
 - [[productivity]] — 245 co-occurrences
 - [[opinion]] — 123 co-occurrences
 - [[research]] — 81 co-occurrences

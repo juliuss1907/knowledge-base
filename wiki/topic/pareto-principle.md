@@ -1,27 +1,28 @@
 ---
 type: index
 scope: topic
-parent: "[[topic]]"
+parent: [[topic]]
 topic: pareto-principle
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Topic: pareto-principle
 
 Auto-generated index of all content with topic `pareto-principle`.
 
-Last updated: 2026-12-01 21:00:00
+Last updated: 2026-12-02 21:01:39
 
 ---
 
 ## Concepts (1)
 
-- [[pareto-principle]] — main: #productivity, sub: [#psychology, #system]
+- [[pareto-principle]] — Pareto Principle (concept, main: #productivity, sub: [#psychology, #system])
 
 ## Sources (0)
 
+None.
 
 ## Related topics
 
-No topics share files with `pareto-principle` yet.
+No related topics.

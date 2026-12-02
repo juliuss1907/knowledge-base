@@ -2,13 +2,19 @@
 type: index
 level: 3
 scope: tag
-parent: "[[tag]]"
+parent: [[tag]]
 tag: health
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Tag: #health
+
+Auto-generated index of all content tagged with `#health`.
+
+Last updated: 2026-12-02 21:01:39
+
+---
 
 ## Parent
 
@@ -16,10 +22,10 @@ last_updated: 2026-12-01
 
 ## Stats
 
-- Total files: 70
-- Sources: 18
-- Concepts: 52
-- Last updated: 2026-12-01
+- Total files: 72
+- Sources: 19
+- Concepts: 53
+- Last updated: 2026-12-02
 
 ## Files with this tag
 
@@ -39,6 +45,7 @@ last_updated: 2026-12-01
 - [[decision-fatigue-glutamate]] — Decision Fatigue (Glutamate Depletion) (concept, main: #health, sub: [#psychology, #research], topic: post-work-fatigue)
 - [[default-mode-network]] — Default Mode Network (DMN) (concept, main: #ai, sub: [#research, #health], topic: evolutionary-mismatch-modern-life)
 - [[destination-vs-vehicle]] — Destination vs Vehicle (concept, main: #health, sub: [#psychology], topic: social-attraction-dynamics)
+- [[digital-eye-strain]] — Digital Eye Strain (concept, main: #health, sub: [#tools, #health], topic: digital-eye-strain)
 - [[digital-eye-strain]] — Digital Eye Strain (concept, main: #health, sub: [#tools, #health], topic: digital-eye-strain)
 - [[dopamine-baseline-reset]] — Dopamine Baseline Reset (concept, main: #health, sub: [#psychology, #research], topic: dopamine-curiosity-reset)
 - [[dopamine-prediction-gap]] — Dopamine Prediction Gap (concept, main: #health, sub: [#psychology], topic: social-attraction-dynamics)
@@ -75,6 +82,7 @@ last_updated: 2026-12-01
 - [[src_compound-exercises-pareto-workouts]] — Compound Exercises — The Pareto Principle of Workouts (source, main: #health, sub: [#tutorial], topic: compound-exercises)
 - [[src_do-less]] — Do Less (source, main: #productivity, sub: [#psychology, #health, #opinion], topic: doing-less-mind-space)
 - [[src_eyesrhythm]] — EyesRhythm — Blink rate detector for Mac and Windows (source, main: #health, sub: [#tools, #health], topic: digital-eye-strain)
+- [[src_eyesrhythm]] — EyesRhythm — Blink rate detector for Mac and Windows (source, main: #health, sub: [#tools, #health], topic: digital-eye-strain)
 - [[src_get-in-shape-r3-notes]] — Get in Shape — Notes on R3's Framework (source, main: #health, sub: [#psychology, #system], topic: r3-get-in-shape)
 - [[src_happiness-is-a-skill-hussain-ibarra]] — Happiness is a skill (here's how you can master it) (source, main: #health, sub: [#psychology, #opinion], topic: happiness-flow-state)
 - [[src_japanese-evening-routine-fix-sleep]] — Japanese Evening Routine That Fixes Your Sleep (source, main: #productivity, sub: [#tutorial, #health], topic: sleep-hygiene)
@@ -96,6 +104,7 @@ last_updated: 2026-12-01
 
 ## Co-occurring tags
 
+Tags that frequently appear with `#health`:
 - [[psychology]] — 58 co-occurrences
 - [[research]] — 20 co-occurrences
 - [[opinion]] — 14 co-occurrences

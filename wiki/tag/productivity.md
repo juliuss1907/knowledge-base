@@ -2,13 +2,19 @@
 type: index
 level: 3
 scope: tag
-parent: "[[tag]]"
+parent: [[tag]]
 tag: productivity
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Tag: #productivity
+
+Auto-generated index of all content tagged with `#productivity`.
+
+Last updated: 2026-12-02 21:01:39
+
+---
 
 ## Parent
 
@@ -19,7 +25,7 @@ last_updated: 2026-12-01
 - Total files: 339
 - Sources: 101
 - Concepts: 238
-- Last updated: 2026-12-01
+- Last updated: 2026-12-02
 
 ## Files with this tag
 
@@ -365,6 +371,7 @@ last_updated: 2026-12-01
 
 ## Co-occurring tags
 
+Tags that frequently appear with `#productivity`:
 - [[psychology]] — 245 co-occurrences
 - [[opinion]] — 130 co-occurrences
 - [[research]] — 88 co-occurrences

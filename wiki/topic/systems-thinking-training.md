@@ -1,32 +1,32 @@
 ---
 type: index
 scope: topic
-parent: "[[topic]]"
+parent: [[topic]]
 topic: systems-thinking-training
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Topic: systems-thinking-training
 
 Auto-generated index of all content with topic `systems-thinking-training`.
 
-Last updated: 2026-12-01 21:00:00
+Last updated: 2026-12-02 21:01:39
 
 ---
 
 ## Concepts (5)
 
-- [[feedback-loop]] — main: #productivity, sub: [#tools]
-- [[leverage-points]] — main: #productivity, sub: [#tools]
-- [[stock-and-flow]] — main: #productivity, sub: [#tools]
-- [[system-map]] — main: #productivity, sub: [#tools]
-- [[systems-thinking-training-roadmap]] — main: #productivity, sub: [#tutorial]
+- [[feedback-loop]] — Feedback Loop (concept, main: #productivity, sub: [#tools])
+- [[leverage-points]] — Leverage Points (concept, main: #productivity, sub: [#tools])
+- [[stock-and-flow]] — Stock and Flow (concept, main: #productivity, sub: [#tools])
+- [[system-map]] — System Map (concept, main: #productivity, sub: [#tools])
+- [[systems-thinking-training-roadmap]] — Systems Thinking Training Roadmap (concept, main: #productivity, sub: [#tutorial])
 
 ## Sources (1)
 
-- [[src_markus-systems-thinking-roadmap]] — main: #productivity, sub: [#tutorial, #opinion]
+- [[src_markus-systems-thinking-roadmap]] — Markus — Lộ trình luyện tập Systems Thinking (4 mức độ) (source, main: #productivity, sub: [#tutorial, #opinion])
 
 ## Related topics
 
-No topics share files with `systems-thinking-training` yet.
+No related topics.

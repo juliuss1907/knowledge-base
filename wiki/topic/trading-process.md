@@ -1,27 +1,28 @@
 ---
 type: index
 scope: topic
-parent: "[[topic]]"
+parent: [[topic]]
 topic: trading-process
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Topic: trading-process
 
 Auto-generated index of all content with topic `trading-process`.
 
-Last updated: 2026-12-01 21:00:00
+Last updated: 2026-12-02 21:01:39
 
 ---
 
 ## Concepts (1)
 
-- [[policy-review-framework]] — main: #economic, sub: [#research, #tools]
+- [[policy-review-framework]] — Policy Review Framework (concept, main: #economic, sub: [#research, #tools])
 
 ## Sources (0)
 
+None.
 
 ## Related topics
 
-No topics share files with `trading-process` yet.
+No related topics.

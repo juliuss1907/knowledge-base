@@ -2,13 +2,19 @@
 type: index
 level: 3
 scope: tag
-parent: "[[tag]]"
+parent: [[tag]]
 tag: politic
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Tag: #politic
+
+Auto-generated index of all content tagged with `#politic`.
+
+Last updated: 2026-12-02 21:01:39
+
+---
 
 ## Parent
 
@@ -19,7 +25,7 @@ last_updated: 2026-12-01
 - Total files: 21
 - Sources: 4
 - Concepts: 17
-- Last updated: 2026-12-01
+- Last updated: 2026-12-02
 
 ## Files with this tag
 
@@ -47,8 +53,9 @@ last_updated: 2026-12-01
 
 ## Co-occurring tags
 
+Tags that frequently appear with `#politic`:
 - [[research]] — 16 co-occurrences
 - [[opinion]] — 12 co-occurrences
 - [[geopolitics]] — 4 co-occurrences
 - [[hack]] — 4 co-occurrences
-- [[news]] — 1 co-occurrence
+- [[news]] — 1 co-occurrences

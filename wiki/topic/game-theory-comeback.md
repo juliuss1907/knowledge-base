@@ -1,32 +1,32 @@
 ---
 type: index
 scope: topic
-parent: "[[topic]]"
+parent: [[topic]]
 topic: game-theory-comeback
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Topic: game-theory-comeback
 
 Auto-generated index of all content with topic `game-theory-comeback`.
 
-Last updated: 2026-12-01 21:00:00
+Last updated: 2026-12-02 21:01:39
 
 ---
 
 ## Concepts (5)
 
-- [[comeback-strategy]] — main: #productivity, sub: [#strategy, #psychology]
-- [[iterated-game-theory]] — main: #productivity, sub: [#strategy, #psychology, #opinion]
-- [[sunk-cost-fallacy]] — main: #productivity, sub: [#psychology, #strategy]
-- [[survival-first]] — main: #productivity, sub: [#strategy, #psychology]
-- [[variance-in-loss]] — main: #productivity, sub: [#strategy, #psychology]
+- [[comeback-strategy]] — Comeback Strategy (concept, main: #productivity, sub: [#strategy, #psychology])
+- [[iterated-game-theory]] — Iterated Game Theory (concept, main: #productivity, sub: [#strategy, #psychology, #opinion])
+- [[sunk-cost-fallacy]] — Sunk Cost Fallacy (concept, main: #productivity, sub: [#psychology, #strategy])
+- [[survival-first]] — Survival First (concept, main: #productivity, sub: [#strategy, #psychology])
+- [[variance-in-loss]] — Variance in Loss (concept, main: #productivity, sub: [#strategy, #psychology])
 
 ## Sources (1)
 
-- [[src_how-to-come-back-from-anything-game-theory]] — main: #productivity, sub: [#strategy, #psychology, #research]
+- [[src_how-to-come-back-from-anything-game-theory]] — How To Come Back From Anything (Game Theory) (source, main: #productivity, sub: [#strategy, #psychology, #research])
 
 ## Related topics
 
-No topics share files with `game-theory-comeback` yet.
+No related topics.

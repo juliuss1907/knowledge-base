@@ -2,13 +2,19 @@
 type: index
 level: 3
 scope: tag
-parent: "[[tag]]"
+parent: [[tag]]
 tag: opinion
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Tag: #opinion
+
+Auto-generated index of all content tagged with `#opinion`.
+
+Last updated: 2026-12-02 21:01:39
+
+---
 
 ## Parent
 
@@ -16,10 +22,10 @@ last_updated: 2026-12-01
 
 ## Stats
 
-- Total files: 287
+- Total files: 288
 - Sources: 103
-- Concepts: 184
-- Last updated: 2026-12-01
+- Concepts: 185
+- Last updated: 2026-12-02
 
 ## Files with this tag
 
@@ -51,6 +57,7 @@ last_updated: 2026-12-01
 - [[business-idiot-archetype]] — Business Idiot Archetype (concept, main: #economic, sub: [#opinion, #tools], topic: ai-business-criticism)
 - [[busywork-vs-deep-work]] — Busywork vs Deep Work (concept, main: #productivity, sub: [#psychology, #opinion], topic: pareto-principle-priorities)
 - [[career-compounding]] — Career Compounding (concept, main: #productivity, sub: [#strategy, #opinion], topic: career-strategy)
+- [[casino-culture]] — Casino Culture (concept, main: #productivity, sub: [#opinion, #opinion], topic: compounding-growth)
 - [[casino-culture]] — Casino Culture (concept, main: #productivity, sub: [#opinion, #opinion], topic: compounding-growth)
 - [[category-kings-dynamics]] — Category Kings Dynamics (concept, main: #economic, sub: [#opinion, #ai], topic: market-structure)
 - [[challenge-skills-balance]] — challenge-skills-balance (concept, main: #productivity, sub: [#psychology, #opinion], topic: procrastination-neuroscience)
@@ -313,7 +320,8 @@ last_updated: 2026-12-01
 
 ## Co-occurring tags
 
-- [[productivity]] — 130 co-occurrences
+Tags that frequently appear with `#opinion`:
+- [[productivity]] — 131 co-occurrences
 - [[psychology]] — 123 co-occurrences
 - [[research]] — 72 co-occurrences
 - [[ai]] — 59 co-occurrences

@@ -2,13 +2,19 @@
 type: index
 level: 3
 scope: tag
-parent: "[[tag]]"
+parent: [[tag]]
 tag: defi
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Tag: #defi
+
+Auto-generated index of all content tagged with `#defi`.
+
+Last updated: 2026-12-02 21:01:39
+
+---
 
 ## Parent
 
@@ -19,7 +25,7 @@ last_updated: 2026-12-01
 - Total files: 7
 - Sources: 1
 - Concepts: 6
-- Last updated: 2026-12-01
+- Last updated: 2026-12-02
 
 ## Files with this tag
 
@@ -33,7 +39,8 @@ last_updated: 2026-12-01
 
 ## Co-occurring tags
 
+Tags that frequently appear with `#defi`:
 - [[crypto]] — 6 co-occurrences
 - [[tools]] — 6 co-occurrences
-- [[economic]] — 1 co-occurrence
-- [[news]] — 1 co-occurrence
+- [[economic]] — 1 co-occurrences
+- [[news]] — 1 co-occurrences

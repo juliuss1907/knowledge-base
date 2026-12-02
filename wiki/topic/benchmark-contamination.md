@@ -1,27 +1,28 @@
 ---
 type: index
 scope: topic
-parent: "[[topic]]"
+parent: [[topic]]
 topic: benchmark-contamination
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Topic: benchmark-contamination
 
 Auto-generated index of all content with topic `benchmark-contamination`.
 
-Last updated: 2026-12-01 21:00:00
+Last updated: 2026-12-02 21:01:39
 
 ---
 
 ## Concepts (1)
 
-- [[benchmark-contamination]] — main: #ai, sub: [#research, #opinion]
+- [[benchmark-contamination]] — Benchmark Contamination (concept, main: #ai, sub: [#research, #opinion])
 
 ## Sources (0)
 
+None.
 
 ## Related topics
 
-No topics share files with `benchmark-contamination` yet.
+No related topics.

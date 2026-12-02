@@ -1,31 +1,31 @@
 ---
 type: index
 scope: topic
-parent: "[[topic]]"
+parent: [[topic]]
 topic: procrastination-neuroscience
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Topic: procrastination-neuroscience
 
 Auto-generated index of all content with topic `procrastination-neuroscience`.
 
-Last updated: 2026-12-01 21:00:00
+Last updated: 2026-12-02 21:01:39
 
 ---
 
 ## Concepts (4)
 
-- [[approach-avoidance-conflict]] — main: #productivity, sub: [#psychology, #opinion]
-- [[challenge-skills-balance]] — main: #productivity, sub: [#psychology, #opinion]
-- [[clear-goals]] — main: #productivity, sub: [#psychology, #opinion]
-- [[flow-cycle]] — main: #productivity, sub: [#psychology, #opinion]
+- [[approach-avoidance-conflict]] — approach-avoidance-conflict (concept, main: #productivity, sub: [#psychology, #opinion])
+- [[challenge-skills-balance]] — challenge-skills-balance (concept, main: #productivity, sub: [#psychology, #opinion])
+- [[clear-goals]] — clear-goals (concept, main: #productivity, sub: [#psychology, #opinion])
+- [[flow-cycle]] — flow-cycle (concept, main: #productivity, sub: [#psychology, #opinion])
 
 ## Sources (1)
 
-- [[src_give-me-14-minutes-destroy-procrastination]] — main: #productivity, sub: [#psychology, #opinion]
+- [[src_give-me-14-minutes-destroy-procrastination]] — Give Me 14 Minutes And I'll Destroy Your Procrastination Forever (source, main: #productivity, sub: [#psychology, #opinion])
 
 ## Related topics
 
-No topics share files with `procrastination-neuroscience` yet.
+No related topics.

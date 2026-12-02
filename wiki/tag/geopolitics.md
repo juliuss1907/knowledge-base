@@ -2,13 +2,19 @@
 type: index
 level: 3
 scope: tag
-parent: "[[tag]]"
+parent: [[tag]]
 tag: geopolitics
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Tag: #geopolitics
+
+Auto-generated index of all content tagged with `#geopolitics`.
+
+Last updated: 2026-12-02 21:01:39
+
+---
 
 ## Parent
 
@@ -19,7 +25,7 @@ last_updated: 2026-12-01
 - Total files: 12
 - Sources: 4
 - Concepts: 8
-- Last updated: 2026-12-01
+- Last updated: 2026-12-02
 
 ## Files with this tag
 
@@ -38,6 +44,7 @@ last_updated: 2026-12-01
 
 ## Co-occurring tags
 
+Tags that frequently appear with `#geopolitics`:
 - [[opinion]] — 7 co-occurrences
 - [[economic]] — 4 co-occurrences
 - [[politic]] — 4 co-occurrences

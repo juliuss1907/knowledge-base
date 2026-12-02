@@ -1,31 +1,31 @@
 ---
 type: index
 scope: topic
-parent: "[[topic]]"
+parent: [[topic]]
 topic: harness-engineering-ai-coding
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Topic: harness-engineering-ai-coding
 
 Auto-generated index of all content with topic `harness-engineering-ai-coding`.
 
-Last updated: 2026-12-01 21:00:00
+Last updated: 2026-12-02 21:01:39
 
 ---
 
 ## Concepts (4)
 
-- [[context-engineering]] — main: #ai, sub: [#coding, #tools]
-- [[harness-engineering]] — main: #ai, sub: [#coding, #tools]
-- [[progressive-hardening]] — main: #ai, sub: [#coding, #tools]
-- [[three-enforcement-loops]] — main: #ai, sub: [#coding, #tools]
+- [[context-engineering]] — Context Engineering (concept, main: #ai, sub: [#coding, #tools])
+- [[harness-engineering]] — Harness Engineering (concept, main: #ai, sub: [#coding, #tools])
+- [[progressive-hardening]] — Progressive Hardening (concept, main: #ai, sub: [#coding, #tools])
+- [[three-enforcement-loops]] — Three Enforcement Loops (concept, main: #ai, sub: [#coding, #tools])
 
 ## Sources (1)
 
-- [[src_harness-engineering-ai-coding]] — main: #ai, sub: [#coding, #tools]
+- [[src_harness-engineering-ai-coding]] — Harness Engineering (source, main: #ai, sub: [#coding, #tools])
 
 ## Related topics
 
-No topics share files with `harness-engineering-ai-coding` yet.
+No related topics.

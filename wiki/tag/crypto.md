@@ -2,13 +2,19 @@
 type: index
 level: 3
 scope: tag
-parent: "[[tag]]"
+parent: [[tag]]
 tag: crypto
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Tag: #crypto
+
+Auto-generated index of all content tagged with `#crypto`.
+
+Last updated: 2026-12-02 21:01:39
+
+---
 
 ## Parent
 
@@ -19,7 +25,7 @@ last_updated: 2026-12-01
 - Total files: 15
 - Sources: 4
 - Concepts: 11
-- Last updated: 2026-12-01
+- Last updated: 2026-12-02
 
 ## Files with this tag
 
@@ -41,8 +47,9 @@ last_updated: 2026-12-01
 
 ## Co-occurring tags
 
+Tags that frequently appear with `#crypto`:
 - [[tools]] — 11 co-occurrences
 - [[defi]] — 6 co-occurrences
 - [[opinion]] — 5 co-occurrences
 - [[ai]] — 4 co-occurrences
-- [[automation]] — 1 co-occurrence
+- [[automation]] — 1 co-occurrences

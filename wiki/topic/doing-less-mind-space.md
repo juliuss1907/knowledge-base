@@ -1,29 +1,29 @@
 ---
 type: index
 scope: topic
-parent: "[[topic]]"
+parent: [[topic]]
 topic: doing-less-mind-space
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Topic: doing-less-mind-space
 
 Auto-generated index of all content with topic `doing-less-mind-space`.
 
-Last updated: 2026-12-01 21:00:00
+Last updated: 2026-12-02 21:01:39
 
 ---
 
 ## Concepts (2)
 
-- [[creative-incubation]] — main: #productivity, sub: [#psychology, #research]
-- [[stress-habituation]] — main: #health, sub: [#psychology, #research]
+- [[creative-incubation]] — Creative Incubation (concept, main: #productivity, sub: [#psychology, #research])
+- [[stress-habituation]] — Stress Habituation (concept, main: #health, sub: [#psychology, #research])
 
 ## Sources (1)
 
-- [[src_do-less]] — main: #productivity, sub: [#psychology, #health, #opinion]
+- [[src_do-less]] — Do Less (source, main: #productivity, sub: [#psychology, #health, #opinion])
 
 ## Related topics
 
-No topics share files with `doing-less-mind-space` yet.
+No related topics.

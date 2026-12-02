@@ -1296,6 +1296,8 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 - Errors: 0
 - Invalid tags flagged: 0
 
+> Correction: `wiki/tag/tag.md` is a Layer 2 master index, not an orphaned atom index; it was restored unchanged. Final orphan count: 0.
+
 ## 2026-11-27 21:06:27 +07:00 — Indexed
 - Scanned: 649 concepts + 234 sources = 883 total
 - Tags indexed: 24 unique tags (9 main-tags + 20 sub-tags in taxonomy)
@@ -3372,3 +3374,15 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 - Orphans deleted: 0
 - Errors: 0
 - Invalid tags flagged: 0
+
+## 2026-12-02 21:01:39 +07:00 — Indexed
+- Scanned: 649 concepts + 237 sources = 886 total
+- Tags indexed: 24 (9 main-tags + 15 sub-tags in use)
+- Topics indexed: 288
+- Orphans deleted: 1
+- Errors: 0
+- Invalid tags flagged: 0
+
+## 2026-12-02 21:01:39 +07:00 — Index correction
+- `wiki/tag/tag.md` is a Layer 2 master index and was restored unchanged.
+- Final orphans deleted: 0

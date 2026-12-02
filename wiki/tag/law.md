@@ -2,13 +2,19 @@
 type: index
 level: 3
 scope: tag
-parent: "[[tag]]"
+parent: [[tag]]
 tag: law
 auto_generated: true
-last_updated: 2026-12-01
+last_updated: 2026-12-02
 ---
 
 # Tag: #law
+
+Auto-generated index of all content tagged with `#law`.
+
+Last updated: 2026-12-02 21:01:39
+
+---
 
 ## Parent
 
@@ -19,7 +25,7 @@ last_updated: 2026-12-01
 - Total files: 7
 - Sources: 3
 - Concepts: 4
-- Last updated: 2026-12-01
+- Last updated: 2026-12-02
 
 ## Files with this tag
 
@@ -33,8 +39,9 @@ last_updated: 2026-12-01
 
 ## Co-occurring tags
 
+Tags that frequently appear with `#law`:
 - [[ai]] — 6 co-occurrences
 - [[research]] — 3 co-occurrences
 - [[tools]] — 3 co-occurrences
 - [[system]] — 2 co-occurrences
-- [[economic]] — 1 co-occurrence
+- [[economic]] — 1 co-occurrences

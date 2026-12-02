@@ -166,7 +166,9 @@
 
 **Lần duyệt gần nhất:** 2 đợt — (1) 2026-09-17 08:57: 7 báo cáo (09-14→09-16). (2) 2026-10-02: 3 báo cáo 10-01 (Output/Format/Hygiene). Cả hai đều là **duyệt để xử lý**, không phải xác nhận đã sửa. Lưu ý: 3 báo cáo 10-01 đã được Fix Agent **áp dụng** 10-02 10:52 — xem cột Action.
 
-**Pending reports awaiting review:** 16 theo số ghi nhận trước đó cộng báo cáo mới; các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+**Pending reports awaiting review:** 17 theo số ghi nhận trước đó cộng báo cáo mới; các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+
+**Last updated (Hygiene 2026-12-02 23:30 +0700):** Thêm báo cáo Hygiene: 8 nhóm (4 ERROR, 4 WARNING); 313 phát hiện máy chưa gộp. Các nhóm tiếp tục từ báo cáo 12-01 đang chờ duyệt; không đồng nghĩa đã sửa.
 
 **Last updated (Hygiene 2026-12-01 23:30 +0700):** Thêm báo cáo Hygiene: 8 nhóm (4 ERROR, 4 WARNING); 313 phát hiện máy chưa gộp. Các nhóm tiếp tục từ báo cáo 11-30 đang chờ duyệt.
 
@@ -203,6 +205,7 @@
 
 | Status | Date | Type | Issues | Action |
 |---|---|---|---|---|
+| 🔍 PENDING | 12-02 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-12-02_hygiene-report.md): giữ dữ liệu; xử lý tiến trình tạo trước. |
 | 🔍 PENDING | 12-01 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-12-01_hygiene-report.md): giữ dữ liệu, xử lý tiến trình tạo trước. |
 | 🔍 PENDING | 12-01 | Output | 5 (0E+5W+0I) | [Báo cáo](2026-12-01_output-report.md): kiểm chứng số liệu, ngày xuất bản, định nghĩa eval và lỗi ngôn ngữ. |
 | 🔍 PENDING | 12-02 | Format | 418 (0E+418W+0I) | Xem [wiki/reviews/2026-12-02_format-report.md](2026-12-02_format-report.md); 24 trường `parent` không trích dẫn. |
@@ -441,6 +444,10 @@
 | ✅ APPLIED | 08-22 | Format | 392W | Applied 2026-08-24 — forward-ref only, archived; `archive/2026-08/` |
 | ✅ APPLIED | 08-22 | Hygiene | 2 (1E+1W) | Applied inline by Connor 08-23; report archived by Fix Agent 2026-08-24 — `archive/2026-08/` |
 ## Pending Reports
+ 
+### 🔍 Hygiene Inspection — 2026-12-02
+
+**Status:** pending. **8 nhóm:** 4 ERROR, 4 WARNING. Chi tiết: [báo cáo](2026-12-02_hygiene-report.md). Các nhóm tồn đọng từ 12-01; giữ dữ liệu và xử lý tiến trình tạo trước khi sửa.
 
 ### 🔍 Format Validation — 2026-12-02
 

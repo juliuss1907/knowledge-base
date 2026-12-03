@@ -4,14 +4,14 @@ scope: topic
 parent: [[topic]]
 topic: trading-state-policy
 auto_generated: true
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # Topic: trading-state-policy
 
 Auto-generated index of all content with topic `trading-state-policy`.
 
-Last updated: 2026-12-02 21:01:39
+Last updated: 2026-12-03 21:00:00
 
 ---
 

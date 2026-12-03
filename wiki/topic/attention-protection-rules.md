@@ -4,14 +4,14 @@ scope: topic
 parent: [[topic]]
 topic: attention-protection-rules
 auto_generated: true
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # Topic: attention-protection-rules
 
 Auto-generated index of all content with topic `attention-protection-rules`.
 
-Last updated: 2026-12-02 21:01:39
+Last updated: 2026-12-03 21:00:00
 
 ---
 

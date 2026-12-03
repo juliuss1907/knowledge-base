@@ -5,14 +5,14 @@ scope: tag
 parent: [[tag]]
 tag: psychology
 auto_generated: true
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # Tag: #psychology
 
 Auto-generated index of all content tagged with `#psychology`.
 
-Last updated: 2026-12-02 21:01:39
+Last updated: 2026-12-03 21:00:00
 
 ---
 
@@ -25,7 +25,7 @@ Last updated: 2026-12-02 21:01:39
 - Total files: 357
 - Sources: 101
 - Concepts: 256
-- Last updated: 2026-12-02
+- Last updated: 2026-12-03
 
 ## Files with this tag
 

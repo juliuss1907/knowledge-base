@@ -5,14 +5,14 @@ scope: tag
 parent: [[tag]]
 tag: geopolitics
 auto_generated: true
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # Tag: #geopolitics
 
 Auto-generated index of all content tagged with `#geopolitics`.
 
-Last updated: 2026-12-02 21:01:39
+Last updated: 2026-12-03 21:00:00
 
 ---
 
@@ -25,7 +25,7 @@ Last updated: 2026-12-02 21:01:39
 - Total files: 12
 - Sources: 4
 - Concepts: 8
-- Last updated: 2026-12-02
+- Last updated: 2026-12-03
 
 ## Files with this tag
 

@@ -4,14 +4,14 @@ scope: topic
 parent: [[topic]]
 topic: life-advice-20s
 auto_generated: true
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # Topic: life-advice-20s
 
 Auto-generated index of all content with topic `life-advice-20s`.
 
-Last updated: 2026-12-02 21:01:39
+Last updated: 2026-12-03 21:00:00
 
 ---
 

@@ -5,14 +5,14 @@ scope: tag
 parent: [[tag]]
 tag: strategy
 auto_generated: true
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # Tag: #strategy
 
 Auto-generated index of all content tagged with `#strategy`.
 
-Last updated: 2026-12-02 21:01:39
+Last updated: 2026-12-03 21:00:00
 
 ---
 
@@ -25,7 +25,7 @@ Last updated: 2026-12-02 21:01:39
 - Total files: 44
 - Sources: 13
 - Concepts: 31
-- Last updated: 2026-12-02
+- Last updated: 2026-12-03
 
 ## Files with this tag
 

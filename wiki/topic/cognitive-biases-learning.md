@@ -4,14 +4,14 @@ scope: topic
 parent: [[topic]]
 topic: cognitive-biases-learning
 auto_generated: true
-last_updated: 2026-12-02
+last_updated: 2026-12-03
 ---
 
 # Topic: cognitive-biases-learning
 
 Auto-generated index of all content with topic `cognitive-biases-learning`.
 
-Last updated: 2026-12-02 21:01:39
+Last updated: 2026-12-03 21:00:00
 
 ---
 

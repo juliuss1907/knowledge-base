@@ -3386,3 +3386,11 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 ## 2026-12-02 21:01:39 +07:00 — Index correction
 - `wiki/tag/tag.md` is a Layer 2 master index and was restored unchanged.
 - Final orphans deleted: 0
+
+## 2026-12-03 21:00:00 +07:00 — Indexed
+- Scanned: 649 concepts + 237 sources = 886 total
+- Tags indexed: 24 (9 main-tags + 15 sub-tags in use)
+- Topics indexed: 288
+- Orphans deleted: 0
+- Errors: 0
+- Invalid tags flagged: 0

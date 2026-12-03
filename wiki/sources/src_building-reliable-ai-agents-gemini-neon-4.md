@@ -14,7 +14,7 @@ author: "[unknown]"
 ## Metadata
 
 - **Author:** [unknown]
-- **Published:** 2026-11-30
+- **Published:** [unknown] (ingested: 2026-11-30)
 - **Source:** Google Docs
 - **URL:** https://docs.google.com/document/d/1hf0lKt1NqZoJ8pdXcOgArjJULEgaFw5a/preview?pru=AAABok_igww*cCXbZM85gDVLVaaZ-shY-Q
 - **Type:** article
@@ -39,4 +39,3 @@ Tài liệu lập luận rằng agent đáng tin cậy là một hệ thống ph
 - [[agent-harness]]
 - [[deterministic-agent-guardrails]]
 - [[ai-evals]]
-

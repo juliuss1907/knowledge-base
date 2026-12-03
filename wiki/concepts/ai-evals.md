@@ -8,18 +8,18 @@ sources:
   - "[[src_you-just-hired-a-million-bad-employees-a16z]]"
   - "[[src_gemini-4-argon-explained-in-5min]]"
   - "[[src_building-reliable-ai-agents-gemini-neon-4]]"
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # AI Evals
 
 ## Definition
 
-AI evals (evaluations) là hệ thống đo lường objective để xác định AI output có đúng hay không - tương đương với OKRs cho human workforce. Coding là use case AI duy nhất "breakout" vì có evals built-in (code chạy hoặc không). Evals chuyển đổi fuzzy human processes thành quantitative metrics, cho phép firms leverage infinitely scalable token workforce một cách reliable.
+AI evals (evaluations) là hệ thống đánh giá output hoặc hành vi của AI theo tiêu chí và bộ trường hợp xác định. Evals có thể gồm kiểm tra quyết định được như test chạy hay không, rubric cần người hoặc model chấm, và đo lường quỹ đạo hành động; vì vậy một lần chạy code không đủ để kết luận toàn diện về chất lượng. Theo lập luận của a16z, coding là một use case nổi bật vì có nhiều evals tích hợp sẵn. Evals giúp biến một phần quy trình mơ hồ thành các tín hiệu có thể đo lường, nhưng không loại bỏ nhu cầu phán đoán về tiêu chí hay giới hạn của phép đo.
 
 ## Key ideas
 
-- 99% AI revenue hiện nay đến từ coding vì coding có built-in evals
+- Theo a16z, coding là use case AI nổi bật vì có nhiều evals tích hợp sẵn; đây là nhận định của nguồn, không phải tỷ lệ doanh thu đã được xác lập
 - Evals là breakout mechanism cho cross-domain AI use cases
 - Firms sẽ có proprietary eval suites khác nhau - đây là competitive advantage
 - Generic evals hoặc agents không tạo ra edge cho organizations

@@ -7,7 +7,7 @@ topic: never-enough-culture
 sources:
   - "[[src_never-enough-ronacher]]"
   - "[[src_true-cost-of-ai-coding]]"
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # AI Dependency
@@ -21,7 +21,6 @@ AI Dependency (Phụ thuộc AI) là tình trạng khi con người ngày càng 
 - AI dependency là sự chuyển dịch từ AI như công cụ hỗ trợ sang AI như người thay thế phán đoán con người
 - Ví dụ điển hình: Founder dùng Claude đánh giá buổi hẹn hò đầu tiên — ghi âm mọi cuộc trò chuyện, hỏi AI về mức độ cuốn hút và đồng cảm
 - Thay vì tin vào phán đoán bản thân hoặc trao đổi trực tiếp với đối phương, người ta hỏi máy móc "Tôi có làm tốt không?"
-- Technology was supposed to make room for life but instead life is being rearranged around AI
 - Công nghệ đáng lẽ tạo không gian cho cuộc sống, nhưng ngày càng nhiều người sắp xếp cuộc sống xung quanh AI
 - Paradox của sợ hãi: Sợ bị thay thế → dùng AI nhiều hơn → phụ thuộc nhiều hơn → khả năng tự quyết giảm đi
 - AI dependency ảnh hưởng đến các lĩnh vực cá nhân nhất: hẹn hò, nuôi dạy con, sáng tạo, quyết định nghề nghiệp

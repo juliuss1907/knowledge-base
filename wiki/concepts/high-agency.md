@@ -8,7 +8,7 @@ sources:
   - "[[src_ai-future-skills]]"
   - "[[src_youre-trained-for-world-that-no-longer-exists]]"
   - "[[src_execution-is-free-how-ambitious-are-you-jason-liu]]"
-last_updated: 2026-12-01
+last_updated: 2026-12-03
 ---
 
 # High Agency (Năng lực Chủ thể Cao)
@@ -21,7 +21,7 @@ High Agency là khả năng tự đặt mục tiêu và tìm cách đạt đư�
 
 - **Định nghĩa cốt lõi:** Khả năng tự đặt mục tiêu và tìm cách đạt được chúng, bất chấp rào cản và hoàn cảnh khó khăn
 - **Đối lập với nạn nhân:** High agency là đối lập của tư duy nạn nhân — người có agency không đổ lỗi cho hoàn cảnh mà tìm cách vượt qua
-- **Câu hỏi đặc trưng:** Ngườicó agency không hỏi "Điều này có thể không?" mà hỏi "Làm sao để điều này có thể?"
+- **Câu hỏi đặc trưng:** Người có agency không hỏi "Điều này có thể không?" mà hỏi "Làm sao để điều này có thể?"
 - **Ví dụ nổi bật:**
   - Elon Musk: Nói muốn làm xe điện phổ biến → xây dựng Tesla (mất gần 10 năm). Nói muốn đưa người lên sao Hỏa → xây dựng SpaceX
   - UAE/Dubai: Từ sa mạc không có công nghệ, tòa nhà, hay của cải đến một trong những điểm đến xa xỉ nhất thế giới trong 50 năm

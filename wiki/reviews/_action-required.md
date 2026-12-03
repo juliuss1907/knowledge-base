@@ -154,6 +154,8 @@
 
 ## Summary
 
+**Duyệt 2026-12-03 13:49 +0700:** Julius duyệt 17 báo cáo đang chờ ngày 2026-11-26 đến 2026-12-02 để xử lý; chưa xác nhận đã sửa.
+
 **Duyệt 2026-11-26 08:38 +0700:** Julius duyệt 11 báo cáo đang chờ ngày 2026-11-22 đến 2026-11-25 để xử lý; chưa xác nhận đã sửa.
 
 **Output 2026-11-28:** Quét cơ học 883 tệp; không có tệp mới hoặc sửa sau báo cáo trước, không phát hiện vấn đề mới cần duyệt. Xem [báo cáo](2026-11-28_output-report.md). Không thay đổi hàng đợi.
@@ -166,7 +168,7 @@
 
 **Lần duyệt gần nhất:** 2 đợt — (1) 2026-09-17 08:57: 7 báo cáo (09-14→09-16). (2) 2026-10-02: 3 báo cáo 10-01 (Output/Format/Hygiene). Cả hai đều là **duyệt để xử lý**, không phải xác nhận đã sửa. Lưu ý: 3 báo cáo 10-01 đã được Fix Agent **áp dụng** 10-02 10:52 — xem cột Action.
 
-**Pending reports awaiting review:** 17 theo số ghi nhận trước đó cộng báo cáo mới; các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+**Pending reports awaiting review:** 0 theo bảng trạng thái; các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
 
 **Last updated (Hygiene 2026-12-02 23:30 +0700):** Thêm báo cáo Hygiene: 8 nhóm (4 ERROR, 4 WARNING); 313 phát hiện máy chưa gộp. Các nhóm tiếp tục từ báo cáo 12-01 đang chờ duyệt; không đồng nghĩa đã sửa.
 
@@ -205,23 +207,23 @@
 
 | Status | Date | Type | Issues | Action |
 |---|---|---|---|---|
-| 🔍 PENDING | 12-02 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-12-02_hygiene-report.md): giữ dữ liệu; xử lý tiến trình tạo trước. |
-| 🔍 PENDING | 12-01 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-12-01_hygiene-report.md): giữ dữ liệu, xử lý tiến trình tạo trước. |
-| 🔍 PENDING | 12-01 | Output | 5 (0E+5W+0I) | [Báo cáo](2026-12-01_output-report.md): kiểm chứng số liệu, ngày xuất bản, định nghĩa eval và lỗi ngôn ngữ. |
-| 🔍 PENDING | 12-02 | Format | 418 (0E+418W+0I) | Xem [wiki/reviews/2026-12-02_format-report.md](2026-12-02_format-report.md); 24 trường `parent` không trích dẫn. |
-| 🔍 PENDING | 12-01 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-12-01_format-report.md](2026-12-01_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
-| 🔍 PENDING | 11-30 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-11-30_hygiene-report.md): giữ dữ liệu, xử lý tiến trình tạo trước. |
-| 🔍 PENDING | 11-30 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-30_format-report.md](2026-11-30_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
-| 🔍 PENDING | 11-29 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-11-29_hygiene-report.md): giữ dữ liệu, xử lý tiến trình tạo trước. |
-| 🔍 PENDING | 11-29 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-29_format-report.md](2026-11-29_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
-| 🔍 PENDING | 11-28 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-11-28_hygiene-report.md): xem artifact Format ngoài whitelist; giữ dữ liệu và xử lý tiến trình tạo trước. |
-| 🔍 PENDING | 11-28 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-28_format-report.md](2026-11-28_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
-| 🔍 PENDING | 11-27 | Hygiene | 7 nhóm (4 ERROR + 3 WARNING) | [Báo cáo](2026-11-27_hygiene-report.md): giữ dữ liệu, xử lý tiến trình tạo trước. |
-| 🔍 PENDING | 11-27 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-27_format-report.md](2026-11-27_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
-| 🔍 PENDING | 11-26 | Hygiene | 7 nhóm (4 ERROR + 3 WARNING) | [Báo cáo](2026-11-26_hygiene-report.md): giữ dữ liệu, xử lý tiến trình tạo trước. |
-| 🔍 PENDING | 11-26 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-26_format-report.md](2026-11-26_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
-| 🔍 PENDING | 11-26 | Output | 2 (0E+2W+0I) | [Báo cáo](2026-11-26_output-report.md): xem lại định nghĩa locus of control và mức khái quát về offloading. |
-| 🔍 PENDING | 11-27 | Output | 3 (0E+3W+0I) | [Báo cáo](2026-11-27_output-report.md): làm rõ vòng phản hồi, giới hạn khái quát và mức tự động hóa. |
+| ✅ APPROVED | 12-02 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-12-02_hygiene-report.md): giữ dữ liệu; xử lý tiến trình tạo trước. |
+| ✅ APPROVED | 12-01 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-12-01_hygiene-report.md): giữ dữ liệu, xử lý tiến trình tạo trước. |
+| ✅ APPROVED | 12-01 | Output | 5 (0E+5W+0I) | [Báo cáo](2026-12-01_output-report.md): kiểm chứng số liệu, ngày xuất bản, định nghĩa eval và lỗi ngôn ngữ. |
+| ✅ APPROVED | 12-02 | Format | 418 (0E+418W+0I) | Xem [wiki/reviews/2026-12-02_format-report.md](2026-12-02_format-report.md); 24 trường `parent` không trích dẫn. |
+| ✅ APPROVED | 12-01 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-12-01_format-report.md](2026-12-01_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
+| ✅ APPROVED | 11-30 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-11-30_hygiene-report.md): giữ dữ liệu, xử lý tiến trình tạo trước. |
+| ✅ APPROVED | 11-30 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-30_format-report.md](2026-11-30_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
+| ✅ APPROVED | 11-29 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-11-29_hygiene-report.md): giữ dữ liệu, xử lý tiến trình tạo trước. |
+| ✅ APPROVED | 11-29 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-29_format-report.md](2026-11-29_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
+| ✅ APPROVED | 11-28 | Hygiene | 8 nhóm (4 ERROR + 4 WARNING) | [Báo cáo](2026-11-28_hygiene-report.md): xem artifact Format ngoài whitelist; giữ dữ liệu và xử lý tiến trình tạo trước. |
+| ✅ APPROVED | 11-28 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-28_format-report.md](2026-11-28_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
+| ✅ APPROVED | 11-27 | Hygiene | 7 nhóm (4 ERROR + 3 WARNING) | [Báo cáo](2026-11-27_hygiene-report.md): giữ dữ liệu, xử lý tiến trình tạo trước. |
+| ✅ APPROVED | 11-27 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-27_format-report.md](2026-11-27_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
+| ✅ APPROVED | 11-26 | Hygiene | 7 nhóm (4 ERROR + 3 WARNING) | [Báo cáo](2026-11-26_hygiene-report.md): giữ dữ liệu, xử lý tiến trình tạo trước. |
+| ✅ APPROVED | 11-26 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-26_format-report.md](2026-11-26_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
+| ✅ APPROVED | 11-26 | Output | 2 (0E+2W+0I) | [Báo cáo](2026-11-26_output-report.md): xem lại định nghĩa locus of control và mức khái quát về offloading. |
+| ✅ APPROVED | 11-27 | Output | 3 (0E+3W+0I) | [Báo cáo](2026-11-27_output-report.md): làm rõ vòng phản hồi, giới hạn khái quát và mức tự động hóa. |
 | ✅ APPROVED | 11-25 | Hygiene | 7 nhóm (4 ERROR + 3 WARNING) | [Báo cáo](2026-11-25_hygiene-report.md): 312 phát hiện máy chưa gộp; giữ dữ liệu, xử lý tiến trình tạo trước. |
 | ✅ APPROVED | 11-25 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-11-25_format-report.md](2026-11-25_format-report.md); xác minh liên kết và giới hạn bộ kiểm tra. |
 | ✅ APPROVED | 11-25 | Output | 3 (0E+3W+0I) | [Báo cáo](2026-11-25_output-report.md): xem lại các khẳng định tuyệt đối và dự báo chưa gắn nguồn. |
@@ -445,123 +447,6 @@
 | ✅ APPLIED | 08-22 | Hygiene | 2 (1E+1W) | Applied inline by Connor 08-23; report archived by Fix Agent 2026-08-24 — `archive/2026-08/` |
 ## Pending Reports
  
-### 🔍 Hygiene Inspection — 2026-12-02
-
-**Status:** pending. **8 nhóm:** 4 ERROR, 4 WARNING. Chi tiết: [báo cáo](2026-12-02_hygiene-report.md). Các nhóm tồn đọng từ 12-01; giữ dữ liệu và xử lý tiến trình tạo trước khi sửa.
-
-### 🔍 Format Validation — 2026-12-02
-
-- **Báo cáo:** [wiki/reviews/2026-12-02_format-report.md](2026-12-02_format-report.md)
-- **Tóm tắt:** 1.208 tệp; 0 ERROR, 418 WARNING, 0 INFO. Trong đó 375 liên kết đơn, 19 nhóm và 24 trường `parent` không trích dẫn.
-- **Chênh lệch:** +24 WARNING so với lượt 12-01 đang chờ; số tệp không đổi.
-- **Hành động:** Đối chiếu hai đặc tả và sửa các trường sau khi được duyệt; kiểm tra bộ tạo index để tránh tái diễn. Không tự sửa nội dung.
-
-### 🔍 Hygiene Inspection — 2026-12-01
-
-**Status:** pending  
-**Report:** [2026-12-01_hygiene-report.md](2026-12-01_hygiene-report.md)  
-**Issues:** 8 nhóm (4 ERROR, 4 WARNING); 313 phát hiện máy chưa gộp. Tám nhóm tiếp tục từ 2026-11-30; giữ dữ liệu và xử lý tiến trình tạo trước. Phê duyệt không đồng nghĩa đã sửa.
- 
-### 🔍 Format Validation — 2026-12-01
-
-- **Báo cáo:** [wiki/reviews/2026-12-01_format-report.md](2026-12-01_format-report.md)
-- **Tóm tắt:** 1.208 tệp; 0 ERROR, 394 WARNING, 0 INFO. Gồm 375 mục liên kết đơn và 19 nhóm.
-- **So với 11-30:** thêm 3 source và 3 topic; danh sách vấn đề trùng từng byte, 267 đích riêng trong mục đơn không đổi.
-- **Hành động:** xác minh từng đích trước khi phê duyệt xử lý. Script có giới hạn; 0 ERROR không chứng nhận tuân thủ đầy đủ.
-- **Trạng thái:** PENDING.
-
-### 🔍 Output Validation — 2026-12-01 (23:00)
-
-- **Report:** [wiki/reviews/2026-12-01_output-report.md](2026-12-01_output-report.md)
-- **Summary:** 5 vấn đề: 0 ERROR, 5 WARNING, 0 INFO. Quét cơ học 886 tệp; đọc chi tiết 3 nguồn và 7 khái niệm biên soạn hoặc cập nhật hôm nay.
-- **Actions needed:** Xác minh tỷ lệ doanh thu AI và ngày xuất bản; sửa định nghĩa eval, lỗi dính từ và ý trùng theo báo cáo sau khi được duyệt.
-- **Status:** pending
-
-### 🔍 Hygiene Inspection — 2026-11-30
-
-**Status:** pending. **8 nhóm:** 4 ERROR, 4 WARNING. Bộ quét ghi 313 phát hiện máy chưa gộp; các nhóm tiếp tục từ báo cáo 11-29. Giữ dữ liệu, xử lý tiến trình tạo trước. [Báo cáo](2026-11-30_hygiene-report.md).
-
-### 🔍 Format Validation — 2026-11-30
-
-- **Báo cáo:** [wiki/reviews/2026-11-30_format-report.md](2026-11-30_format-report.md)
-- **Tóm tắt:** 1.202 tệp; 0 ERROR, 394 WARNING, 0 INFO. Gồm 375 mục liên kết đơn và 19 nhóm.
-- **So với 11-29:** đầu ra trùng từng byte; 267 đích riêng trong mục đơn không đổi. Git ghi nhận sửa tag/topic và thêm 3 tệp raw.
-- **Hành động:** xem báo cáo và xác minh từng đích trước khi phê duyệt xử lý. Không coi 0 ERROR là chứng nhận đầy đủ; script có giới hạn được nêu trong báo cáo.
-- **Trạng thái:** PENDING.
-
-### 🔍 Hygiene Inspection — 2026-11-29
-
-- **Status:** pending
-- **Báo cáo:** [2026-11-29_hygiene-report.md](2026-11-29_hygiene-report.md)
-- **Kết quả:** 8 nhóm: 4 ERROR, 4 WARNING; 313 phát hiện máy chưa gộp.
-- **Xử lý:** Các nhóm tiếp tục từ báo cáo 11-28 đang chờ duyệt; giữ dữ liệu, xử lý tiến trình tạo trước. Duyệt không đồng nghĩa đã sửa.
-
-### 🔍 Format Validation — 2026-11-29
-
-- **Báo cáo:** [wiki/reviews/2026-11-29_format-report.md](2026-11-29_format-report.md)
-- **Tóm tắt:** 1.202 tệp; 0 ERROR, 394 WARNING, 0 INFO. Có 375 mục liên kết đơn và 19 mục nhóm.
-- **So với 11-28:** đầu ra máy giống từng byte; số tệp và phát hiện không đổi. Các tệp tag và topic có chỉnh sửa.
-- **Hành động:** xác minh đích liên kết trước khi sửa hoặc biên soạn; lưu ý bộ kiểm tra chưa bao phủ đầy đủ đặc tả.
-- **Trạng thái:** chờ duyệt.
-
-### 🔍 Hygiene Inspection — 2026-11-28
-
-- **Status:** pending
-- **Báo cáo:** [2026-11-28_hygiene-report.md](2026-11-28_hygiene-report.md)
-- **Kết quả:** 8 nhóm: 4 ERROR, 4 WARNING; 313 phát hiện máy chưa gộp.
-- **Mới:** `wiki/reviews/.format-validation-current.txt` không thuộc whitelist, đang được Git theo dõi; xác minh thành phần sử dụng và quy tắc lưu trước khi xử lý.
-- **Xử lý:** Giữ dữ liệu; các vấn đề cũ tiếp tục từ báo cáo 11-27 đang chờ duyệt. Duyệt không đồng nghĩa đã sửa.
-
-### 🔍 Format Validation — 2026-11-28
-
-- **Tóm tắt:** 1.202 tệp; 0 ERROR, 394 WARNING, 0 INFO. Có 375 mục liên kết đơn và 19 nhóm.
-- **Thay đổi:** Tổng số và các chỉ số tổng hợp không đổi so với báo cáo 2026-11-27 đang chờ; chưa đủ dữ liệu khẳng định từng cảnh báo không đổi.
-- **Hành động:** Xem [wiki/reviews/2026-11-28_format-report.md](2026-11-28_format-report.md); xác minh từng đích trước khi sửa hoặc biên soạn. Bộ kiểm tra chưa bao phủ toàn bộ đặc tả.
-- **Trạng thái:** PENDING; chưa duyệt, chưa sửa.
-
-### 🔍 Hygiene Inspection — 2026-11-27
-
-- **Status:** pending
-- **Báo cáo:** [2026-11-27_hygiene-report.md](2026-11-27_hygiene-report.md)
-- **Kết quả:** 7 nhóm: 4 ERROR, 3 WARNING; bộ quét ghi 312 phát hiện chưa gộp và chỉ xuất 20 chi tiết.
-- **Xử lý:** Giữ dữ liệu, xác định tiến trình tạo trước; xem các xung đột quy chuẩn trong báo cáo. Các vấn đề tiếp tục từ báo cáo 11-26 đang chờ duyệt; không coi phê duyệt trước là đã sửa.
-
-
-### 🔍 Format Validation — 2026-11-27
-
-- **Trạng thái:** PENDING. [Báo cáo](2026-11-27_format-report.md).
-- **Tóm tắt:** 1.202 tệp; 394 WARNING, 0 ERROR, 0 INFO. Gồm 375 liên kết đơn và 19 nhóm; 267 đích riêng trong các mục đơn.
-- **So với 2026-11-26:** thêm 3 tệp; tổng số phát hiện không đổi. Chưa có dữ liệu để khẳng định toàn bộ thành phần cảnh báo không đổi.
-- **Hành động:** xác minh các đích và ngữ cảnh trước khi sửa; xem giới hạn bộ kiểm tra trong báo cáo.
-
-### 🔍 Output Validation — 2026-11-27 (23:00)
-
-- **Report:** [wiki/reviews/2026-11-27_output-report.md](2026-11-27_output-report.md)
-- **Summary:** 3 WARNING; quét cơ học 883 tệp, kiểm tra chi tiết 4 tệp mới hoặc cập nhật theo ngày frontmatter.
-- **Actions needed:** Làm rõ định nghĩa vòng phản hồi; quy thuộc ngưỡng một tuần; điều chỉnh mức tự động hóa theo nguồn.
-- **Status:** pending
-
-### 🔍 Hygiene Inspection — 2026-11-26
-
-- **Status:** pending
-- **Báo cáo:** [2026-11-26_hygiene-report.md](2026-11-26_hygiene-report.md)
-- **Kết quả:** 7 nhóm (4 ERROR, 3 WARNING); 312 phát hiện máy chưa gộp. Duyệt trước đó không đồng nghĩa đã sửa; giữ dữ liệu và xử lý tiến trình tạo trước.
-
-### 🔍 Format Validation — 2026-11-26
-
-- **Report:** [wiki/reviews/2026-11-26_format-report.md](2026-11-26_format-report.md)
-- **Summary:** 1199 tệp; 394 WARNING, 0 ERROR và 0 INFO theo bộ kiểm tra; 375 mục liên kết đơn, 19 nhóm, 267 đích riêng trong mục đơn.
-- **Delta:** So với báo cáo đã duyệt 2026-11-25, số tệp và các số lượng cảnh báo không đổi; không đủ dữ liệu chứng minh mọi thành phần không đổi.
-- **Actions:** Kiểm tra các liên kết ưu tiên theo ngữ cảnh; lưu ý bộ kiểm tra chưa bao phủ toàn bộ đặc tả.
-- **Status:** pending
-
-### 🔍 Output Validation — 2026-11-26 (23:00)
-
-- **Report:** [wiki/reviews/2026-11-26_output-report.md](2026-11-26_output-report.md)
-- **Summary:** 2 WARNING; quét cơ học 881 tệp, kiểm tra chi tiết 6 khái niệm cập nhật.
-- **Actions needed:** Làm rõ locus of control; giới hạn khẳng định về tác động của offloading theo nguồn.
-- **Status:** pending
-
 ### ✅ Hygiene Inspection — 2026-11-21
 
 **Status:** approved — Approved by: Julius  
@@ -693,6 +578,139 @@
 - **Carry-over từ 10-03:** 🟢 3/7 đã đóng (ERROR 200K-vs-1M; 4 concept thiếu `## Notes`). 4 còn treo. **🟢 Backup cron đã phục hồi** — HEAD `68f644e7` khớp `refs/heads/master`; chuỗi "dừng 9,11 ngày" kết thúc. Remote default branch vẫn là `main` (`ead50c82`) — cần xác nhận máy chính push đúng nhánh.
 - **Status:** pending
 
+
+
+
+## Báo cáo vừa duyệt — 2026-12-03
+
+### ✅ Hygiene Inspection — 2026-12-02
+
+**Status:** approved — Approved by: Julius. **8 nhóm:** 4 ERROR, 4 WARNING. Chi tiết: [báo cáo](2026-12-02_hygiene-report.md). Các nhóm tồn đọng từ 12-01; giữ dữ liệu và xử lý tiến trình tạo trước khi sửa.
+
+### ✅ Format Validation — 2026-12-02
+
+- **Status:** approved — Approved by: Julius
+
+- **Báo cáo:** [wiki/reviews/2026-12-02_format-report.md](2026-12-02_format-report.md)
+- **Tóm tắt:** 1.208 tệp; 0 ERROR, 418 WARNING, 0 INFO. Trong đó 375 liên kết đơn, 19 nhóm và 24 trường `parent` không trích dẫn.
+- **Chênh lệch:** +24 WARNING so với lượt 12-01 đang chờ; số tệp không đổi.
+- **Hành động:** Đối chiếu hai đặc tả và sửa các trường sau khi được duyệt; kiểm tra bộ tạo index để tránh tái diễn. Không tự sửa nội dung.
+
+### ✅ Hygiene Inspection — 2026-12-01
+
+**Status:** approved — Approved by: Julius  
+**Report:** [2026-12-01_hygiene-report.md](2026-12-01_hygiene-report.md)  
+**Issues:** 8 nhóm (4 ERROR, 4 WARNING); 313 phát hiện máy chưa gộp. Tám nhóm tiếp tục từ 2026-11-30; giữ dữ liệu và xử lý tiến trình tạo trước. Phê duyệt không đồng nghĩa đã sửa.
+ 
+### ✅ Format Validation — 2026-12-01
+
+- **Status:** approved — Approved by: Julius
+
+- **Báo cáo:** [wiki/reviews/2026-12-01_format-report.md](2026-12-01_format-report.md)
+- **Tóm tắt:** 1.208 tệp; 0 ERROR, 394 WARNING, 0 INFO. Gồm 375 mục liên kết đơn và 19 nhóm.
+- **So với 11-30:** thêm 3 source và 3 topic; danh sách vấn đề trùng từng byte, 267 đích riêng trong mục đơn không đổi.
+- **Hành động:** xác minh từng đích trước khi phê duyệt xử lý. Script có giới hạn; 0 ERROR không chứng nhận tuân thủ đầy đủ.
+- **Trạng thái:** PENDING.
+
+### ✅ Output Validation — 2026-12-01 (23:00)
+
+- **Report:** [wiki/reviews/2026-12-01_output-report.md](2026-12-01_output-report.md)
+- **Summary:** 5 vấn đề: 0 ERROR, 5 WARNING, 0 INFO. Quét cơ học 886 tệp; đọc chi tiết 3 nguồn và 7 khái niệm biên soạn hoặc cập nhật hôm nay.
+- **Actions needed:** Xác minh tỷ lệ doanh thu AI và ngày xuất bản; sửa định nghĩa eval, lỗi dính từ và ý trùng theo báo cáo sau khi được duyệt.
+- **Status:** approved — Approved by: Julius
+
+### ✅ Hygiene Inspection — 2026-11-30
+
+**Status:** approved — Approved by: Julius. **8 nhóm:** 4 ERROR, 4 WARNING. Bộ quét ghi 313 phát hiện máy chưa gộp; các nhóm tiếp tục từ báo cáo 11-29. Giữ dữ liệu, xử lý tiến trình tạo trước. [Báo cáo](2026-11-30_hygiene-report.md).
+
+### ✅ Format Validation — 2026-11-30
+
+- **Status:** approved — Approved by: Julius
+
+- **Báo cáo:** [wiki/reviews/2026-11-30_format-report.md](2026-11-30_format-report.md)
+- **Tóm tắt:** 1.202 tệp; 0 ERROR, 394 WARNING, 0 INFO. Gồm 375 mục liên kết đơn và 19 nhóm.
+- **So với 11-29:** đầu ra trùng từng byte; 267 đích riêng trong mục đơn không đổi. Git ghi nhận sửa tag/topic và thêm 3 tệp raw.
+- **Hành động:** xem báo cáo và xác minh từng đích trước khi phê duyệt xử lý. Không coi 0 ERROR là chứng nhận đầy đủ; script có giới hạn được nêu trong báo cáo.
+- **Trạng thái:** PENDING.
+
+### ✅ Hygiene Inspection — 2026-11-29
+
+- **Status:** approved — Approved by: Julius
+- **Báo cáo:** [2026-11-29_hygiene-report.md](2026-11-29_hygiene-report.md)
+- **Kết quả:** 8 nhóm: 4 ERROR, 4 WARNING; 313 phát hiện máy chưa gộp.
+- **Xử lý:** Các nhóm tiếp tục từ báo cáo 11-28 đang chờ duyệt; giữ dữ liệu, xử lý tiến trình tạo trước. Duyệt không đồng nghĩa đã sửa.
+
+### ✅ Format Validation — 2026-11-29
+
+- **Status:** approved — Approved by: Julius
+
+- **Báo cáo:** [wiki/reviews/2026-11-29_format-report.md](2026-11-29_format-report.md)
+- **Tóm tắt:** 1.202 tệp; 0 ERROR, 394 WARNING, 0 INFO. Có 375 mục liên kết đơn và 19 mục nhóm.
+- **So với 11-28:** đầu ra máy giống từng byte; số tệp và phát hiện không đổi. Các tệp tag và topic có chỉnh sửa.
+- **Hành động:** xác minh đích liên kết trước khi sửa hoặc biên soạn; lưu ý bộ kiểm tra chưa bao phủ đầy đủ đặc tả.
+- **Trạng thái:** chờ duyệt.
+
+### ✅ Hygiene Inspection — 2026-11-28
+
+- **Status:** approved — Approved by: Julius
+- **Báo cáo:** [2026-11-28_hygiene-report.md](2026-11-28_hygiene-report.md)
+- **Kết quả:** 8 nhóm: 4 ERROR, 4 WARNING; 313 phát hiện máy chưa gộp.
+- **Mới:** `wiki/reviews/.format-validation-current.txt` không thuộc whitelist, đang được Git theo dõi; xác minh thành phần sử dụng và quy tắc lưu trước khi xử lý.
+- **Xử lý:** Giữ dữ liệu; các vấn đề cũ tiếp tục từ báo cáo 11-27 đang chờ duyệt. Duyệt không đồng nghĩa đã sửa.
+
+### ✅ Format Validation — 2026-11-28
+
+- **Status:** approved — Approved by: Julius
+
+- **Tóm tắt:** 1.202 tệp; 0 ERROR, 394 WARNING, 0 INFO. Có 375 mục liên kết đơn và 19 nhóm.
+- **Thay đổi:** Tổng số và các chỉ số tổng hợp không đổi so với báo cáo 2026-11-27 đang chờ; chưa đủ dữ liệu khẳng định từng cảnh báo không đổi.
+- **Hành động:** Xem [wiki/reviews/2026-11-28_format-report.md](2026-11-28_format-report.md); xác minh từng đích trước khi sửa hoặc biên soạn. Bộ kiểm tra chưa bao phủ toàn bộ đặc tả.
+- **Trạng thái:** PENDING; chưa duyệt, chưa sửa.
+
+### ✅ Hygiene Inspection — 2026-11-27
+
+- **Status:** approved — Approved by: Julius
+- **Báo cáo:** [2026-11-27_hygiene-report.md](2026-11-27_hygiene-report.md)
+- **Kết quả:** 7 nhóm: 4 ERROR, 3 WARNING; bộ quét ghi 312 phát hiện chưa gộp và chỉ xuất 20 chi tiết.
+- **Xử lý:** Giữ dữ liệu, xác định tiến trình tạo trước; xem các xung đột quy chuẩn trong báo cáo. Các vấn đề tiếp tục từ báo cáo 11-26 đang chờ duyệt; không coi phê duyệt trước là đã sửa.
+
+
+### ✅ Format Validation — 2026-11-27
+
+- **Status:** approved — Approved by: Julius
+
+- **Trạng thái:** PENDING. [Báo cáo](2026-11-27_format-report.md).
+- **Tóm tắt:** 1.202 tệp; 394 WARNING, 0 ERROR, 0 INFO. Gồm 375 liên kết đơn và 19 nhóm; 267 đích riêng trong các mục đơn.
+- **So với 2026-11-26:** thêm 3 tệp; tổng số phát hiện không đổi. Chưa có dữ liệu để khẳng định toàn bộ thành phần cảnh báo không đổi.
+- **Hành động:** xác minh các đích và ngữ cảnh trước khi sửa; xem giới hạn bộ kiểm tra trong báo cáo.
+
+### ✅ Output Validation — 2026-11-27 (23:00)
+
+- **Report:** [wiki/reviews/2026-11-27_output-report.md](2026-11-27_output-report.md)
+- **Summary:** 3 WARNING; quét cơ học 883 tệp, kiểm tra chi tiết 4 tệp mới hoặc cập nhật theo ngày frontmatter.
+- **Actions needed:** Làm rõ định nghĩa vòng phản hồi; quy thuộc ngưỡng một tuần; điều chỉnh mức tự động hóa theo nguồn.
+- **Status:** approved — Approved by: Julius
+
+### ✅ Hygiene Inspection — 2026-11-26
+
+- **Status:** approved — Approved by: Julius
+- **Báo cáo:** [2026-11-26_hygiene-report.md](2026-11-26_hygiene-report.md)
+- **Kết quả:** 7 nhóm (4 ERROR, 3 WARNING); 312 phát hiện máy chưa gộp. Duyệt trước đó không đồng nghĩa đã sửa; giữ dữ liệu và xử lý tiến trình tạo trước.
+
+### ✅ Format Validation — 2026-11-26
+
+- **Report:** [wiki/reviews/2026-11-26_format-report.md](2026-11-26_format-report.md)
+- **Summary:** 1199 tệp; 394 WARNING, 0 ERROR và 0 INFO theo bộ kiểm tra; 375 mục liên kết đơn, 19 nhóm, 267 đích riêng trong mục đơn.
+- **Delta:** So với báo cáo đã duyệt 2026-11-25, số tệp và các số lượng cảnh báo không đổi; không đủ dữ liệu chứng minh mọi thành phần không đổi.
+- **Actions:** Kiểm tra các liên kết ưu tiên theo ngữ cảnh; lưu ý bộ kiểm tra chưa bao phủ toàn bộ đặc tả.
+- **Status:** approved — Approved by: Julius
+
+### ✅ Output Validation — 2026-11-26 (23:00)
+
+- **Report:** [wiki/reviews/2026-11-26_output-report.md](2026-11-26_output-report.md)
+- **Summary:** 2 WARNING; quét cơ học 881 tệp, kiểm tra chi tiết 6 khái niệm cập nhật.
+- **Actions needed:** Làm rõ locus of control; giới hạn khẳng định về tác động của offloading theo nguồn.
+- **Status:** approved — Approved by: Julius
 
 
 ## Báo cáo vừa duyệt — 2026-11-26

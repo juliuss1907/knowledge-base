@@ -168,7 +168,9 @@
 
 **Lần duyệt gần nhất:** 2 đợt — (1) 2026-09-17 08:57: 7 báo cáo (09-14→09-16). (2) 2026-10-02: 3 báo cáo 10-01 (Output/Format/Hygiene). Cả hai đều là **duyệt để xử lý**, không phải xác nhận đã sửa. Lưu ý: 3 báo cáo 10-01 đã được Fix Agent **áp dụng** 10-02 10:52 — xem cột Action.
 
-**Pending reports awaiting review:** 0 theo bảng trạng thái; các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+**Pending reports awaiting review:** Ít nhất 1 báo cáo mới (Output 2026-12-03); các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+
+**Last updated (Output 2026-12-03 23:01 +0700):** Thêm báo cáo Output: 2 WARNING; quét cơ học 886 tệp, đọc chi tiết 4 tệp thay đổi.
 
 **Last updated (Hygiene 2026-12-02 23:30 +0700):** Thêm báo cáo Hygiene: 8 nhóm (4 ERROR, 4 WARNING); 313 phát hiện máy chưa gộp. Các nhóm tiếp tục từ báo cáo 12-01 đang chờ duyệt; không đồng nghĩa đã sửa.
 
@@ -446,6 +448,13 @@
 | ✅ APPLIED | 08-22 | Format | 392W | Applied 2026-08-24 — forward-ref only, archived; `archive/2026-08/` |
 | ✅ APPLIED | 08-22 | Hygiene | 2 (1E+1W) | Applied inline by Connor 08-23; report archived by Fix Agent 2026-08-24 — `archive/2026-08/` |
 ## Pending Reports
+
+### 🔍 Output Validation — 2026-12-03 (23:01)
+
+- **Report:** [2026-12-03_output-report.md](2026-12-03_output-report.md)
+- **Summary:** Quét cơ học 886 tệp, đọc chi tiết 4 tệp thay đổi; 2 WARNING, 0 ERROR, 0 INFO. Cả 5 vấn đề của báo cáo 12-01 đã được xử lý trong nội dung được nêu.
+- **Actions needed:** Quy thuộc hoặc kiểm chứng các khẳng định tuyệt đối về high agency và AI evals.
+- **Status:** pending
  
 ### ✅ Hygiene Inspection — 2026-11-21
 

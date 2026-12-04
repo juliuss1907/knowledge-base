@@ -1,29 +1,30 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: us-saudi-relations
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: us-saudi-relations
 
 Auto-generated index of all content with topic `us-saudi-relations`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (2)
 
-- [[kissinger-deal-1974]] — Kissinger Deal (1974-1975) (concept, main: #politic, sub: [#research, #opinion])
-- [[us-security-umbrella]] — US Security Umbrella (concept, main: #politic, sub: [#research, #opinion])
+- [[kissinger-deal-1974]] — main: #politic, sub: [#research, #opinion]
+- [[us-security-umbrella]] — main: #politic, sub: [#research, #opinion]
+
 
 ## Sources (0)
 
-None.
+No sources with this topic.
 
 ## Related topics
 
-No related topics.
+No related topics found.

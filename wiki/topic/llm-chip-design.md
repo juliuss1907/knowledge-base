@@ -1,29 +1,29 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: llm-chip-design
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: llm-chip-design
 
 Auto-generated index of all content with topic `llm-chip-design`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (2)
 
-- [[ai-chip-design]] — AI Chip Design (concept, main: #ai, sub: [#research, #tools])
-- [[openai-jalapeno]] — OpenAI Jalapeño (concept, main: #ai, sub: [#tools, #research])
+- [[ai-chip-design]] — main: #ai, sub: [#research, #tools]
+- [[openai-jalapeno]] — main: #ai, sub: [#tools, #research]
 
 ## Sources (1)
 
-- [[src_jalapeno-llms-for-chip-design]] — Jalapeño Shows Power of LLMs for Chip Design (source, main: #ai, sub: [#research, #tools])
+- [[src_jalapeno-llms-for-chip-design]] — main: #ai, sub: [#research, #tools]
 
 ## Related topics
 
-No related topics.
+No related topics found.

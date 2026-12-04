@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: deterministic-agent-guardrails
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: deterministic-agent-guardrails
 
 Auto-generated index of all content with topic `deterministic-agent-guardrails`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (1)
 
-- [[deterministic-agent-guardrails]] — Deterministic Agent Guardrails (concept, main: #ai, sub: [#coding, #automation, #research])
+- [[deterministic-agent-guardrails]] — main: #ai, sub: [#coding, #automation, #research]
 
 ## Sources (1)
 
-- [[src_all-code-is-slop-except-mine]] — All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI (source, main: #ai, sub: [#coding, #automation, #research])
+- [[src_all-code-is-slop-except-mine]] — main: #ai, sub: [#coding, #automation, #research]
 
 ## Related topics
 
-No related topics.
+No related topics found.

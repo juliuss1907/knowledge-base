@@ -1,30 +1,31 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: crypto-communications
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: crypto-communications
 
 Auto-generated index of all content with topic `crypto-communications`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (3)
 
-- [[proof-stack]] — Proof Stack (concept, main: #crypto, sub: [#opinion])
-- [[show-me-era]] — Show Me Era (concept, main: #crypto, sub: [#opinion])
-- [[two-track-communications]] — Two-Track Communications (concept, main: #crypto, sub: [#opinion])
+- [[proof-stack]] — main: #crypto, sub: [#opinion]
+- [[show-me-era]] — main: #crypto, sub: [#opinion]
+- [[two-track-communications]] — main: #crypto, sub: [#opinion]
+
 
 ## Sources (0)
 
-None.
+No sources with this topic.
 
 ## Related topics
 
-No related topics.
+No related topics found.

@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: systems-thinking-leadership
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: systems-thinking-leadership
 
 Auto-generated index of all content with topic `systems-thinking-leadership`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (0)
 
-None.
+No concepts with this topic.
 
 ## Sources (1)
 
-- [[src_systems-thinking-leadership]] — Today’s Most Crucial Leadership Skill Is Systems Thinking (source, main: #productivity, sub: [#research, #opinion, #tutorial])
+- [[src_systems-thinking-leadership]] — main: #productivity, sub: [#research, #opinion, #tutorial]
 
 ## Related topics
 
-No related topics.
+No related topics found.

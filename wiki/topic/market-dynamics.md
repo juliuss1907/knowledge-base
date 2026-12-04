@@ -1,29 +1,30 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: market-dynamics
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: market-dynamics
 
 Auto-generated index of all content with topic `market-dynamics`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (2)
 
-- [[dynamic-edge-trading]] — Dynamic Edge (Trading) (concept, main: #economic, sub: [#research, #opinion])
-- [[reflexivity-soros]] — Reflexivity (Soros) (concept, main: #economic, sub: [#research, #opinion])
+- [[dynamic-edge-trading]] — main: #economic, sub: [#research, #opinion]
+- [[reflexivity-soros]] — main: #economic, sub: [#research, #opinion]
+
 
 ## Sources (0)
 
-None.
+No sources with this topic.
 
 ## Related topics
 
-No related topics.
+No related topics found.

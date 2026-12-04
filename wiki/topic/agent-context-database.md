@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: agent-context-database
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: agent-context-database
 
 Auto-generated index of all content with topic `agent-context-database`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (1)
 
-- [[context-database]] — Context Database (concept, main: #ai, sub: [#tools, #automation])
+- [[context-database]] — main: #ai, sub: [#tools, #automation]
 
 ## Sources (1)
 
-- [[src_openviking]] — OpenViking: The Context Database for AI Agents (source, main: #ai, sub: [#tools, #automation])
+- [[src_openviking]] — main: #ai, sub: [#tools, #automation]
 
 ## Related topics
 
-No related topics.
+No related topics found.

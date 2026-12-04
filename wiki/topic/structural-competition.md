@@ -1,31 +1,31 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: structural-competition
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: structural-competition
 
 Auto-generated index of all content with topic `structural-competition`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (4)
 
-- [[four-layer-framework]] — Four-Layer Framework (concept, main: #politic, sub: [#research, #opinion])
-- [[industrial-scale]] — Industrial Scale (concept, main: #politic, sub: [#research, #opinion])
-- [[institutional-capacity]] — Institutional Capacity (concept, main: #politic, sub: [#research, #opinion])
-- [[structural-competition]] — Structural Competition (concept, main: #politic, sub: [#research, #opinion])
+- [[four-layer-framework]] — main: #politic, sub: [#research, #opinion]
+- [[industrial-scale]] — main: #politic, sub: [#research, #opinion]
+- [[institutional-capacity]] — main: #politic, sub: [#research, #opinion]
+- [[structural-competition]] — main: #politic, sub: [#research, #opinion]
 
 ## Sources (1)
 
-- [[src_why-i-write-about-structural-competition]] — Why I Write About Structural Competition (source, main: #politic, sub: [#opinion, #research])
+- [[src_why-i-write-about-structural-competition]] — main: #politic, sub: [#opinion, #research]
 
 ## Related topics
 
-No related topics.
+No related topics found.

@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: gcp-ai-startup-governance
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: gcp-ai-startup-governance
 
 Auto-generated index of all content with topic `gcp-ai-startup-governance`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (0)
 
-None.
+No concepts with this topic.
 
 ## Sources (1)
 
-- [[src_10-questions-for-your-startup-developers]] — 10 questions for your startup developers (source, main: #tech, sub: [#tools, #tutorial, #hack])
+- [[src_10-questions-for-your-startup-developers]] — main: #tech, sub: [#tools, #tutorial, #hack]
 
 ## Related topics
 
-No related topics.
+No related topics found.

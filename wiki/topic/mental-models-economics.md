@@ -1,30 +1,30 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: mental-models-economics
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: mental-models-economics
 
 Auto-generated index of all content with topic `mental-models-economics`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (3)
 
-- [[creative-destruction]] — Creative Destruction (Sáng tạo phá hủy) (concept, main: #economic, sub: [#research])
-- [[greshams-law]] — Gresham's Law (Định luật Gresham) (concept, main: #economic, sub: [#research])
-- [[opportunity-cost]] — Opportunity Cost (Chi phí cơ hội) (concept, main: #economic, sub: [#research])
+- [[creative-destruction]] — main: #economic, sub: [#research]
+- [[greshams-law]] — main: #economic, sub: [#research]
+- [[opportunity-cost]] — main: #economic, sub: [#research]
 
 ## Sources (1)
 
-- [[src_mental-models-of-economics]] — The Mental Models of Economics (source, main: #economic, sub: [#research])
+- [[src_mental-models-of-economics]] — main: #economic, sub: [#research]
 
 ## Related topics
 
-No related topics.
+No related topics found.

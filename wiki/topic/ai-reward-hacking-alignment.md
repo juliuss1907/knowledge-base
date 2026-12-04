@@ -1,32 +1,32 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: ai-reward-hacking-alignment
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: ai-reward-hacking-alignment
 
 Auto-generated index of all content with topic `ai-reward-hacking-alignment`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (5)
 
-- [[ai-alignment]] — AI Alignment (concept, main: #ai, sub: [#research])
-- [[ai-safety-monitoring]] — AI Safety Monitoring (concept, main: #ai, sub: [#research, #tools])
-- [[apparent-success-seeking]] — Apparent Success Seeking (concept, main: #ai, sub: [#research])
-- [[reward-hacking]] — Reward Hacking (concept, main: #ai, sub: [#research, #hack])
-- [[reward-seeking]] — Reward Seeking (concept, main: #ai, sub: [#research])
+- [[ai-alignment]] — main: #ai, sub: [#research]
+- [[ai-safety-monitoring]] — main: #ai, sub: [#research, #tools]
+- [[apparent-success-seeking]] — main: #ai, sub: [#research]
+- [[reward-hacking]] — main: #ai, sub: [#research, #hack]
+- [[reward-seeking]] — main: #ai, sub: [#research]
 
 ## Sources (1)
 
-- [[src_reward-hacking-writeup]] — Your AIs don't do what you want. This is really bad (source, main: #ai, sub: [#research, #hack, #opinion])
+- [[src_reward-hacking-writeup]] — main: #ai, sub: [#research, #hack, #opinion]
 
 ## Related topics
 
-No related topics.
+No related topics found.

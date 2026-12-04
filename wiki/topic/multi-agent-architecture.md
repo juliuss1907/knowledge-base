@@ -1,29 +1,30 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: multi-agent-architecture
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: multi-agent-architecture
 
 Auto-generated index of all content with topic `multi-agent-architecture`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (2)
 
-- [[agent-handoff]] — Agent Handoff (concept, main: #ai, sub: [#automation, #tools])
-- [[orchestrator-worker-validator]] — Orchestrator-Worker-Validator (concept, main: #ai, sub: [#automation, #tools])
+- [[agent-handoff]] — main: #ai, sub: [#automation, #tools]
+- [[orchestrator-worker-validator]] — main: #ai, sub: [#automation, #tools]
+
 
 ## Sources (0)
 
-None.
+No sources with this topic.
 
 ## Related topics
 
-No related topics.
+No related topics found.

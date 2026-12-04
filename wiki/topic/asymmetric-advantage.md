@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: asymmetric-advantage
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: asymmetric-advantage
 
 Auto-generated index of all content with topic `asymmetric-advantage`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (0)
 
-None.
+No concepts with this topic.
 
 ## Sources (1)
 
-- [[src_0xhvdes-seven-ways-to-get-ahead]] — 7 Ways to Get Ahead That Most People Ignore (source, main: #productivity, sub: [#strategy, #psychology])
+- [[src_0xhvdes-seven-ways-to-get-ahead]] — main: #productivity, sub: [#strategy, #psychology]
 
 ## Related topics
 
-No related topics.
+No related topics found.

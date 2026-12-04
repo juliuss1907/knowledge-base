@@ -1,29 +1,29 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: independent-investment-research
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: independent-investment-research
 
 Auto-generated index of all content with topic `independent-investment-research`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (2)
 
-- [[investment-conviction]] — Investment Conviction (concept, main: #investment, sub: [#psychology, #opinion])
-- [[outsourced-thinking]] — Outsourced Thinking (concept, main: #investment, sub: [#psychology, #opinion])
+- [[investment-conviction]] — main: #investment, sub: [#psychology, #opinion]
+- [[outsourced-thinking]] — main: #investment, sub: [#psychology, #opinion]
 
 ## Sources (1)
 
-- [[src_an-all-too-common-investment-story]] — An all too common investment story (source, main: #investment, sub: [#opinion, #psychology])
+- [[src_an-all-too-common-investment-story]] — main: #investment, sub: [#opinion, #psychology]
 
 ## Related topics
 
-No related topics.
+No related topics found.

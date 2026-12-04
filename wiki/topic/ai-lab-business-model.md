@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: ai-lab-business-model
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: ai-lab-business-model
 
 Auto-generated index of all content with topic `ai-lab-business-model`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (1)
 
-- [[ai-lab-business-model]] — AI Lab Business Model (concept, main: #ai, sub: [#research, #strategy])
+- [[ai-lab-business-model]] — main: #ai, sub: [#research, #strategy]
 
 ## Sources (1)
 
-- [[src_how-ai-labs-eventually-make-money]] — How Will AI Labs Eventually Make Money (source, main: #ai, sub: [#research, #strategy])
+- [[src_how-ai-labs-eventually-make-money]] — main: #ai, sub: [#research, #strategy]
 
 ## Related topics
 
-No related topics.
+No related topics found.

@@ -1,28 +1,29 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: active-thinking
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: active-thinking
 
 Auto-generated index of all content with topic `active-thinking`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (1)
 
-- [[active-thinking]] — Active Thinking (concept, main: #productivity, sub: [#opinion, #research])
+- [[active-thinking]] — main: #productivity, sub: [#opinion, #research]
+
 
 ## Sources (0)
 
-None.
+No sources with this topic.
 
 ## Related topics
 
-No related topics.
+No related topics found.

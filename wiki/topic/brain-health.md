@@ -1,29 +1,30 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: brain-health
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: brain-health
 
 Auto-generated index of all content with topic `brain-health`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (2)
 
-- [[brain-rot]] — Brain Rot (concept, main: #health, sub: [#psychology, #research])
-- [[cognitive-load-theory]] — Cognitive Load Theory (concept, main: #health, sub: [#psychology, #research])
+- [[brain-rot]] — main: #health, sub: [#psychology, #research]
+- [[cognitive-load-theory]] — main: #health, sub: [#psychology, #research]
+
 
 ## Sources (0)
 
-None.
+No sources with this topic.
 
 ## Related topics
 
-No related topics.
+No related topics found.

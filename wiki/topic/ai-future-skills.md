@@ -1,30 +1,30 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: ai-future-skills
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: ai-future-skills
 
 Auto-generated index of all content with topic `ai-future-skills`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (3)
 
-- [[high-agency]] — High Agency (Năng lực Chủ thể Cao) (concept, main: #productivity, sub: [#psychology])
-- [[meaning-through-work]] — Six Domains of Life (6 Lĩnh vực Tạo ra Ý nghĩa Cuộc sống) (concept, main: #productivity, sub: [#health, #psychology])
-- [[vibe-coding]] — Vibe Coding (concept, main: #ai, sub: [#tools, #vibecode])
+- [[high-agency]] — main: #productivity, sub: [#psychology]
+- [[meaning-through-work]] — main: #productivity, sub: [#health, #psychology]
+- [[vibe-coding]] — main: #ai, sub: [#tools, #vibecode]
 
 ## Sources (1)
 
-- [[src_ai-future-skills]] — Most High-Income Skills Will Be Irrelevant in 10 Years (Learn These 4 Skills Instead) (source, main: #ai, sub: [#opinion, #tools])
+- [[src_ai-future-skills]] — main: #ai, sub: [#opinion, #tools]
 
 ## Related topics
 
-No related topics.
+No related topics found.

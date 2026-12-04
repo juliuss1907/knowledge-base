@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: procrastination-nervous-system
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: procrastination-nervous-system
 
 Auto-generated index of all content with topic `procrastination-nervous-system`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (1)
 
-- [[procrastination-as-misregulation]] — Procrastination as Misregulation (concept, main: #health, sub: [#psychology, #research])
+- [[procrastination-as-misregulation]] — main: #health, sub: [#psychology, #research]
 
 ## Sources (1)
 
-- [[src_why-you-never-start-its-not-about-motivation]] — Why You Never Start (It's Not About Motivation) (source, main: #health, sub: [#psychology, #research])
+- [[src_why-you-never-start-its-not-about-motivation]] — main: #health, sub: [#psychology, #research]
 
 ## Related topics
 
-No related topics.
+No related topics found.

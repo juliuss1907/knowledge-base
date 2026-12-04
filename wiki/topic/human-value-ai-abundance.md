@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: human-value-ai-abundance
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: human-value-ai-abundance
 
 Auto-generated index of all content with topic `human-value-ai-abundance`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (0)
 
-None.
+No concepts with this topic.
 
 ## Sources (1)
 
-- [[src_what-becomes-valuable-when-intelligence-is-cheap]] — What Becomes Valuable When Intelligence Is Cheap? (source, main: #ai, sub: [#opinion, #research])
+- [[src_what-becomes-valuable-when-intelligence-is-cheap]] — main: #ai, sub: [#opinion, #research]
 
 ## Related topics
 
-No related topics.
+No related topics found.

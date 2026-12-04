@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: nuclear-deterrence
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: nuclear-deterrence
 
 Auto-generated index of all content with topic `nuclear-deterrence`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (1)
 
-- [[mutually-assured-destruction]] — Mutually Assured Destruction (MAD - Hủy diệt lẫn nhau) (concept, main: #politic, sub: [#research, #hack])
+- [[mutually-assured-destruction]] — main: #politic, sub: [#research, #hack]
 
 ## Sources (1)
 
-- [[src_mutually-assured-destruction]] — Mutually Assured Destruction: When Not to Play (source, main: #politic, sub: [#research, #hack])
+- [[src_mutually-assured-destruction]] — main: #politic, sub: [#research, #hack]
 
 ## Related topics
 
-No related topics.
+No related topics found.

@@ -1,29 +1,29 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: charlie-munger-learning-method
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: charlie-munger-learning-method
 
 Auto-generated index of all content with topic `charlie-munger-learning-method`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (0)
 
-None.
+No concepts with this topic.
 
 ## Sources (2)
 
-- [[src_giai-thich-sau-phuong-phap-hoc-charlie-munger]] — Giải thích sâu phương pháp học Charlie Munger — Notes của Julius (source, main: #productivity, sub: [#psychology, #research])
-- [[src_learn-anything-like-charlie-munger]] — The Learning Method Charlie Munger Never Wrote Down (But Lived By) (source, main: #productivity, sub: [#psychology, #research])
+- [[src_giai-thich-sau-phuong-phap-hoc-charlie-munger]] — main: #productivity, sub: [#psychology, #research]
+- [[src_learn-anything-like-charlie-munger]] — main: #productivity, sub: [#psychology, #research]
 
 ## Related topics
 
-No related topics.
+No related topics found.

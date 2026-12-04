@@ -1,31 +1,31 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: vectors-fundamentals
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: vectors-fundamentals
 
 Auto-generated index of all content with topic `vectors-fundamentals`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (4)
 
-- [[coordinate-systems]] — Coordinate Systems (concept, main: #ai, sub: [#tutorial, #research, #coding])
-- [[scalar-multiplication]] — Scalar Multiplication (concept, main: #ai, sub: [#tutorial, #research, #coding])
-- [[vector-addition]] — Vector Addition (concept, main: #ai, sub: [#tutorial, #research, #coding])
-- [[vectors]] — Vectors (concept, main: #ai, sub: [#tutorial, #research, #coding])
+- [[coordinate-systems]] — main: #ai, sub: [#tutorial, #research, #coding]
+- [[scalar-multiplication]] — main: #ai, sub: [#tutorial, #research, #coding]
+- [[vector-addition]] — main: #ai, sub: [#tutorial, #research, #coding]
+- [[vectors]] — main: #ai, sub: [#tutorial, #research, #coding]
 
 ## Sources (1)
 
-- [[src_vectors-what-even-are-they-3b1b]] — Vectors, what even are they? — Linear Algebra Chapter 1 (source, main: #ai, sub: [#tutorial, #research, #coding])
+- [[src_vectors-what-even-are-they-3b1b]] — main: #ai, sub: [#tutorial, #research, #coding]
 
 ## Related topics
 
-No related topics.
+No related topics found.

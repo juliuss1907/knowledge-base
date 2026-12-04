@@ -1,31 +1,31 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: iatrogenics-naive-interventionism
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: iatrogenics-naive-interventionism
 
 Auto-generated index of all content with topic `iatrogenics-naive-interventionism`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (4)
 
-- [[iatrogenics]] — Iatrogenics (concept, main: #system, sub: [#psychology, #opinion])
-- [[naive-interventionism]] — Naive Interventionism (concept, main: #system, sub: [#psychology, #opinion])
-- [[primum-non-nocere]] — Primum Non Nocere (concept, main: #system, sub: [#psychology, #opinion])
-- [[skin-in-the-game]] — Skin in the Game (concept, main: #system, sub: [#psychology, #opinion])
+- [[iatrogenics]] — main: #system, sub: [#psychology, #opinion]
+- [[naive-interventionism]] — main: #system, sub: [#psychology, #opinion]
+- [[primum-non-nocere]] — main: #system, sub: [#psychology, #opinion]
+- [[skin-in-the-game]] — main: #system, sub: [#psychology, #opinion]
 
 ## Sources (1)
 
-- [[src_iatrogenics-farnam-street]] — Iatrogenics: Why Intervention Often Leads to Worse Outcomes (source, main: #system, sub: [#psychology, #opinion])
+- [[src_iatrogenics-farnam-street]] — main: #system, sub: [#psychology, #opinion]
 
 ## Related topics
 
-No related topics.
+No related topics found.

@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: mental-models-feedback
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: mental-models-feedback
 
 Auto-generated index of all content with topic `mental-models-feedback`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (1)
 
-- [[feedback-loops]] — Feedback Loops (Vòng lặp phản hồi) (concept, main: #productivity, sub: [#research])
+- [[feedback-loops]] — main: #productivity, sub: [#research]
 
 ## Sources (1)
 
-- [[src_feedback-loops-mental-model]] — Mental Model: Feedback Loops (source, main: #productivity, sub: [#research])
+- [[src_feedback-loops-mental-model]] — main: #productivity, sub: [#research]
 
 ## Related topics
 
-No related topics.
+No related topics found.

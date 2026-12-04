@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: pivot-vs-persist
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: pivot-vs-persist
 
 Auto-generated index of all content with topic `pivot-vs-persist`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (1)
 
-- [[pivot-vs-persist]] — Pivot vs Persist (concept, main: #productivity, sub: [#psychology])
+- [[pivot-vs-persist]] — main: #productivity, sub: [#psychology]
 
 ## Sources (1)
 
-- [[src_pivot-vs-persist-framework]] — Khi Nào Nên Đổi Hướng: Pivot vs Persist (source, main: #productivity, sub: [#psychology])
+- [[src_pivot-vs-persist-framework]] — main: #productivity, sub: [#psychology]
 
 ## Related topics
 
-No related topics.
+No related topics found.

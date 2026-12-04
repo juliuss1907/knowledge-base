@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: measurable-outcomes
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: measurable-outcomes
 
 Auto-generated index of all content with topic `measurable-outcomes`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (1)
 
-- [[measurable-outcomes]] — Measurable Outcomes (Kết Quả Định Lượng Được) (concept, main: #productivity, sub: [#system, #coding])
+- [[measurable-outcomes]] — main: #productivity, sub: [#system, #coding]
 
 ## Sources (1)
 
-- [[src_tao-ket-qua-dinh-luong-duoc]] — Tạo "Kết Quả Định Lượng Được" — Cách Thực Hiện Cụ Thể (source, main: #productivity, sub: [#system, #coding])
+- [[src_tao-ket-qua-dinh-luong-duoc]] — main: #productivity, sub: [#system, #coding]
 
 ## Related topics
 
-No related topics.
+No related topics found.

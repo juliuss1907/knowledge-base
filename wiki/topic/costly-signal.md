@@ -1,28 +1,29 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: costly-signal
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: costly-signal
 
 Auto-generated index of all content with topic `costly-signal`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (1)
 
-- [[costly-signal]] — Costly Signal (concept, main: #productivity, sub: [#psychology, #strategy, #system])
+- [[costly-signal]] — main: #productivity, sub: [#psychology, #strategy, #system]
+
 
 ## Sources (0)
 
-None.
+No sources with this topic.
 
 ## Related topics
 
-No related topics.
+No related topics found.

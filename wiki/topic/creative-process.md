@@ -1,29 +1,30 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: creative-process
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: creative-process
 
 Auto-generated index of all content with topic `creative-process`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (2)
 
-- [[creative-overwhelm]] — Creative Overwhelm (concept, main: #productivity, sub: [#psychology])
-- [[separation-of-creation-and-judgment]] — Separation of Creation and Judgment (concept, main: #productivity, sub: [#psychology])
+- [[creative-overwhelm]] — main: #productivity, sub: [#psychology]
+- [[separation-of-creation-and-judgment]] — main: #productivity, sub: [#psychology]
+
 
 ## Sources (0)
 
-None.
+No sources with this topic.
 
 ## Related topics
 
-No related topics.
+No related topics found.

@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: ai-ui-design
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: ai-ui-design
 
 Auto-generated index of all content with topic `ai-ui-design`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (1)
 
-- [[google-ai-studio]] — Google AI Studio (concept, main: #tech, sub: [#tools, #vibecode])
+- [[google-ai-studio]] — main: #tech, sub: [#tools, #vibecode]
 
 ## Sources (1)
 
-- [[src_ai-ui-design-8-ways-vibe-coded-apps]] — AI UI design: 8 ways to make vibe-coded apps look better (source, main: #tech, sub: [#vibecode, #tutorial])
+- [[src_ai-ui-design-8-ways-vibe-coded-apps]] — main: #tech, sub: [#vibecode, #tutorial]
 
 ## Related topics
 
-No related topics.
+No related topics found.

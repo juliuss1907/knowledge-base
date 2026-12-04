@@ -1,28 +1,29 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: model-vs-harness-adoption
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: model-vs-harness-adoption
 
 Auto-generated index of all content with topic `model-vs-harness-adoption`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (1)
 
-- [[model-vs-harness-adoption]] — Model vs Harness Adoption (concept, main: #ai, sub: [#strategy, #tools])
+- [[model-vs-harness-adoption]] — main: #ai, sub: [#strategy, #tools]
+
 
 ## Sources (0)
 
-None.
+No sources with this topic.
 
 ## Related topics
 
-No related topics.
+No related topics found.

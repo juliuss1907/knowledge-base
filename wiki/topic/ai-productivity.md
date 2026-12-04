@@ -1,33 +1,33 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: ai-productivity
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: ai-productivity
 
 Auto-generated index of all content with topic `ai-productivity`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (6)
 
-- [[closed-loop-system]] — Closed Loop System (concept, main: #system, sub: [#automation, #tools])
-- [[codified-taste]] — Codified Taste (concept, main: #system, sub: [#automation, #tools])
-- [[loop-ownership]] — Loop Ownership (concept, main: #system, sub: [#automation, #research])
-- [[shift-left-testing]] — Shift Left Testing (concept, main: #system, sub: [#automation, #tools])
-- [[skill-atrophy]] — Skill Atrophy (concept, main: #ai, sub: [#opinion, #tools])
-- [[taste-holders]] — Taste Holders (concept, main: #system, sub: [#automation, #opinion])
+- [[closed-loop-system]] — main: #system, sub: [#automation, #tools]
+- [[codified-taste]] — main: #system, sub: [#automation, #tools]
+- [[loop-ownership]] — main: #system, sub: [#automation, #research]
+- [[shift-left-testing]] — main: #system, sub: [#automation, #tools]
+- [[skill-atrophy]] — main: #ai, sub: [#opinion, #tools]
+- [[taste-holders]] — main: #system, sub: [#automation, #opinion]
 
 ## Sources (1)
 
-- [[src_how-ai-productivity-fails]] — How AI Productivity Fails (source, main: #ai, sub: [#tools, #automation, #opinion])
+- [[src_how-ai-productivity-fails]] — main: #ai, sub: [#tools, #automation, #opinion]
 
 ## Related topics
 
-No related topics.
+No related topics found.

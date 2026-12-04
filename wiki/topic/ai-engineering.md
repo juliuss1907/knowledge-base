@@ -1,29 +1,30 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: ai-engineering
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: ai-engineering
 
 Auto-generated index of all content with topic `ai-engineering`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (2)
 
-- [[alignment-engineering]] — Alignment Engineering (concept, main: #ai, sub: [#system, #research])
-- [[loop-native-factory]] — Loop Native Factory (concept, main: #ai, sub: [#vibecode, #system])
+- [[alignment-engineering]] — main: #ai, sub: [#system, #research]
+- [[loop-native-factory]] — main: #ai, sub: [#vibecode, #system]
+
 
 ## Sources (0)
 
-None.
+No sources with this topic.
 
 ## Related topics
 
-No related topics.
+No related topics found.

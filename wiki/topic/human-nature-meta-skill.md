@@ -1,29 +1,29 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: human-nature-meta-skill
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: human-nature-meta-skill
 
 Auto-generated index of all content with topic `human-nature-meta-skill`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (2)
 
-- [[levels-of-awareness]] — Levels of Awareness (Eugene Schwartz) (concept, main: #productivity, sub: [#psychology, #opinion])
-- [[persuasion-psychology]] — Persuasion Psychology (concept, main: #productivity, sub: [#psychology, #opinion])
+- [[levels-of-awareness]] — main: #productivity, sub: [#psychology, #opinion]
+- [[persuasion-psychology]] — main: #productivity, sub: [#psychology, #opinion]
 
 ## Sources (1)
 
-- [[src_most-profitable-skill-human-nature-dan-koe]] — The most profitable skill of the 21st century (not AI) (source, main: #productivity, sub: [#psychology, #opinion])
+- [[src_most-profitable-skill-human-nature-dan-koe]] — main: #productivity, sub: [#psychology, #opinion]
 
 ## Related topics
 
-No related topics.
+No related topics found.

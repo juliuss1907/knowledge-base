@@ -1,30 +1,30 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: optionality-paradox
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: optionality-paradox
 
 Auto-generated index of all content with topic `optionality-paradox`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (3)
 
-- [[real-options-theory]] — Real Options Theory (concept, main: #productivity, sub: [#psychology, #research])
-- [[reversibility-paradox]] — Reversibility Paradox (concept, main: #productivity, sub: [#psychology, #research])
-- [[synthetic-happiness]] — Synthetic Happiness (concept, main: #productivity, sub: [#psychology, #research])
+- [[real-options-theory]] — main: #productivity, sub: [#psychology, #research]
+- [[reversibility-paradox]] — main: #productivity, sub: [#psychology, #research]
+- [[synthetic-happiness]] — main: #productivity, sub: [#psychology, #research]
 
 ## Sources (1)
 
-- [[src_how-to-live-without-options]] — How to Live Without Options — and Why It's the Key to Happiness (source, main: #productivity, sub: [#psychology, #opinion, #research])
+- [[src_how-to-live-without-options]] — main: #productivity, sub: [#psychology, #opinion, #research]
 
 ## Related topics
 
-No related topics.
+No related topics found.

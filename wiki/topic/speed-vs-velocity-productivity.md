@@ -1,29 +1,29 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: speed-vs-velocity-productivity
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: speed-vs-velocity-productivity
 
 Auto-generated index of all content with topic `speed-vs-velocity-productivity`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (2)
 
-- [[focus]] — Focus (concept, main: #productivity, sub: [#automation])
-- [[speed-vs-velocity]] — Speed vs Velocity (concept, main: #productivity, sub: [#automation, #tutorial])
+- [[focus]] — main: #productivity, sub: [#automation]
+- [[speed-vs-velocity]] — main: #productivity, sub: [#automation, #tutorial]
 
 ## Sources (1)
 
-- [[src_speed-velocity]] — The Difference Between Speed and Velocity: Getting Stuff Done (source, main: #productivity, sub: [#automation, #tutorial])
+- [[src_speed-velocity]] — main: #productivity, sub: [#automation, #tutorial]
 
 ## Related topics
 
-No related topics.
+No related topics found.

@@ -1,28 +1,28 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: ui-component-library
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: ui-component-library
 
 Auto-generated index of all content with topic `ui-component-library`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (1)
 
-- [[ui-component-library]] — UI Component Library (concept, main: #tech, sub: [#tools, #coding])
+- [[ui-component-library]] — main: #tech, sub: [#tools, #coding]
 
 ## Sources (1)
 
-- [[src_threeui]] — ThreeUI Community (source, main: #tech, sub: [#tools, #coding])
+- [[src_threeui]] — main: #tech, sub: [#tools, #coding]
 
 ## Related topics
 
-No related topics.
+No related topics found.

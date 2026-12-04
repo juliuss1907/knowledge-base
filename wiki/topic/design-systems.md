@@ -1,28 +1,29 @@
 ---
 type: index
 scope: topic
-parent: [[topic]]
+parent: "[[topic]]"
 topic: design-systems
 auto_generated: true
-last_updated: 2026-12-03
+last_updated: 2026-12-04
 ---
 
 # Topic: design-systems
 
 Auto-generated index of all content with topic `design-systems`.
 
-Last updated: 2026-12-03 21:00:00
+Last updated: 2026-12-04 21:00:38
 
 ---
 
 ## Concepts (1)
 
-- [[design-systems]] — Design Systems (concept, main: #tech, sub: [#tools, #coding])
+- [[design-systems]] — main: #tech, sub: [#tools, #coding]
+
 
 ## Sources (0)
 
-None.
+No sources with this topic.
 
 ## Related topics
 
-No related topics.
+No related topics found.

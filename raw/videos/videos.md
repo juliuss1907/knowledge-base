@@ -20,12 +20,13 @@ Video content from YouTube and other platforms.
 
 ## Stats
 
-- Total: 16 files
-- By status: 10 processed, 6 unprocessed
-- By date: 4 this week, 5 this month
-- Last updated: 2026-11-30
+- Total: 17 files
+- By status: 16 processed, 1 unprocessed
+- By date: 1 this week, 1 this month
+- Last updated: 2026-12-05
 
 ## Items
+- [[2026-12-04_stop-prompting-start-delegating]] — Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory (unprocessed)
 - [[2026-11-26_execution-is-free-how-ambitious-are-you-jason-liu]] — Execution Is Free. How Ambitious Are You? — Jason Liu, OpenAI (unprocessed)
 - [[2026-11-29_true-cost-of-ai-coding]] — The True Cost of AI Coding — Scott Tolinski, Syntax (unprocessed)
 - [[2026-11-25_how-21-people-built-100m-agent-company]] — How 21 People Built a $100M+ Agent Company — Quinn Slack, Amp (unprocessed)

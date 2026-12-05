@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: embodied-knowledge
 auto_generated: true
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 ---
 
 # Topic: embodied-knowledge
 
 Auto-generated index of all content with topic `embodied-knowledge`.
 
-Last updated: 2026-12-04 21:00:38
+Last updated: 2026-12-05 21:01:05
 
 ---
 
@@ -19,11 +19,8 @@ Last updated: 2026-12-04 21:00:38
 
 - [[embodied-knowledge]] — main: #productivity, sub: [#psychology, #opinion]
 
-
 ## Sources (0)
-
-No sources with this topic.
 
 ## Related topics
 
-No related topics found.
+No topics share files with `embodied-knowledge` yet.

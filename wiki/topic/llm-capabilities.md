@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: llm-capabilities
 auto_generated: true
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 ---
 
 # Topic: llm-capabilities
 
 Auto-generated index of all content with topic `llm-capabilities`.
 
-Last updated: 2026-12-04 21:00:38
+Last updated: 2026-12-05 21:01:05
 
 ---
 
@@ -19,11 +19,8 @@ Last updated: 2026-12-04 21:00:38
 
 - [[long-context-models]] — main: #ai, sub: [#research, #coding]
 
-
 ## Sources (0)
-
-No sources with this topic.
 
 ## Related topics
 
-No related topics found.
+No topics share files with `llm-capabilities` yet.

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: human-nature-meta-skill
 auto_generated: true
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 ---
 
 # Topic: human-nature-meta-skill
 
 Auto-generated index of all content with topic `human-nature-meta-skill`.
 
-Last updated: 2026-12-04 21:00:38
+Last updated: 2026-12-05 21:01:05
 
 ---
 
@@ -26,4 +26,4 @@ Last updated: 2026-12-04 21:00:38
 
 ## Related topics
 
-No related topics found.
+No topics share files with `human-nature-meta-skill` yet.

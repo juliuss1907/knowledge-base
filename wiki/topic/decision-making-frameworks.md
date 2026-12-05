@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: decision-making-frameworks
 auto_generated: true
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 ---
 
 # Topic: decision-making-frameworks
 
 Auto-generated index of all content with topic `decision-making-frameworks`.
 
-Last updated: 2026-12-04 21:00:38
+Last updated: 2026-12-05 21:01:05
 
 ---
 
@@ -23,11 +23,8 @@ Last updated: 2026-12-04 21:00:38
 - [[small-bets-strategy]] — main: #productivity, sub: [#psychology]
 - [[type-1-vs-type-2-decisions]] — main: #productivity, sub: [#psychology]
 
-
 ## Sources (0)
-
-No sources with this topic.
 
 ## Related topics
 
-No related topics found.
+No topics share files with `decision-making-frameworks` yet.

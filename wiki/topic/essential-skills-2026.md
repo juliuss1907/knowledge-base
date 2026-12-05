@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: essential-skills-2026
 auto_generated: true
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 ---
 
 # Topic: essential-skills-2026
 
 Auto-generated index of all content with topic `essential-skills-2026`.
 
-Last updated: 2026-12-04 21:00:38
+Last updated: 2026-12-05 21:01:05
 
 ---
 
@@ -27,4 +27,4 @@ Last updated: 2026-12-04 21:00:38
 
 ## Related topics
 
-No related topics found.
+No topics share files with `essential-skills-2026` yet.

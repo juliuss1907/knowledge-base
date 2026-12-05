@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: financial-statement-analysis
 auto_generated: true
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 ---
 
 # Topic: financial-statement-analysis
 
 Auto-generated index of all content with topic `financial-statement-analysis`.
 
-Last updated: 2026-12-04 21:00:38
+Last updated: 2026-12-05 21:01:05
 
 ---
 
@@ -29,4 +29,4 @@ Last updated: 2026-12-04 21:00:38
 
 ## Related topics
 
-No related topics found.
+No topics share files with `financial-statement-analysis` yet.

@@ -3405,3 +3405,12 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 
 ## 2026-12-04 21:00:38 +07:00 — Index format completion
 - Added empty Concepts/Sources and Related topics sections where needed in topic indexes to satisfy the index-agent structure.
+
+## 2026-12-05 21:01:05 +07:00 — Indexed
+- Scanned: 649 concepts + 237 sources = 886 total
+- Tags indexed: 24 (9 Pool A + 18 Pool B active roles; 24 unique tags)
+- Topics indexed: 288
+- Orphans deleted: 0
+- Errors: 0
+- Invalid tags flagged: 0
+- Index format completion: Added required `Related topics` sections to 288 topic files without overlaps.

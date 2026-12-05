@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: petrodollar-collapse
 auto_generated: true
-last_updated: 2026-12-04
+last_updated: 2026-12-05
 ---
 
 # Topic: petrodollar-collapse
 
 Auto-generated index of all content with topic `petrodollar-collapse`.
 
-Last updated: 2026-12-04 21:00:38
+Last updated: 2026-12-05 21:01:05
 
 ---
 
@@ -26,4 +26,4 @@ Last updated: 2026-12-04 21:00:38
 
 ## Related topics
 
-No related topics found.
+No topics share files with `petrodollar-collapse` yet.

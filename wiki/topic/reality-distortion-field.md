@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: reality-distortion-field
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: reality-distortion-field
 
 Auto-generated index of all content with topic `reality-distortion-field`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 
@@ -20,6 +20,8 @@ Last updated: 2026-12-05 21:01:05
 - [[reality-distortion-field]] — main: #productivity, sub: [#psychology]
 
 ## Sources (0)
+
+
 
 ## Related topics
 

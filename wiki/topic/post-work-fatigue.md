@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: post-work-fatigue
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: post-work-fatigue
 
 Auto-generated index of all content with topic `post-work-fatigue`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 

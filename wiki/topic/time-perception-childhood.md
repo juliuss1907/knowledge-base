@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: time-perception-childhood
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: time-perception-childhood
 
 Auto-generated index of all content with topic `time-perception-childhood`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 

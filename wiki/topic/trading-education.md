@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: trading-education
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: trading-education
 
 Auto-generated index of all content with topic `trading-education`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 
@@ -20,6 +20,8 @@ Last updated: 2026-12-05 21:01:05
 - [[retail-trading-fantasy]] — main: #economic, sub: [#opinion, #psychology]
 
 ## Sources (0)
+
+
 
 ## Related topics
 

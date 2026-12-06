@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: agent-native-operations
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: agent-native-operations
 
 Auto-generated index of all content with topic `agent-native-operations`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 

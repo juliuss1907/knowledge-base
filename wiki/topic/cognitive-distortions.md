@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: cognitive-distortions
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: cognitive-distortions
 
 Auto-generated index of all content with topic `cognitive-distortions`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 
@@ -20,6 +20,8 @@ Last updated: 2026-12-05 21:01:05
 - [[cognitive-distortions]] — main: #productivity, sub: [#psychology]
 
 ## Sources (0)
+
+
 
 ## Related topics
 

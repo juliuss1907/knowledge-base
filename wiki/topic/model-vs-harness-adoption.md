@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: model-vs-harness-adoption
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: model-vs-harness-adoption
 
 Auto-generated index of all content with topic `model-vs-harness-adoption`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 
@@ -20,6 +20,8 @@ Last updated: 2026-12-05 21:01:05
 - [[model-vs-harness-adoption]] — main: #ai, sub: [#strategy, #tools]
 
 ## Sources (0)
+
+
 
 ## Related topics
 

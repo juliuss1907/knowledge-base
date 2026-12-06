@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: semiconductor-industry
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: semiconductor-industry
 
 Auto-generated index of all content with topic `semiconductor-industry`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 
@@ -20,6 +20,8 @@ Last updated: 2026-12-05 21:01:05
 - [[semiconductor-industry-consolidation]] — main: #economic, sub: [#tools]
 
 ## Sources (0)
+
+
 
 ## Related topics
 

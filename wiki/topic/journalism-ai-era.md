@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: journalism-ai-era
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: journalism-ai-era
 
 Auto-generated index of all content with topic `journalism-ai-era`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 

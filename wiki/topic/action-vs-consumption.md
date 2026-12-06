@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: action-vs-consumption
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: action-vs-consumption
 
 Auto-generated index of all content with topic `action-vs-consumption`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 
@@ -20,6 +20,8 @@ Last updated: 2026-12-05 21:01:05
 - [[consumption-vs-action]] — main: #health, sub: [#psychology]
 
 ## Sources (0)
+
+
 
 ## Related topics
 

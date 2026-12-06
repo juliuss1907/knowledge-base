@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-motion-design-pipeline
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: ai-motion-design-pipeline
 
 Auto-generated index of all content with topic `ai-motion-design-pipeline`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 

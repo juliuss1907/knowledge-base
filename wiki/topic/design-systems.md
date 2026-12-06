@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: design-systems
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: design-systems
 
 Auto-generated index of all content with topic `design-systems`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 
@@ -20,6 +20,8 @@ Last updated: 2026-12-05 21:01:05
 - [[design-systems]] — main: #tech, sub: [#tools, #coding]
 
 ## Sources (0)
+
+
 
 ## Related topics
 

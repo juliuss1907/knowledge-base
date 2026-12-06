@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: brain-health
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: brain-health
 
 Auto-generated index of all content with topic `brain-health`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 
@@ -21,6 +21,8 @@ Last updated: 2026-12-05 21:01:05
 - [[cognitive-load-theory]] — main: #health, sub: [#psychology, #research]
 
 ## Sources (0)
+
+
 
 ## Related topics
 

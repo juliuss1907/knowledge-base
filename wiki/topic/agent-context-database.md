@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: agent-context-database
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: agent-context-database
 
 Auto-generated index of all content with topic `agent-context-database`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 

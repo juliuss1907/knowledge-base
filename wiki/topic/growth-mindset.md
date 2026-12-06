@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: growth-mindset
 auto_generated: true
-last_updated: 2026-12-05
+last_updated: 2026-12-06
 ---
 
 # Topic: growth-mindset
 
 Auto-generated index of all content with topic `growth-mindset`.
 
-Last updated: 2026-12-05 21:01:05
+Last updated: 2026-12-06 21:01:53
 
 ---
 
@@ -22,6 +22,8 @@ Last updated: 2026-12-05 21:01:05
 - [[productive-discomfort]] — main: #productivity, sub: [#psychology, #opinion]
 
 ## Sources (0)
+
+
 
 ## Related topics
 

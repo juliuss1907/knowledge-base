@@ -3414,3 +3414,10 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 - Errors: 0
 - Invalid tags flagged: 0
 - Index format completion: Added required `Related topics` sections to 288 topic files without overlaps.
+## 2026-12-06 08:00:00 — Compiled
+
+- **Raw:** [[raw/videos/2026-12-04_stop-prompting-start-delegating.md]]
+- **Source note:** [[wiki/sources/src_stop-prompting-start-delegating.md]]
+- **Concepts:** [factory-workstreams, shared-agent-workspace, orchestrator-worker-validator, agent-handoff, agentic-coding]
+- **Tags applied:** main=#ai, sub=[#tools, #automation, #coding], topic=factory-workstreams
+- **Action:** created 2 concept files, updated 3 concept files

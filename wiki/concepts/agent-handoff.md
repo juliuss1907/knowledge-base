@@ -4,9 +4,8 @@ status: reviewed
 main_tag: ai
 sub_tags: [automation, tools]
 topic: multi-agent-architecture
-sources:
-  - "[[src_luke-alvoeiro-multi-agent-architecture-factory]]"
-last_updated: 2026-05-28
+sources: ["[[src_luke-alvoeiro-multi-agent-architecture-factory]]", "[[src_stop-prompting-start-delegating]]"]
+last_updated: 2026-12-06
 ---
 
 # Agent Handoff
@@ -22,15 +21,20 @@ Process chuyển control từ agent này sang agent khác trong multi-agent syst
 - Handoff triggers: completion, escalation, error
 - Synchronous vs asynchronous handoffs
 - Used trong Factory Missions cho complex workflows
+- Shared filesystem có thể làm handoff artifact bền vững: plans, notes, decisions và outputs vẫn sẵn cho agent hoặc human tiếp quản sau đó.
+- Handoff tốt cần làm rõ mức autonomy, điều kiện escalate và bằng chứng validation, đặc biệt trong migration hoặc workflow chạy dài.
 
 ## Related concepts
 
 - [[orchestrator-worker-validator]]
 - [[factory-missions]]
 - [[validation-contract]]
+- [[shared-agent-workspace]]
+- [[factory-workstreams]]
 
 ## Sources
 
 - [[src_luke-alvoeiro-multi-agent-architecture-factory]]
+- [[src_stop-prompting-start-delegating]]
 
 ## Notes

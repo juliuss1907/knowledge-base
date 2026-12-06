@@ -4,8 +4,8 @@ status: draft
 main_tag: ai
 sub_tags: [coding, tools]
 topic: fable-finding-unknowns
-sources: ["[[src_field-guide-to-fable-finding-unknowns]]", "[[src_ai-engineering-skills-map]]", "[[src_unreasonable-effectiveness-of-html]]", "[[src_pstack-cursor-engineer-ships-code-with-ai]]", "[[src_all-code-is-slop-except-mine]]", "[[src_true-cost-of-ai-coding]]"]
-last_updated: 2026-12-01
+sources: ["[[src_field-guide-to-fable-finding-unknowns]]", "[[src_ai-engineering-skills-map]]", "[[src_unreasonable-effectiveness-of-html]]", "[[src_pstack-cursor-engineer-ships-code-with-ai]]", "[[src_all-code-is-slop-except-mine]]", "[[src_true-cost-of-ai-coding]]", "[[src_stop-prompting-start-delegating]]"]
+last_updated: 2026-12-06
 ---
 
 # Agentic Coding
@@ -31,6 +31,8 @@ Agentic Coding là kỹ năng lập trình với AI agent — không chỉ đơn
 - Workflow chuyên biệt như Pstack kết hợp tìm hiểu codebase, thiết kế đa model, TDD, verification và giao PR để giảm việc agent phải tự suy đoán quy trình.
 - Khi tăng tự động hóa, chất lượng phụ thuộc vào guardrails có thể thực thi và verification artifacts hơn là chỉ tăng số lượng agent hoặc PR.
 - Tăng parallelism không mặc định tăng hiệu quả: nhiều agent cùng lúc có thể làm tăng context switching, decision fatigue và kéo người dùng vào vòng kiểm tra liên tục; cần giới hạn luồng theo khả năng review thực tế.
+- Với dự án dài hạn, developer có thể giao direction cho orchestrator thay vì viết prompt cho từng bước; đổi lại phải đặt goal, guardrails, mức autonomy và điểm human steering rõ ràng.
+- Shared workspace cho plans, handoffs và learnings giúp nhiều agent giữ context chung, nhưng không thay thế validation loops hoặc trách nhiệm review của con người.
 
 ## Related concepts
 
@@ -42,6 +44,8 @@ Agentic Coding là kỹ năng lập trình với AI agent — không chỉ đơn
 - [[multi-file-artifact-workflow]]
 - [[pstack-agent-workflow]]
 - [[deterministic-agent-guardrails]]
+- [[factory-workstreams]]
+- [[shared-agent-workspace]]
 
 ## Sources
 
@@ -51,5 +55,6 @@ Agentic Coding là kỹ năng lập trình với AI agent — không chỉ đơn
 - [[src_pstack-cursor-engineer-ships-code-with-ai]]
 - [[src_all-code-is-slop-except-mine]]
 - [[src_true-cost-of-ai-coding]]
+- [[src_stop-prompting-start-delegating]]
 
 ## Notes

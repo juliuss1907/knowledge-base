@@ -5,7 +5,9 @@ url: https://www.youtube.com/watch?v=OU0iA4Xo3Xw
 author: Ross Cefalu & Dex Horthy
 date_published: 2026-12-04
 date_ingested: 2026-12-05
-status: unprocessed
+status: processed
+compiled_at: 2026-12-06
+compiled_to: "[[src_stop-prompting-start-delegating]]"
 source: YouTube / AI Engineer
 ---
 

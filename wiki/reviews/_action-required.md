@@ -20,7 +20,7 @@
 
 **Last updated (Output 2026-11-19 23:00):** Thêm báo cáo Output: 4 WARNING; 5 tệp ngày 11-07 được kiểm tra chi tiết. Số chờ bên dưới cần đối soát: trước lượt này ghi 53 nhưng mục Pending Reports có 60 tiêu đề, một mục thiếu trạng thái.
 
-**Last updated:** 2026-12-05 23:15 +0700 — Thêm báo cáo Format: 394 WARNING, không đổi về số lượng so với 12-04. Các mục chờ cũ có trạng thái không nhất quán cần đối soát riêng.
+**Last updated:** 2026-12-06 23:15 +0700 — Thêm báo cáo Format: 394 WARNING; 1.213 tệp, tăng 5 so với 12-05. Các mục chờ cũ có trạng thái không nhất quán cần đối soát riêng.
 
 **Last updated:** 2026-11-06
 
@@ -174,7 +174,7 @@
 
 **Lần duyệt gần nhất:** 2 đợt — (1) 2026-09-17 08:57: 7 báo cáo (09-14→09-16). (2) 2026-10-02: 3 báo cáo 10-01 (Output/Format/Hygiene). Cả hai đều là **duyệt để xử lý**, không phải xác nhận đã sửa. Lưu ý: 3 báo cáo 10-01 đã được Fix Agent **áp dụng** 10-02 10:52 — xem cột Action.
 
-**Pending reports awaiting review:** Ít nhất 8 báo cáo mới (Output, Format và Hygiene 2026-12-03; Format và Hygiene 2026-12-04; Format và Hygiene 2026-12-05; Output 2026-12-06); các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+**Pending reports awaiting review:** Ít nhất 9 báo cáo mới (Output, Format và Hygiene 2026-12-03; Format và Hygiene 2026-12-04; Format và Hygiene 2026-12-05; Output và Format 2026-12-06); các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
 
 **Last updated (Hygiene 2026-12-05 23:30 +0700):** Thêm báo cáo Hygiene: 8 nhóm (4 ERROR, 4 WARNING); bộ quét có 313 phát hiện chưa gộp, chỉ xuất 20. Các vấn đề tiếp nối báo cáo 12-04 đang chờ duyệt.
 
@@ -221,6 +221,7 @@
 
 | Status | Date | Type | Issues | Action |
 |---|---|---|---|---|
+| 🔍 PENDING | 12-06 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-12-06_format-report.md](2026-12-06_format-report.md); xác minh các liên kết chưa tìm thấy. |
 | 🔍 PENDING | 12-06 | Output | 3 (0E+3W+0I) | [Báo cáo](2026-12-06_output-report.md): giới hạn khái quát, bảo đảm handoff và định nghĩa. |
 | 🔍 PENDING | 12-05 | Hygiene | 8 nhóm (4 ERROR, 4 WARNING) | [Báo cáo](2026-12-05_hygiene-report.md); giữ dữ liệu và xử lý tiến trình tạo trước. |
 | 🔍 PENDING | 12-05 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-12-05_format-report.md](2026-12-05_format-report.md); xác minh các liên kết chưa tìm thấy. |
@@ -467,6 +468,13 @@
 | ✅ APPLIED | 08-22 | Format | 392W | Applied 2026-08-24 — forward-ref only, archived; `archive/2026-08/` |
 | ✅ APPLIED | 08-22 | Hygiene | 2 (1E+1W) | Applied inline by Connor 08-23; report archived by Fix Agent 2026-08-24 — `archive/2026-08/` |
 ## Pending Reports
+
+### 🔍 Format Validation — 2026-12-06
+
+- **Báo cáo:** [wiki/reviews/2026-12-06_format-report.md](2026-12-06_format-report.md)
+- **Tóm tắt:** 1.213 tệp; 394 WARNING, 0 ERROR, 0 INFO. Gồm 375 liên kết đơn và 19 nhóm.
+- **Thay đổi:** Tăng 5 tệp so với báo cáo 12-05 đang chờ; số cảnh báo không đổi, chưa xác nhận toàn bộ thành phần giống nhau.
+- **Hành động:** Xác minh các liên kết ưu tiên và giới hạn bộ kiểm tra trước khi sửa.
 
 ### 🔍 Output Validation — 2026-12-06 (23:00)
 

@@ -5,7 +5,9 @@ url: https://aiagentssimplified.substack.com/p/what-happens-to-your-money-plan-i
 author: "[unknown]"
 date_published: 2026-12-04
 date_ingested: 2026-12-06
-status: unprocessed
+status: processed
+compiled_at: 2026-12-07
+compiled_to: "[[src_what-happens-money-plan-ai-changes-job]]"
 source: AI Agents Simplified / Substack
 ---
 
@@ -140,4 +142,3 @@ If you only take a few things from this post, these are the ones I’d start wit
 if you know someone who’s been worried about the same thing, feel free to send this their way.
 
 [Share](https://aiagentssimplified.substack.com/p/what-happens-to-your-money-plan-if?utm_source=substack&utm_medium=email&utm_content=share&action=share)
-

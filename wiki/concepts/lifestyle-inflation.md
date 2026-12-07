@@ -6,7 +6,8 @@ sub_tags: [psychology, tutorial]
 topic: personal-finance
 sources:
   - "[[src_tai-chinh-ca-nhan-9-ban-co-ang-thuc]]"
-last_updated: 2026-06-17
+  - "[[src_what-happens-money-plan-ai-changes-job]]"
+last_updated: 2026-12-07
 ---
 
 # Lifestyle Inflation
@@ -23,15 +24,18 @@ Hiện tượng chi tiêu tăng theo thu nhập, thường bắt đầu từ nh�
 - Dùng tiền để mua "cái nhìn của người khác" - chi cho ego, không phải nhu cầu thực
 - Tỷ lệ tiết kiệm là biến số duy nhất bạn kiểm soát được (không thể kiểm soát thị trường)
 - Bài toán: tiết kiệm 50% lãi 8% đánh bại tiết kiệm 30% lãi 10% trong 40 năm đầu
+- Nếu chi tiêu tăng cùng mức tăng lương, thu nhập cao hơn không rút ngắn thời gian đạt financial independence; phần tăng thêm chỉ có giá trị khi được giữ lại để tiết kiệm hoặc đầu tư.
 
 ## Related concepts
 
 - [[saving-rate-vs-return]]
 - [[psychology-of-money]]
 - [[wealth-building]]
+- [[financial-independence-planning]]
 
 ## Sources
 
 - [[src_tai-chinh-ca-nhan-9-ban-co-ang-thuc]]
+- [[src_what-happens-money-plan-ai-changes-job]]
 
 ## Notes

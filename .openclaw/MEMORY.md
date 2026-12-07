@@ -3429,3 +3429,11 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 - Orphans deleted: 0
 - Errors: 0
 - Invalid tags flagged: 0
+
+## 2026-12-07 08:00:00 — Compiled
+
+- **Raw:** [[raw/articles/2026-12-04_what-happens-money-plan-ai-changes-job.md]]
+- **Source note:** [[wiki/sources/src_what-happens-money-plan-ai-changes-job.md]]
+- **Concepts:** [human-capital-portfolio-risk, financial-independence-planning, sequence-of-returns-risk, lifestyle-inflation]
+- **Tags applied:** main=#investment, sub=[#research, #opinion, #ai], topic=ai-career-financial-resilience
+- **Action:** created 3 concept files, updated 1 concept file

@@ -4,26 +4,26 @@ scope: topic
 parent: "[[topic]]"
 topic: hypergamy-relationships
 auto_generated: true
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 ---
 
 # Topic: hypergamy-relationships
 
 Auto-generated index of all content with topic `hypergamy-relationships`.
 
-Last updated: 2026-12-06 21:01:53
+Last updated: 2026-12-07 21:02:03
 
 ---
 
 ## Concepts (2)
 
-- [[hypergamy]] — main: #productivity, sub: [#psychology, #opinion]
-- [[relationship-dynamics]] — main: #productivity, sub: [#psychology]
+- [[hypergamy]] — Hypergamy (main: #productivity, sub: [#psychology, #opinion])
+- [[relationship-dynamics]] — Relationship Dynamics (main: #productivity, sub: [#psychology])
 
 ## Sources (1)
 
-- [[src_hypergamy]] — main: #productivity, sub: [#psychology, #opinion]
+- [[src_hypergamy]] — What Is Hypergamy and Can It Be Harmful? (main: #productivity, sub: [#psychology, #opinion])
 
 ## Related topics
 
-No topics share files with `hypergamy-relationships` yet.
+No related topics share files with this topic.

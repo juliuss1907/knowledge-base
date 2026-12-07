@@ -4,27 +4,27 @@ scope: topic
 parent: "[[topic]]"
 topic: game-theory-productivity
 auto_generated: true
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 ---
 
 # Topic: game-theory-productivity
 
 Auto-generated index of all content with topic `game-theory-productivity`.
 
-Last updated: 2026-12-06 21:01:53
+Last updated: 2026-12-07 21:02:03
 
 ---
 
 ## Concepts (3)
 
-- [[asymmetric-positions]] — main: #productivity, sub: [#strategy, #opinion]
-- [[game-selection]] — main: #productivity, sub: [#strategy, #opinion]
-- [[information-asymmetry]] — main: #productivity, sub: [#strategy, #opinion]
+- [[asymmetric-positions]] — Asymmetric Positions (main: #productivity, sub: [#strategy, #opinion])
+- [[game-selection]] — Game Selection (main: #productivity, sub: [#strategy, #opinion])
+- [[information-asymmetry]] — Information Asymmetry (main: #productivity, sub: [#strategy, #opinion])
 
 ## Sources (1)
 
-- [[src_max-results-minimum-effort-game-theory]] — main: #productivity, sub: [#strategy, #opinion]
+- [[src_max-results-minimum-effort-game-theory]] — How to Get Maximum Results with Minimum Effort (Game Theory) (main: #productivity, sub: [#strategy, #opinion])
 
 ## Related topics
 
-No topics share files with `game-theory-productivity` yet.
+No related topics share files with this topic.

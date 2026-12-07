@@ -4,25 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: trading-methodology
 auto_generated: true
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 ---
 
 # Topic: trading-methodology
 
 Auto-generated index of all content with topic `trading-methodology`.
 
-Last updated: 2026-12-06 21:01:53
+Last updated: 2026-12-07 21:02:03
 
 ---
 
 ## Concepts (1)
 
-- [[systematic-trading]] — main: #economic, sub: [#tutorial, #automation]
+- [[systematic-trading]] — Systematic Trading (main: #economic, sub: [#tutorial, #automation])
 
 ## Sources (0)
 
-
+No sources with this topic yet.
 
 ## Related topics
 
-No topics share files with `trading-methodology` yet.
+No related topics share files with this topic.

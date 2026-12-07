@@ -4,27 +4,27 @@ scope: topic
 parent: "[[topic]]"
 topic: github-supply-chain-attack-vs-code
 auto_generated: true
-last_updated: 2026-12-06
+last_updated: 2026-12-07
 ---
 
 # Topic: github-supply-chain-attack-vs-code
 
 Auto-generated index of all content with topic `github-supply-chain-attack-vs-code`.
 
-Last updated: 2026-12-06 21:01:53
+Last updated: 2026-12-07 21:02:03
 
 ---
 
 ## Concepts (3)
 
-- [[supply-chain-attack]] — main: #tech, sub: [#hack, #tools]
-- [[team-pcp-hacker-group]] — main: #tech, sub: [#hack, #news]
-- [[vs-code-marketplace-security]] — main: #tech, sub: [#hack, #tools]
+- [[supply-chain-attack]] — Supply Chain Attack (main: #tech, sub: [#hack, #tools])
+- [[team-pcp-hacker-group]] — TeamPCP (Hacker Group) (main: #tech, sub: [#hack, #news])
+- [[vs-code-marketplace-security]] — VS Code Marketplace Security (main: #tech, sub: [#hack, #tools])
 
 ## Sources (1)
 
-- [[src_11-minutes-hack-github]] — main: #tech, sub: [#hack, #tools, #news]
+- [[src_11-minutes-hack-github]] — 11 minutes was all it took to hack github (main: #tech, sub: [#hack, #tools, #news])
 
 ## Related topics
 
-No topics share files with `github-supply-chain-attack-vs-code` yet.
+No related topics share files with this topic.

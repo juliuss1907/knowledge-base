@@ -3437,3 +3437,12 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 - **Concepts:** [human-capital-portfolio-risk, financial-independence-planning, sequence-of-returns-risk, lifestyle-inflation]
 - **Tags applied:** main=#investment, sub=[#research, #opinion, #ai], topic=ai-career-financial-resilience
 - **Action:** created 3 concept files, updated 1 concept file
+
+## 2026-12-07 21:02:03 — Indexed
+- Scanned: 654 concepts + 239 sources
+- Tags indexed: 26 (9 main-tags + 20 sub-tags; 26 unique)
+- Topics indexed: 293
+- Orphans deleted: 0
+
+## 2026-12-07 21:02:47 — Index log correction
+- Tags indexed: 24 (removed empty taxonomy indexes: layer2, perpdex)

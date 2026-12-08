@@ -4,25 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: output-vs-outcome
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: output-vs-outcome
 
 Auto-generated index of all content with topic `output-vs-outcome`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (1)
 
-- [[output-vs-outcome]] — Output vs Outcome (main: #productivity, sub: [#system])
+- [[output-vs-outcome]] — main: #productivity, sub: [#system]
 
 ## Sources (1)
 
-- [[src_output-vs-outcome-formula]] — Công Thức Xác Định Output vs Outcome (main: #productivity, sub: [#system])
+- [[src_output-vs-outcome-formula]] — main: #productivity, sub: [#system]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `output-vs-outcome` yet.

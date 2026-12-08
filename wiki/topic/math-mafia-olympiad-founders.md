@@ -4,27 +4,27 @@ scope: topic
 parent: "[[topic]]"
 topic: math-mafia-olympiad-founders
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: math-mafia-olympiad-founders
 
 Auto-generated index of all content with topic `math-mafia-olympiad-founders`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (3)
 
-- [[math-mafia]] — Math Mafia (main: #tech, sub: [#opinion, #psychology])
-- [[olympiad-to-founder-pipeline]] — Olympiad-to-Founder Pipeline (main: #tech, sub: [#opinion, #psychology])
-- [[quant-finance-culture]] — Quant Finance Culture (main: #tech, sub: [#opinion, #psychology])
+- [[math-mafia]] — main: #tech, sub: [#opinion, #psychology]
+- [[olympiad-to-founder-pipeline]] — main: #tech, sub: [#opinion, #psychology]
+- [[quant-finance-culture]] — main: #tech, sub: [#opinion, #psychology]
 
 ## Sources (1)
 
-- [[src_why-the-math-mafia-is-doing-well-jesse-zhang]] — Why the "Math Mafia" is doing well (main: #tech, sub: [#opinion, #psychology])
+- [[src_why-the-math-mafia-is-doing-well-jesse-zhang]] — main: #tech, sub: [#opinion, #psychology]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `math-mafia-olympiad-founders` yet.

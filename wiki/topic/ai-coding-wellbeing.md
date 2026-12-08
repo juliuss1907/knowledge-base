@@ -4,25 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-coding-wellbeing
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: ai-coding-wellbeing
 
 Auto-generated index of all content with topic `ai-coding-wellbeing`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (0)
 
-No concepts with this topic yet.
+No concepts with topic `ai-coding-wellbeing` yet.
 
 ## Sources (1)
 
-- [[src_true-cost-of-ai-coding]] — The True Cost of AI Coding — Scott Tolinski, Syntax (main: #health, sub: [#psychology, #ai, #coding])
+- [[src_true-cost-of-ai-coding]] — main: #health, sub: [#psychology, #ai, #coding]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `ai-coding-wellbeing` yet.

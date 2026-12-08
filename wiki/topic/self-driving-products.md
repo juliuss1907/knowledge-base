@@ -4,25 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: self-driving-products
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: self-driving-products
 
 Auto-generated index of all content with topic `self-driving-products`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (1)
 
-- [[self-driving-products]] — Self-Driving Products (main: #tech, sub: [#tools, #automation])
+- [[self-driving-products]] — main: #tech, sub: [#tools, #automation]
 
 ## Sources (1)
 
-- [[src_posthog]] — PostHog (main: #tech, sub: [#tools, #automation])
+- [[src_posthog]] — main: #tech, sub: [#tools, #automation]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `self-driving-products` yet.

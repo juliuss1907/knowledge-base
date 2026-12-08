@@ -4,27 +4,27 @@ scope: topic
 parent: "[[topic]]"
 topic: counterinsurgency-warfare
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: counterinsurgency-warfare
 
 Auto-generated index of all content with topic `counterinsurgency-warfare`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (3)
 
-- [[counterinsurgency]] — Counterinsurgency (main: #politic, sub: [#research, #hack])
-- [[hearts-and-minds]] — Hearts and Minds (Giành lòng tin và tâm trí) (main: #politic, sub: [#research])
-- [[oil-spot-strategy]] — Oil Spot Strategy (Chiến lược đốm dầu) (main: #politic, sub: [#research])
+- [[counterinsurgency]] — main: #politic, sub: [#research, #hack]
+- [[hearts-and-minds]] — main: #politic, sub: [#research]
+- [[oil-spot-strategy]] — main: #politic, sub: [#research]
 
 ## Sources (1)
 
-- [[src_counterinsurgency-fighting-back]] — Counterinsurgency: Fighting Back (main: #politic, sub: [#research, #hack])
+- [[src_counterinsurgency-fighting-back]] — main: #politic, sub: [#research, #hack]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `counterinsurgency-warfare` yet.

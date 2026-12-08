@@ -4,28 +4,28 @@ scope: topic
 parent: "[[topic]]"
 topic: digital-renaissance
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: digital-renaissance
 
 Auto-generated index of all content with topic `digital-renaissance`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (4)
 
-- [[creator-economy]] — Creator Economy (main: #productivity, sub: [#opinion, #tools])
-- [[digital-renaissance]] — Digital Renaissance (main: #productivity, sub: [#opinion, #ai])
-- [[new-renaissance-man]] — New Renaissance Man (main: #productivity, sub: [#opinion, #psychology])
-- [[one-human-business]] — One-Human Business (main: #productivity, sub: [#opinion, #tools])
+- [[creator-economy]] — main: #productivity, sub: [#opinion, #tools]
+- [[digital-renaissance]] — main: #productivity, sub: [#opinion, #ai]
+- [[new-renaissance-man]] — main: #productivity, sub: [#opinion, #psychology]
+- [[one-human-business]] — main: #productivity, sub: [#opinion, #tools]
 
 ## Sources (1)
 
-- [[src_we-are-in-the-middle-of-the-digital-renaissance]] — We are in the middle of the digital renaissance, please take advantage of it (main: #productivity, sub: [#opinion, #psychology])
+- [[src_we-are-in-the-middle-of-the-digital-renaissance]] — main: #productivity, sub: [#opinion, #psychology]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `digital-renaissance` yet.

@@ -3446,3 +3446,9 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 
 ## 2026-12-07 21:02:47 — Index log correction
 - Tags indexed: 24 (removed empty taxonomy indexes: layer2, perpdex)
+
+## 2026-12-08 21:03:14 — Indexed
+- Scanned: 654 concepts + 239 sources
+- Tags indexed: 24 (9 main-tags + 15 sub-tags)
+- Topics indexed: 293
+- Orphans deleted: 0

@@ -4,29 +4,29 @@ scope: topic
 parent: "[[topic]]"
 topic: let-them-theory-relationships
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: let-them-theory-relationships
 
 Auto-generated index of all content with topic `let-them-theory-relationships`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (5)
 
-- [[anterior-cingulate-cortex]] — Anterior Cingulate Cortex (ACC) (main: #health, sub: [#psychology])
-- [[control-trap]] — Control Trap (main: #health, sub: [#psychology])
-- [[intolerance-of-uncertainty]] — Intolerance of Uncertainty (main: #health, sub: [#psychology])
-- [[let-them-theory]] — Let Them Theory (main: #health, sub: [#psychology, #opinion])
-- [[stoic-dichotomy-of-control]] — Stoic Dichotomy of Control (main: #health, sub: [#psychology])
+- [[anterior-cingulate-cortex]] — main: #health, sub: [#psychology]
+- [[control-trap]] — main: #health, sub: [#psychology]
+- [[intolerance-of-uncertainty]] — main: #health, sub: [#psychology]
+- [[let-them-theory]] — main: #health, sub: [#psychology, #opinion]
+- [[stoic-dichotomy-of-control]] — main: #health, sub: [#psychology]
 
 ## Sources (1)
 
-- [[src_the-let-them-theory-gabriel-reality]] — The "Let Them" Theory Will Change Your Life And Your Romantical / Friendship Choices Forever (main: #health, sub: [#psychology, #opinion])
+- [[src_the-let-them-theory-gabriel-reality]] — main: #health, sub: [#psychology, #opinion]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `let-them-theory-relationships` yet.

@@ -4,25 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: talent-stack
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: talent-stack
 
 Auto-generated index of all content with topic `talent-stack`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (1)
 
-- [[talent-stack]] — Talent Stack (Scott Adams) (main: #productivity, sub: [#psychology])
+- [[talent-stack]] — main: #productivity, sub: [#psychology]
 
 ## Sources (0)
 
-No sources with this topic yet.
+No sources with topic `talent-stack` yet.
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `talent-stack` yet.

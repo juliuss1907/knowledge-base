@@ -4,26 +4,26 @@ scope: topic
 parent: "[[topic]]"
 topic: incentives-psychology
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: incentives-psychology
 
 Auto-generated index of all content with topic `incentives-psychology`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (2)
 
-- [[incentives-mental-model]] — Incentives (Mental Model) (main: #productivity, sub: [#research, #psychology])
-- [[operant-conditioning]] — Operant Conditioning (Điều kiện hóa hoạt động) (main: #productivity, sub: [#research, #psychology])
+- [[incentives-mental-model]] — main: #productivity, sub: [#research, #psychology]
+- [[operant-conditioning]] — main: #productivity, sub: [#research, #psychology]
 
 ## Sources (1)
 
-- [[src_incentives-hidden-forces]] — The Power of Incentives: The Hidden Forces That Shape Behavior (main: #productivity, sub: [#research, #psychology])
+- [[src_incentives-hidden-forces]] — main: #productivity, sub: [#research, #psychology]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `incentives-psychology` yet.

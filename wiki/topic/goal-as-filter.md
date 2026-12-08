@@ -4,25 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: goal-as-filter
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: goal-as-filter
 
 Auto-generated index of all content with topic `goal-as-filter`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (1)
 
-- [[goal-as-filter]] — Goal as Filter (main: #productivity, sub: [#psychology])
+- [[goal-as-filter]] — main: #productivity, sub: [#psychology]
 
 ## Sources (0)
 
-No sources with this topic yet.
+No sources with topic `goal-as-filter` yet.
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `goal-as-filter` yet.

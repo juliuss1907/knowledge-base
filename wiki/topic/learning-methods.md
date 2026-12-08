@@ -4,26 +4,26 @@ scope: topic
 parent: "[[topic]]"
 topic: learning-methods
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: learning-methods
 
 Auto-generated index of all content with topic `learning-methods`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (2)
 
-- [[retrieval-practice]] — Retrieval Practice (main: #productivity, sub: [#psychology, #research])
-- [[spacing-effect]] — Spacing Effect (main: #productivity, sub: [#psychology, #research])
+- [[retrieval-practice]] — main: #productivity, sub: [#psychology, #research]
+- [[spacing-effect]] — main: #productivity, sub: [#psychology, #research]
 
 ## Sources (0)
 
-No sources with this topic yet.
+No sources with topic `learning-methods` yet.
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `learning-methods` yet.

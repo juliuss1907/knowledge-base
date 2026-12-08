@@ -4,26 +4,26 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-ad-creative-system
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: ai-ad-creative-system
 
 Auto-generated index of all content with topic `ai-ad-creative-system`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (2)
 
-- [[brand-brain]] — Brand Brain (main: #ai, sub: [#tools, #automation, #strategy])
-- [[llm-judge-loop]] — LLM Judge Loop (main: #ai, sub: [#automation, #coding, #strategy])
+- [[brand-brain]] — main: #ai, sub: [#tools, #automation, #strategy]
+- [[llm-judge-loop]] — main: #ai, sub: [#automation, #coding, #strategy]
 
 ## Sources (1)
 
-- [[src_how-to-make-infinite-ads-with-claude-code]] — How to make infinite ads with Claude Code (Full Guide) (main: #ai, sub: [#tools, #automation, #tutorial])
+- [[src_how-to-make-infinite-ads-with-claude-code]] — main: #ai, sub: [#tools, #automation, #tutorial]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `ai-ad-creative-system` yet.

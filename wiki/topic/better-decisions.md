@@ -4,25 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: better-decisions
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: better-decisions
 
 Auto-generated index of all content with topic `better-decisions`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (0)
 
-No concepts with this topic yet.
+No concepts with topic `better-decisions` yet.
 
 ## Sources (1)
 
-- [[src_principles-of-better-decisions]] — The Principles of Better Decisions (main: #productivity, sub: [#psychology, #strategy])
+- [[src_principles-of-better-decisions]] — main: #productivity, sub: [#psychology, #strategy]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `better-decisions` yet.

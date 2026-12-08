@@ -4,25 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: technology-society
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: technology-society
 
 Auto-generated index of all content with topic `technology-society`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (1)
 
-- [[technology-driven-dependence]] — Technology-Driven Dependence (main: #economic, sub: [#opinion, #tools])
+- [[technology-driven-dependence]] — main: #economic, sub: [#opinion, #tools]
 
 ## Sources (0)
 
-No sources with this topic yet.
+No sources with topic `technology-society` yet.
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `technology-society` yet.

@@ -4,29 +4,29 @@ scope: topic
 parent: "[[topic]]"
 topic: deepseek-v4-architecture
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: deepseek-v4-architecture
 
 Auto-generated index of all content with topic `deepseek-v4-architecture`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (5)
 
-- [[csa-hca-attention]] — CSA + HCA Attention (main: #ai, sub: [#research, #tools])
-- [[deepseek-v4-flash-vs-pro]] — DeepSeek V4 Pro vs Flash (main: #ai, sub: [#research, #tools])
-- [[fp4-lightning-indexer]] — FP4 Lightning Indexer (main: #ai, sub: [#research, #tools])
-- [[manifold-constrained-hyper-connections]] — Manifold-Constrained Hyper-Connections (MCHC) (main: #ai, sub: [#research, #tools])
-- [[mixture-of-experts-moe]] — Mixture of Experts (MoE) - DeepSeek V4 (main: #ai, sub: [#research, #tools])
+- [[csa-hca-attention]] — main: #ai, sub: [#research, #tools]
+- [[deepseek-v4-flash-vs-pro]] — main: #ai, sub: [#research, #tools]
+- [[fp4-lightning-indexer]] — main: #ai, sub: [#research, #tools]
+- [[manifold-constrained-hyper-connections]] — main: #ai, sub: [#research, #tools]
+- [[mixture-of-experts-moe]] — main: #ai, sub: [#research, #tools]
 
 ## Sources (1)
 
-- [[src_deepseek-v4-architecture]] — DeepSeek V4 Architecture Deep Dive (main: #ai, sub: [#research, #tools])
+- [[src_deepseek-v4-architecture]] — main: #ai, sub: [#research, #tools]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `deepseek-v4-architecture` yet.

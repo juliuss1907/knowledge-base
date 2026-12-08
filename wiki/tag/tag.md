@@ -30,7 +30,7 @@ Auto-generated master index of all tags used in the Knowledge Base. Tracks stati
 - Main tags: 9
 - Sub tags: 15
 - Most used: #psychology (357), #productivity (339), #research (321)
-- Last updated: 2026-12-07
+- Last updated: 2026-12-08
 
 ## Items
 

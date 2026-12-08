@@ -4,29 +4,29 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-token-workforce
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: ai-token-workforce
 
 Auto-generated index of all content with topic `ai-token-workforce`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (5)
 
-- [[100x-token]] — 100X Token (main: #ai, sub: [#tools, #system])
-- [[ai-evals]] — AI Evals (main: #ai, sub: [#tools, #system])
-- [[ai-transformation]] — AI Transformation (main: #ai, sub: [#system, #tools])
-- [[token-looping]] — Token Looping (main: #ai, sub: [#system, #opinion])
-- [[tokenmaxxing]] — Tokenmaxxing (main: #ai, sub: [#opinion, #news])
+- [[100x-token]] — main: #ai, sub: [#tools, #system]
+- [[ai-evals]] — main: #ai, sub: [#tools, #system]
+- [[ai-transformation]] — main: #ai, sub: [#system, #tools]
+- [[token-looping]] — main: #ai, sub: [#system, #opinion]
+- [[tokenmaxxing]] — main: #ai, sub: [#opinion, #news]
 
 ## Sources (1)
 
-- [[src_you-just-hired-a-million-bad-employees-a16z]] — You just hired a million bad employees. (main: #ai, sub: [#opinion, #tools, #system])
+- [[src_you-just-hired-a-million-bad-employees-a16z]] — main: #ai, sub: [#opinion, #tools, #system]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `ai-token-workforce` yet.

@@ -4,27 +4,27 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-workflow-methodology
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: ai-workflow-methodology
 
 Auto-generated index of all content with topic `ai-workflow-methodology`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (3)
 
-- [[ai-coach-prompting]] — AI Coach Prompting (main: #productivity, sub: [#ai, #automation, #tutorial])
-- [[content-generation-workflow]] — Content Generation Workflow (main: #productivity, sub: [#ai, #automation, #tutorial])
-- [[expert-knowledge-extraction]] — Expert Knowledge Extraction (main: #productivity, sub: [#ai, #tutorial, #automation])
+- [[ai-coach-prompting]] — main: #productivity, sub: [#ai, #automation, #tutorial]
+- [[content-generation-workflow]] — main: #productivity, sub: [#ai, #automation, #tutorial]
+- [[expert-knowledge-extraction]] — main: #productivity, sub: [#ai, #tutorial, #automation]
 
 ## Sources (1)
 
-- [[src_dan-koe-workflow-analysis-markus]] — Workflow "Learn to Figure Anything Out with AI" — Chi tiết từng bước (main: #productivity, sub: [#tutorial, #ai, #automation])
+- [[src_dan-koe-workflow-analysis-markus]] — main: #productivity, sub: [#tutorial, #ai, #automation]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `ai-workflow-methodology` yet.

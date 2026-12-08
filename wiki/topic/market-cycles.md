@@ -4,26 +4,26 @@ scope: topic
 parent: "[[topic]]"
 topic: market-cycles
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: market-cycles
 
 Auto-generated index of all content with topic `market-cycles`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (2)
 
-- [[altcoin-frenzy-pattern]] — Altcoin Frenzy Pattern (main: #economic, sub: [#layer1, #opinion])
-- [[infrastructure-capex-cycle]] — Infrastructure Capex Cycle (main: #economic, sub: [#layer1, #ai])
+- [[altcoin-frenzy-pattern]] — main: #economic, sub: [#layer1, #opinion]
+- [[infrastructure-capex-cycle]] — main: #economic, sub: [#layer1, #ai]
 
 ## Sources (0)
 
-No sources with this topic yet.
+No sources with topic `market-cycles` yet.
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `market-cycles` yet.

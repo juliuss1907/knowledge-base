@@ -4,25 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: vietnam-unemployment-insurance
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: vietnam-unemployment-insurance
 
 Auto-generated index of all content with topic `vietnam-unemployment-insurance`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (0)
 
-No concepts with this topic yet.
+No concepts with topic `vietnam-unemployment-insurance` yet.
 
 ## Sources (1)
 
-- [[src_cach-nhanh-nhat-nop-ho-so-bao-hiem-that-nghiep]] — Cách nhanh nhất nộp hồ sơ bảo hiểm thất nghiệp (main: #economic, sub: [#tutorial, #law])
+- [[src_cach-nhanh-nhat-nop-ho-so-bao-hiem-that-nghiep]] — main: #economic, sub: [#tutorial, #law]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `vietnam-unemployment-insurance` yet.

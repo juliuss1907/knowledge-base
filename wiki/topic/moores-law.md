@@ -4,25 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: moores-law
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: moores-law
 
 Auto-generated index of all content with topic `moores-law`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (1)
 
-- [[moores-law-economics]] — Moore's Law Economics (main: #economic, sub: [#tools, #research])
+- [[moores-law-economics]] — main: #economic, sub: [#tools, #research]
 
 ## Sources (0)
 
-No sources with this topic yet.
+No sources with topic `moores-law` yet.
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `moores-law` yet.

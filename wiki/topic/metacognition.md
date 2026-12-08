@@ -4,25 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: metacognition
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: metacognition
 
 Auto-generated index of all content with topic `metacognition`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (1)
 
-- [[metacognition]] — Metacognition (main: #productivity, sub: [#psychology])
+- [[metacognition]] — main: #productivity, sub: [#psychology]
 
 ## Sources (1)
 
-- [[src_thinking-about-thinking-metacognition]] — Thinking about Thinking (main: #productivity, sub: [#psychology])
+- [[src_thinking-about-thinking-metacognition]] — main: #productivity, sub: [#psychology]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `metacognition` yet.

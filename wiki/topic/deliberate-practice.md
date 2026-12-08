@@ -4,25 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: deliberate-practice
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: deliberate-practice
 
 Auto-generated index of all content with topic `deliberate-practice`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (1)
 
-- [[deliberate-practice]] — Deliberate Practice (main: #productivity, sub: [#psychology, #research])
+- [[deliberate-practice]] — main: #productivity, sub: [#psychology, #research]
 
 ## Sources (0)
 
-No sources with this topic yet.
+No sources with topic `deliberate-practice` yet.
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `deliberate-practice` yet.

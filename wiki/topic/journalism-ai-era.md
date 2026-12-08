@@ -4,27 +4,27 @@ scope: topic
 parent: "[[topic]]"
 topic: journalism-ai-era
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: journalism-ai-era
 
 Auto-generated index of all content with topic `journalism-ai-era`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (3)
 
-- [[attention-economy-vs-knowledge-economy]] — Attention Economy vs Knowledge Economy (main: #ai, sub: [#opinion, #news])
-- [[journalism-social-institution]] — Journalism as Social Institution (main: #ai, sub: [#opinion])
-- [[knowledge-builder-journalist]] — Knowledge Builder Journalist (main: #ai, sub: [#opinion])
+- [[attention-economy-vs-knowledge-economy]] — main: #ai, sub: [#opinion, #news]
+- [[journalism-social-institution]] — main: #ai, sub: [#opinion]
+- [[knowledge-builder-journalist]] — main: #ai, sub: [#opinion]
 
 ## Sources (1)
 
-- [[src_nha-bao-lam-gi]] — Nhà báo làm gì? (main: #ai, sub: [#opinion, #news])
+- [[src_nha-bao-lam-gi]] — main: #ai, sub: [#opinion, #news]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `journalism-ai-era` yet.

@@ -4,25 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: factory-workstreams
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: factory-workstreams
 
 Auto-generated index of all content with topic `factory-workstreams`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (1)
 
-- [[factory-workstreams]] — Factory Workstreams (main: #ai, sub: [#tools, #automation, #coding])
+- [[factory-workstreams]] — main: #ai, sub: [#tools, #automation, #coding]
 
 ## Sources (1)
 
-- [[src_stop-prompting-start-delegating]] — Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory (main: #ai, sub: [#tools, #automation, #coding])
+- [[src_stop-prompting-start-delegating]] — main: #ai, sub: [#tools, #automation, #coding]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `factory-workstreams` yet.

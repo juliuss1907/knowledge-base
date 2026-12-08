@@ -4,30 +4,30 @@ scope: topic
 parent: "[[topic]]"
 topic: uae-opec-exit-geopolitics
 auto_generated: true
-last_updated: 2026-12-07
+last_updated: 2026-12-08
 ---
 
 # Topic: uae-opec-exit-geopolitics
 
 Auto-generated index of all content with topic `uae-opec-exit-geopolitics`.
 
-Last updated: 2026-12-07 21:02:03
+Last updated: 2026-12-08 21:03:14
 
 ---
 
 ## Concepts (6)
 
-- [[american-security-guarantee]] — American Security Guarantee (main: #politic, sub: [#research, #opinion])
-- [[kinked-demand-curve]] — Kinked Demand Curve (main: #economic, sub: [#research, #opinion])
-- [[opec-cartel-structure]] — OPEC Cartel Structure (main: #economic, sub: [#research, #opinion])
-- [[spare-production-capacity]] — Spare Production Capacity (main: #economic, sub: [#research, #opinion])
-- [[strait-of-hormuz-geopolitics]] — Strait of Hormuz Geopolitics (main: #politic, sub: [#research, #opinion])
-- [[uae-saudi-rivalry]] — UAE-Saudi Rivalry (main: #politic, sub: [#research, #opinion])
+- [[american-security-guarantee]] — main: #politic, sub: [#research, #opinion]
+- [[kinked-demand-curve]] — main: #economic, sub: [#research, #opinion]
+- [[opec-cartel-structure]] — main: #economic, sub: [#research, #opinion]
+- [[spare-production-capacity]] — main: #economic, sub: [#research, #opinion]
+- [[strait-of-hormuz-geopolitics]] — main: #politic, sub: [#research, #opinion]
+- [[uae-saudi-rivalry]] — main: #politic, sub: [#research, #opinion]
 
 ## Sources (1)
 
-- [[src_uae-opec-exit-end-of-era]] — The End of an Era: What the UAE's OPEC Exit Means for the World (main: #economic, sub: [#research, #opinion])
+- [[src_uae-opec-exit-end-of-era]] — main: #economic, sub: [#research, #opinion]
 
 ## Related topics
 
-No related topics share files with this topic.
+No topics share files with `uae-opec-exit-geopolitics` yet.

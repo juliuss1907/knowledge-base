@@ -322,8 +322,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#opinion`:
-- `#productivity` (131 files)
-- `#psychology` (123 files)
-- `#research` (73 files)
-- `#ai` (60 files)
-- `#economic` (47 files)
+- [[productivity]] — 131 co-occurrences
+- [[psychology]] — 123 co-occurrences
+- [[research]] — 73 co-occurrences
+- [[ai]] — 60 co-occurrences
+- [[economic]] — 47 co-occurrences

@@ -103,8 +103,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#health`:
-- `#psychology` (58 files)
-- `#research` (20 files)
-- `#opinion` (14 files)
-- `#productivity` (10 files)
-- `#tutorial` (9 files)
+- [[psychology]] — 58 co-occurrences
+- [[research]] — 20 co-occurrences
+- [[opinion]] — 14 co-occurrences
+- [[productivity]] — 10 co-occurrences
+- [[tutorial]] — 9 co-occurrences

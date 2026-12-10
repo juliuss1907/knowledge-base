@@ -390,8 +390,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#psychology`:
-- `#productivity` (245 files)
-- `#opinion` (123 files)
-- `#research` (81 files)
-- `#health` (58 files)
-- `#tutorial` (22 files)
+- [[productivity]] — 245 co-occurrences
+- [[opinion]] — 123 co-occurrences
+- [[research]] — 81 co-occurrences
+- [[health]] — 58 co-occurrences
+- [[tutorial]] — 22 co-occurrences

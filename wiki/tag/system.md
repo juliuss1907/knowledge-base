@@ -95,8 +95,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#system`:
-- `#research` (22 files)
-- `#psychology` (20 files)
-- `#tools` (18 files)
-- `#ai` (16 files)
-- `#opinion` (15 files)
+- [[research]] — 22 co-occurrences
+- [[psychology]] — 20 co-occurrences
+- [[tools]] — 18 co-occurrences
+- [[ai]] — 16 co-occurrences
+- [[opinion]] — 15 co-occurrences

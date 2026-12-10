@@ -77,8 +77,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#strategy`:
-- `#productivity` (27 files)
-- `#psychology` (21 files)
-- `#ai` (14 files)
-- `#research` (11 files)
-- `#opinion` (9 files)
+- [[productivity]] — 27 co-occurrences
+- [[psychology]] — 21 co-occurrences
+- [[ai]] — 14 co-occurrences
+- [[research]] — 11 co-occurrences
+- [[opinion]] — 9 co-occurrences

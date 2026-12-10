@@ -155,8 +155,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#automation`:
-- `#tools` (87 files)
-- `#ai` (82 files)
-- `#productivity` (21 files)
-- `#coding` (19 files)
-- `#tutorial` (19 files)
+- [[tools]] — 87 co-occurrences
+- [[ai]] — 82 co-occurrences
+- [[productivity]] — 21 co-occurrences
+- [[coding]] — 19 co-occurrences
+- [[tutorial]] — 19 co-occurrences

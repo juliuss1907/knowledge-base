@@ -49,8 +49,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#investment`:
-- `#opinion` (9 files)
-- `#research` (8 files)
-- `#psychology` (6 files)
-- `#tutorial` (3 files)
-- `#ai` (2 files)
+- [[opinion]] — 9 co-occurrences
+- [[research]] — 8 co-occurrences
+- [[psychology]] — 6 co-occurrences
+- [[tutorial]] — 3 co-occurrences
+- [[ai]] — 2 co-occurrences

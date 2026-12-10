@@ -89,8 +89,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#tech`:
-- `#tools` (45 files)
-- `#hack` (16 files)
-- `#automation` (10 files)
-- `#coding` (10 files)
-- `#psychology` (9 files)
+- [[tools]] — 45 co-occurrences
+- [[hack]] — 16 co-occurrences
+- [[automation]] — 10 co-occurrences
+- [[coding]] — 10 co-occurrences
+- [[psychology]] — 9 co-occurrences

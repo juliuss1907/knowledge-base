@@ -37,6 +37,6 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#layer1`:
-- `#ai` (3 files)
-- `#opinion` (3 files)
-- `#economic` (2 files)
+- [[ai]] — 3 co-occurrences
+- [[opinion]] — 3 co-occurrences
+- [[economic]] — 2 co-occurrences

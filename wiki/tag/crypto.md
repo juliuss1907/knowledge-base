@@ -48,8 +48,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#crypto`:
-- `#tools` (11 files)
-- `#defi` (6 files)
-- `#opinion` (5 files)
-- `#ai` (4 files)
-- `#automation` (1 files)
+- [[tools]] — 11 co-occurrences
+- [[defi]] — 6 co-occurrences
+- [[opinion]] — 5 co-occurrences
+- [[ai]] — 4 co-occurrences
+- [[automation]] — 1 co-occurrences

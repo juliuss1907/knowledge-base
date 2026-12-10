@@ -372,8 +372,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#productivity`:
-- `#psychology` (245 files)
-- `#opinion` (131 files)
-- `#research` (88 files)
-- `#tutorial` (40 files)
-- `#strategy` (27 files)
+- [[psychology]] — 245 co-occurrences
+- [[opinion]] — 131 co-occurrences
+- [[research]] — 88 co-occurrences
+- [[tutorial]] — 40 co-occurrences
+- [[strategy]] — 27 co-occurrences

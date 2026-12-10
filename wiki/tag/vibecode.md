@@ -51,8 +51,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#vibecode`:
-- `#tools` (11 files)
-- `#ai` (10 files)
-- `#tech` (8 files)
-- `#coding` (5 files)
-- `#opinion` (3 files)
+- [[tools]] — 11 co-occurrences
+- [[ai]] — 10 co-occurrences
+- [[tech]] — 8 co-occurrences
+- [[coding]] — 5 co-occurrences
+- [[opinion]] — 3 co-occurrences

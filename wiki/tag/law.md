@@ -40,8 +40,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#law`:
-- `#ai` (6 files)
-- `#research` (3 files)
-- `#tools` (3 files)
-- `#system` (2 files)
-- `#economic` (1 files)
+- [[ai]] — 6 co-occurrences
+- [[research]] — 3 co-occurrences
+- [[tools]] — 3 co-occurrences
+- [[system]] — 2 co-occurrences
+- [[economic]] — 1 co-occurrences

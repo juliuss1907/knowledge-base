@@ -72,8 +72,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#hack`:
-- `#tools` (27 files)
-- `#ai` (17 files)
-- `#tech` (16 files)
-- `#research` (13 files)
-- `#system` (6 files)
+- [[tools]] — 27 co-occurrences
+- [[ai]] — 17 co-occurrences
+- [[tech]] — 16 co-occurrences
+- [[research]] — 13 co-occurrences
+- [[system]] — 6 co-occurrences

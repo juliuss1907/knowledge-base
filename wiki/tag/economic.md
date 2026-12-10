@@ -127,8 +127,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#economic`:
-- `#opinion` (47 files)
-- `#research` (46 files)
-- `#tools` (24 files)
-- `#psychology` (21 files)
-- `#tutorial` (16 files)
+- [[opinion]] — 47 co-occurrences
+- [[research]] — 46 co-occurrences
+- [[tools]] — 24 co-occurrences
+- [[psychology]] — 21 co-occurrences
+- [[tutorial]] — 16 co-occurrences

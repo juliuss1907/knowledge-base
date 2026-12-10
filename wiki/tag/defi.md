@@ -40,7 +40,7 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#defi`:
-- `#crypto` (6 files)
-- `#tools` (6 files)
-- `#economic` (1 files)
-- `#news` (1 files)
+- [[crypto]] — 6 co-occurrences
+- [[tools]] — 6 co-occurrences
+- [[economic]] — 1 co-occurrences
+- [[news]] — 1 co-occurrences

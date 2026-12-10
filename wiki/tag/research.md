@@ -356,8 +356,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#research`:
-- `#ai` (129 files)
-- `#productivity` (88 files)
-- `#psychology` (81 files)
-- `#tools` (75 files)
-- `#opinion` (73 files)
+- [[ai]] — 129 co-occurrences
+- [[productivity]] — 88 co-occurrences
+- [[psychology]] — 81 co-occurrences
+- [[tools]] — 75 co-occurrences
+- [[opinion]] — 73 co-occurrences

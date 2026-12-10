@@ -54,8 +54,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#politic`:
-- `#research` (16 files)
-- `#opinion` (12 files)
-- `#geopolitics` (4 files)
-- `#hack` (4 files)
-- `#news` (1 files)
+- [[research]] — 16 co-occurrences
+- [[opinion]] — 12 co-occurrences
+- [[geopolitics]] — 4 co-occurrences
+- [[hack]] — 4 co-occurrences
+- [[news]] — 1 co-occurrences

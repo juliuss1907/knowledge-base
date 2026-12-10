@@ -45,8 +45,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#geopolitics`:
-- `#opinion` (7 files)
-- `#economic` (4 files)
-- `#politic` (4 files)
-- `#ai` (2 files)
-- `#news` (2 files)
+- [[opinion]] — 7 co-occurrences
+- [[economic]] — 4 co-occurrences
+- [[politic]] — 4 co-occurrences
+- [[ai]] — 2 co-occurrences
+- [[news]] — 2 co-occurrences

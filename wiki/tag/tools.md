@@ -307,8 +307,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#tools`:
-- `#ai` (170 files)
-- `#automation` (87 files)
-- `#research` (75 files)
-- `#tech` (45 files)
-- `#coding` (40 files)
+- [[ai]] — 170 co-occurrences
+- [[automation]] — 87 co-occurrences
+- [[research]] — 75 co-occurrences
+- [[tech]] — 45 co-occurrences
+- [[coding]] — 40 co-occurrences

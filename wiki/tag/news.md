@@ -49,8 +49,8 @@ Last updated: 2026-12-10 21:02:02
 ## Co-occurring tags
 
 Tags that frequently appear with `#news`:
-- `#ai` (7 files)
-- `#opinion` (7 files)
-- `#tech` (3 files)
-- `#tools` (3 files)
-- `#economic` (2 files)
+- [[ai]] — 7 co-occurrences
+- [[opinion]] — 7 co-occurrences
+- [[tech]] — 3 co-occurrences
+- [[tools]] — 3 co-occurrences
+- [[economic]] — 2 co-occurrences

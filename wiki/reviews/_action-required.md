@@ -182,7 +182,9 @@
 
 **Lần duyệt gần nhất:** 2 đợt — (1) 2026-09-17 08:57: 7 báo cáo (09-14→09-16). (2) 2026-10-02: 3 báo cáo 10-01 (Output/Format/Hygiene). Cả hai đều là **duyệt để xử lý**, không phải xác nhận đã sửa. Lưu ý: 3 báo cáo 10-01 đã được Fix Agent **áp dụng** 10-02 10:52 — xem cột Action.
 
-**Pending reports awaiting review:** Ít nhất 18 báo cáo mới (Output, Format và Hygiene 2026-12-03; Format và Hygiene 2026-12-04; Format và Hygiene 2026-12-05; Output, Format và Hygiene 2026-12-06; Output, Format và Hygiene 2026-12-07; Format và Hygiene 2026-12-08; Format và Hygiene 2026-12-09; Format 2026-12-10); các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+**Pending reports awaiting review:** Ít nhất 19 báo cáo mới (Output, Format và Hygiene 2026-12-03; Format và Hygiene 2026-12-04; Format và Hygiene 2026-12-05; Output, Format và Hygiene 2026-12-06; Output, Format và Hygiene 2026-12-07; Format và Hygiene 2026-12-08; Format và Hygiene 2026-12-09; Format và Hygiene 2026-12-10); các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+
+**Last updated (Hygiene 2026-12-10 23:31 +0700):** Thêm báo cáo Hygiene: 8 nhóm (4 ERROR, 4 WARNING); bộ quét có 313 phát hiện chưa gộp. Các nhóm tiếp nối báo cáo 12-09 đang chờ duyệt.
 
 **Last updated (Hygiene 2026-12-09 23:30 +0700):** Thêm báo cáo Hygiene: 8 nhóm (4 ERROR, 4 WARNING); bộ quét có 313 phát hiện chưa gộp. Các nhóm tiếp nối báo cáo 12-08 đang chờ duyệt.
 
@@ -237,6 +239,7 @@
 
 | Status | Date | Type | Issues | Action |
 |---|---|---|---|---|
+| 🔍 PENDING | 12-10 | Hygiene | 8 nhóm (4 ERROR, 4 WARNING) | [Báo cáo](2026-12-10_hygiene-report.md); giữ dữ liệu và xử lý tiến trình tạo trước. |
 | 🔍 PENDING | 12-09 | Hygiene | 8 nhóm (4 ERROR, 4 WARNING) | [Báo cáo](2026-12-09_hygiene-report.md); giữ dữ liệu và xử lý tiến trình tạo trước. |
 | 🔍 PENDING | 12-08 | Hygiene | 8 nhóm (4 ERROR, 4 WARNING) | [Báo cáo](2026-12-08_hygiene-report.md); giữ dữ liệu và xử lý tiến trình tạo trước. |
 | 🔍 PENDING | 12-07 | Hygiene | 8 nhóm (4 ERROR, 4 WARNING) | [Báo cáo](2026-12-07_hygiene-report.md); giữ dữ liệu và xử lý tiến trình tạo trước. |
@@ -493,6 +496,12 @@
 | ✅ APPLIED | 08-22 | Format | 392W | Applied 2026-08-24 — forward-ref only, archived; `archive/2026-08/` |
 | ✅ APPLIED | 08-22 | Hygiene | 2 (1E+1W) | Applied inline by Connor 08-23; report archived by Fix Agent 2026-08-24 — `archive/2026-08/` |
 ## Pending Reports
+ 
+### 🔍 Hygiene Inspection — 2026-12-10
+
+- **Trạng thái:** Chờ duyệt; 8 nhóm gồm 4 ERROR và 4 WARNING. Bộ quét ghi 313 phát hiện chưa gộp.
+- **Báo cáo:** [2026-12-10_hygiene-report.md](2026-12-10_hygiene-report.md).
+- **Xử lý:** Giữ dữ liệu, xác định và xử lý tiến trình tạo trước. Các vấn đề tiếp nối báo cáo 12-09; duyệt không đồng nghĩa đã sửa.
 
 ### 🔍 Format Validation — 2026-12-10
 

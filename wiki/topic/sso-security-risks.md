@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: sso-security-risks
 auto_generated: true
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 ---
 
 # Topic: sso-security-risks
 
 Auto-generated index of all content with topic `sso-security-risks`.
 
-Last updated: 2026-12-08 21:03:14
+Last updated: 2026-12-10 21:02:02
 
 ---
 

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: vectors-fundamentals
 auto_generated: true
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 ---
 
 # Topic: vectors-fundamentals
 
 Auto-generated index of all content with topic `vectors-fundamentals`.
 
-Last updated: 2026-12-08 21:03:14
+Last updated: 2026-12-10 21:02:02
 
 ---
 

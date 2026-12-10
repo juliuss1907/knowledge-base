@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: writing-content-system
 auto_generated: true
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 ---
 
 # Topic: writing-content-system
 
 Auto-generated index of all content with topic `writing-content-system`.
 
-Last updated: 2026-12-08 21:03:14
+Last updated: 2026-12-10 21:02:02
 
 ---
 

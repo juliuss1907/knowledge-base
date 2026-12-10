@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: mental-models-systems
 auto_generated: true
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 ---
 
 # Topic: mental-models-systems
 
 Auto-generated index of all content with topic `mental-models-systems`.
 
-Last updated: 2026-12-08 21:03:14
+Last updated: 2026-12-10 21:02:02
 
 ---
 

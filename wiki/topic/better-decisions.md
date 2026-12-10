@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: better-decisions
 auto_generated: true
-last_updated: 2026-12-08
+last_updated: 2026-12-10
 ---
 
 # Topic: better-decisions
 
 Auto-generated index of all content with topic `better-decisions`.
 
-Last updated: 2026-12-08 21:03:14
+Last updated: 2026-12-10 21:02:02
 
 ---
 

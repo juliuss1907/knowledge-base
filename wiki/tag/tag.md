@@ -29,9 +29,8 @@ Auto-generated master index of all tags used in the Knowledge Base. Tracks stati
 - Total tags: 24
 - Main tags: 9
 - Sub tags: 15
-- Most used: #psychology (357), #productivity (339), #research (321)
-- Last updated: 2026-12-08
-
+- Most used: #psychology (357), #productivity (339), #research (323)
+- Last updated: 2026-12-10
 ## Items
 
 ### Main Tags (Pool A)

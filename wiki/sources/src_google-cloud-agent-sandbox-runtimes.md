@@ -45,6 +45,7 @@ Tác giả giới thiệu isolation spectrum 4 tầng (V8 isolates, OCI containe
 - [[isolation-spectrum]]
 - [[sandbox-state-forking]]
 - [[network-egress-default-deny]]
+- [[prompt-injection]]
 
 ## Original excerpts
 

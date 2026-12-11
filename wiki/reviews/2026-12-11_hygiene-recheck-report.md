@@ -17,3 +17,17 @@ Kiểm tra bổ sung: 15 bản sao `*-backup-*.md` trong archive 2026-09; 26 đ�
 ## Hành động và giới hạn
 
 Giữ nguyên dữ liệu; xác định tiến trình tạo trước khi xử lý các đường dẫn. Cần quyết định quy ước archive/artifact và xử lý sai lệch quy chuẩn trước khi di chuyển hoặc xóa. Bộ quét chưa kiểm tra đầy đủ tệp bắt buộc, tag, thư mục và độ dài slug. Không đọc nội dung bộ nhớ OpenClaw, không di chuyển hay xóa tệp.
+
+## Đối soát bổ sung — 2026-12-11 12:00 +0700
+
+- `.gitignore` có rule cho `DREAMS.md`, `memory/` và `HEARTBEAT.md`; riêng `DREAMS.md` và `wiki/HEARTBEAT.md` không có trong Git index khi kiểm tra. Ignore không xác định hoặc ngăn tiến trình tạo tệp trên đĩa.
+- `wiki/reviews/.format-validation-current.txt` vẫn được Git theo dõi; tìm chuỗi tên tệp trong mã skill Format không có kết quả, chưa xác định được thành phần sử dụng.
+- Git index còn 20 backup config, 5 tệp kanban và `.hermes/MEMORY.md`; hai marker migration được Git theo dõi. Không đọc hoặc công bố nội dung.
+- Chưa xác định được tiến trình tạo các đối tượng; chưa áp dụng thay đổi ngoài `wiki/reviews/`. Quy tắc `AGENTS.md` §4.1 chỉ cho phép Hermes ghi trong `wiki/reviews/`, §4.4 yêu cầu escalations đối với thay đổi phá hủy; cần Julius xử lý hoặc ủy quyền đúng tác nhân và phê duyệt cụ thể thao tác có rủi ro.
+
+## Ưu tiên xử lý theo Julius
+
+1. Xác định chủ sở hữu và vị trí an toàn của artifact runtime còn trong Git trước khi đề xuất thay đổi Git index; không công bố nội dung nhạy cảm.
+2. Xác định cơ chế tạo `memory/`, `DREAMS.md` và symlink; không dừng hoặc sửa gateway khi chưa chứng minh được nguồn tạo và ảnh hưởng.
+3. Chốt quy chuẩn cho archive, artifact Format và spot-check với Julius; không sửa spec vốn chỉ Julius được thay đổi.
+4. Chỉ đề xuất di chuyển, xóa hoặc ngừng Git theo dõi sau khi có danh sách đường dẫn và tác động cụ thể. Cho đến lúc đó giữ toàn bộ dữ liệu.

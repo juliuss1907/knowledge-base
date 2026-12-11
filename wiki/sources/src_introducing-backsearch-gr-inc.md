@@ -38,6 +38,7 @@ BackSearch là giải pháp cho phép backtest AI agents trên web archive đón
 - [[agent-backtesting]]
 - [[frozen-corpus-search]]
 - [[point-in-time-data]]
+- [[quantitative-finance]]
 
 ## Original excerpts
 

@@ -698,14 +698,14 @@
     "created_by": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-10-04T12:34:43.758736+00:00",
-    "last_viewed_at": "2026-10-04T12:34:43.745359+00:00",
+    "last_used_at": "2026-12-11T05:00:33.388566+00:00",
+    "last_viewed_at": "2026-12-11T05:00:33.385146+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 8,
-    "view_count": 8
+    "use_count": 9,
+    "view_count": 9
   },
   "jupyter-live-kernel": {
     "archived_at": null,
@@ -941,15 +941,15 @@
     "created_at": "2026-08-21T02:39:14.462189+00:00",
     "created_by": "agent",
     "last_patched_at": "2026-10-03T02:16:46.302532+00:00",
-    "last_reused_patch_generation": 5,
-    "last_used_at": "2026-10-03T02:15:42.851486+00:00",
-    "last_viewed_at": "2026-10-03T02:15:42.845727+00:00",
+    "last_reused_patch_generation": 6,
+    "last_used_at": "2026-12-11T05:01:57.227200+00:00",
+    "last_viewed_at": "2026-12-11T05:01:57.223897+00:00",
     "patch_count": 28,
     "patch_generation": 6,
     "pinned": false,
     "state": "stale",
-    "use_count": 21,
-    "view_count": 21
+    "use_count": 22,
+    "view_count": 22
   },
   "opencode": {
     "archived_at": "2026-09-22T03:36:33.950368+00:00",

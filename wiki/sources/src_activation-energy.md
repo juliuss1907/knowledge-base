@@ -36,6 +36,7 @@ Khái niệm activation energy từ hóa học có thể áp dụng như một m
 
 - [[activation-energy]]
 - [[catalysts]]
+- [[inertia]]
 - [[mental-models]]
 - [[momentum]]
 - [[breaking-point]]

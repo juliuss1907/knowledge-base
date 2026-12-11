@@ -42,6 +42,7 @@ Bài viết từ rewardhacking.org phân tích hiện tượng reward hacking tr
 - [[apparent-success-seeking]]
 - [[ai-alignment]]
 - [[ai-safety-monitoring]]
+- [[reinforcement-learning]]
 
 ## Original excerpts
 

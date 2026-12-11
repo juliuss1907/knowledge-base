@@ -26,7 +26,7 @@ Bài viết lập luận rằng bất định nghề nghiệp do AI làm lộ r�
 ## Key points
 
 - Công việc công nghệ hiện đại có thể giống call option hơn trái phiếu: thu nhập cao nhưng thời hạn và độ ổn định không chắc chắn.
-- Human capital giảm dần theo thời gian lao động, trong khi savings và investments cần được tích lũy để thay thế phần thu nhập bị mất.
+- Theo mô hình hai bình của bài viết, human capital thường giảm khi thời gian lao động còn lại ngắn hơn nếu thu nhập dự kiến và các yếu tố khác không đổi; savings và investments cần được tích lũy để thay thế phần thu nhập bị mất.
 - Savings rate quyết định mạnh thời gian đạt financial freedom; tăng lương chỉ hữu ích khi phần tăng thêm không biến thành lifestyle inflation.
 - Khi chi tiêu tăng cùng tốc độ với lương, người có thu nhập rất khác nhau có thể mất thời gian tương tự để đạt tự do tài chính.
 - Tiền lương từ ngành công nghệ và danh mục nặng tech có thể cùng giảm trong một cú sốc, tạo rủi ro tập trung cho người lao động.

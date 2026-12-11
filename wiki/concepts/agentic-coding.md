@@ -5,14 +5,14 @@ main_tag: ai
 sub_tags: [coding, tools]
 topic: fable-finding-unknowns
 sources: ["[[src_field-guide-to-fable-finding-unknowns]]", "[[src_ai-engineering-skills-map]]", "[[src_unreasonable-effectiveness-of-html]]", "[[src_pstack-cursor-engineer-ships-code-with-ai]]", "[[src_all-code-is-slop-except-mine]]", "[[src_true-cost-of-ai-coding]]", "[[src_stop-prompting-start-delegating]]"]
-last_updated: 2026-12-06
+last_updated: 2026-12-11
 ---
 
 # Agentic Coding
 
 ## Definition
 
-Agentic Coding là kỹ năng lập trình với AI agent — không chỉ đơn thuần là "vibe coding" bằng ngôn ngữ tự nhiên, mà là khả năng giảm thiểu và quản lý unknowns (những điều chưa biết) trong quá trình tương tác với AI coding agent. Trong đó, chất lượng output không bị bottleneck bởi khả năng của model, mà bởi khả năng của con người làm rõ những điều họ chưa biết về codebase, constraints, và hành vi của model.
+Agentic Coding là kỹ năng lập trình với AI agent — không chỉ đơn thuần là "vibe coding" bằng ngôn ngữ tự nhiên, mà là khả năng giảm thiểu và quản lý unknowns (những điều chưa biết) trong quá trình tương tác với AI coding agent. Chất lượng output có thể bị giới hạn bởi cả khả năng của model lẫn khả năng của con người làm rõ những điều chưa biết về codebase, constraints và hành vi của model; trong framework Fable, Thariq nhấn mạnh vế thứ hai.
 
 ## Key ideas
 

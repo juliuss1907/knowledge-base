@@ -8,7 +8,7 @@ sources:
   - "[[src_you-just-hired-a-million-bad-employees-a16z]]"
   - "[[src_gemini-4-argon-explained-in-5min]]"
   - "[[src_building-reliable-ai-agents-gemini-neon-4]]"
-last_updated: 2026-12-03
+last_updated: 2026-12-11
 ---
 
 # AI Evals
@@ -20,10 +20,10 @@ AI evals (evaluations) là hệ thống đánh giá output hoặc hành vi của
 ## Key ideas
 
 - Theo a16z, coding là use case AI nổi bật vì có nhiều evals tích hợp sẵn; đây là nhận định của nguồn, không phải tỷ lệ doanh thu đã được xác lập
-- Evals là breakout mechanism cho cross-domain AI use cases
-- Firms sẽ có proprietary eval suites khác nhau - đây là competitive advantage
-- Generic evals hoặc agents không tạo ra edge cho organizations
-- Eval suite sẽ trở thành tài nguyên quý giá nhất của một firm
+- Theo lập luận của a16z, evals có thể là cơ chế mở rộng AI sang các use case liên ngành.
+- Theo a16z, proprietary eval suites có thể tạo lợi thế cạnh tranh khác nhau giữa các firms.
+- Generic evals hoặc agents có thể không tạo ra lợi thế riêng cho mọi organization khi chúng dễ tiếp cận; mức độ khác biệt phụ thuộc bối cảnh triển khai.
+- a16z dự báo eval suite có thể trở thành một trong các tài nguyên giá trị nhất của firm, không phải quy luật áp dụng cho mọi firm.
 - Real work của management là express qualitative processes dưới dạng quantitative
 - Specific evals quan trọng hơn teaching employees prompting
 - Evals là path để chạy 100X tokens hiệu quả

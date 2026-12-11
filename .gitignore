@@ -65,6 +65,8 @@ node_modules/
 .hermes/terminal-sessions/
 .hermes/state/
 .hermes/config.yaml
+.hermes/config.yaml.bak.*
+.hermes/kanban.db*
 .hermes/spawn-ledger.json
 .hermes/verification_evidence.db
 .hermes/.env

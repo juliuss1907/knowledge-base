@@ -25,6 +25,10 @@ Giữ nguyên dữ liệu; xác định tiến trình tạo trước khi xử l�
 - Git index còn 20 backup config, 5 tệp kanban và `.hermes/MEMORY.md`; hai marker migration được Git theo dõi. Không đọc hoặc công bố nội dung.
 - Chưa xác định được tiến trình tạo các đối tượng; chưa áp dụng thay đổi ngoài `wiki/reviews/`. Quy tắc `AGENTS.md` §4.1 chỉ cho phép Hermes ghi trong `wiki/reviews/`, §4.4 yêu cầu escalations đối với thay đổi phá hủy; cần Julius xử lý hoặc ủy quyền đúng tác nhân và phê duyệt cụ thể thao tác có rủi ro.
 
+## Thực hiện có phê duyệt — 2026-12-11
+
+Julius duyệt thêm rule `.gitignore` và gỡ khỏi Git index đúng 20 bản sao `.hermes/config.yaml.bak.*` cùng 5 đường dẫn `.hermes/kanban.db*`. Kiểm tra sau thao tác: 0 đường dẫn trong hai nhóm còn tracked; trên đĩa còn 20 bản sao và 5 đường dẫn kanban. Các lệnh gỡ và thay đổi `.gitignore` đều đang staged tại thời điểm kiểm tra. `.hermes/MEMORY.md` vẫn tracked, không thay đổi. Chưa commit hoặc push; thay đổi Git có thể ảnh hưởng bản sao trên máy khác khi đồng bộ. Các vấn đề Hygiene khác chưa được sửa.
+
 ## Ưu tiên xử lý theo Julius
 
 1. Xác định chủ sở hữu và vị trí an toàn của artifact runtime còn trong Git trước khi đề xuất thay đổi Git index; không công bố nội dung nhạy cảm.

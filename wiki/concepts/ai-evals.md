@@ -24,9 +24,9 @@ AI evals (evaluations) là hệ thống đánh giá output hoặc hành vi của
 - Theo a16z, proprietary eval suites có thể tạo lợi thế cạnh tranh khác nhau giữa các firms.
 - Generic evals hoặc agents có thể không tạo ra lợi thế riêng cho mọi organization khi chúng dễ tiếp cận; mức độ khác biệt phụ thuộc bối cảnh triển khai.
 - a16z dự báo eval suite có thể trở thành một trong các tài nguyên giá trị nhất của firm, không phải quy luật áp dụng cho mọi firm.
-- Real work của management là express qualitative processes dưới dạng quantitative
-- Specific evals quan trọng hơn teaching employees prompting
-- Evals là path để chạy 100X tokens hiệu quả
+- Theo lập luận của a16z, một phần công việc quản trị là chuyển các quy trình định tính thành tiêu chí có thể đo lường; cách tiếp cận này không bao quát mọi nhiệm vụ quản trị.
+- Trong bối cảnh a16z nêu, xây specific evals có thể quan trọng hơn chỉ dạy nhân viên prompting; mức độ ưu tiên phụ thuộc use case và quy trình hiện có.
+- Theo a16z, evals là một hướng có thể giúp chạy nhiều token hiệu quả hơn khi có tiêu chí và vòng phản hồi phù hợp.
 - **Public benchmark mất dần giá trị phân biệt:** toàn bộ 113 task và lời giải của Deep SWE được công khai từ tháng 5, nên lab có thể học chúng trong post-training và nhắm điểm số — benchmark công khai bị nhiễm rất nhanh
 - **Chất lượng eval cũng suy giảm:** Epoch phát hiện 23 task lỗi trong bộ benchmark đó; số liệu do lab tự báo cáo cần "healthy skepticism"
 - **Benchmark saturate nhanh hơn trước**, buộc refresh thường xuyên hơn → gánh nặng đánh giá tiến bộ thật chuyển sang người dùng

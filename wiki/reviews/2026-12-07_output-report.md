@@ -1,7 +1,8 @@
 # Output Validation — 2026-12-07
 
-**Status:** approved
+**Status:** applied
 **Approved by:** Julius
+**Applied:** 2026-12-11 — Kara; Connor đã đối chiếu 4 WARNING trên tệp hiện tại. Chưa chạy lại toàn bộ validator.
 **Issues found:** 4 (0 ERROR, 4 WARNING, 0 INFO)
 **Created:** 2026-12-07 23:00:48 +0700
 **Validator:** output-validator

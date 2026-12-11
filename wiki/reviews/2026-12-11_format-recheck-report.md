@@ -1,6 +1,8 @@
 # Format — Kiểm tra lại 2026-12-11
 
-**Status:** pending
+**Status:** approved
+**Approved by:** Julius
+**Approved:** 2026-12-11 — chuyển Kara xử lý trong write zone; không xác nhận đã sửa.
 **Created:** 2026-12-11 11:48 +0700
 **Validator:** Connor — kiểm tra lại theo yêu cầu
 

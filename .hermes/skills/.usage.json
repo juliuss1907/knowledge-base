@@ -752,14 +752,14 @@
     "created_by": null,
     "last_patched_at": "2026-10-02T03:07:52.505569+00:00",
     "last_reused_patch_generation": 2,
-    "last_used_at": "2026-12-11T04:45:35.776315+00:00",
-    "last_viewed_at": "2026-12-11T04:45:35.772072+00:00",
+    "last_used_at": "2026-12-11T04:59:59.555983+00:00",
+    "last_viewed_at": "2026-12-11T04:59:59.489519+00:00",
     "patch_count": 66,
     "patch_generation": 2,
     "pinned": false,
     "state": "active",
-    "use_count": 141,
-    "view_count": 141
+    "use_count": 142,
+    "view_count": 142
   },
   "llama-cpp": {
     "archived_at": null,
@@ -914,14 +914,14 @@
     "created_by": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-12-11T04:45:35.794011+00:00",
-    "last_viewed_at": "2026-12-11T04:45:35.786745+00:00",
+    "last_used_at": "2026-12-11T04:59:59.561537+00:00",
+    "last_viewed_at": "2026-12-11T04:59:59.540724+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 7,
-    "view_count": 7
+    "use_count": 8,
+    "view_count": 8
   },
   "ocr-and-documents": {
     "archived_at": null,
@@ -1333,14 +1333,14 @@
     "created_by": null,
     "last_patched_at": null,
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-10-04T12:35:28.737535+00:00",
-    "last_viewed_at": "2026-10-04T12:35:28.724351+00:00",
+    "last_used_at": "2026-12-11T05:00:06.284961+00:00",
+    "last_viewed_at": "2026-12-11T05:00:06.239283+00:00",
     "patch_count": 0,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 6,
-    "view_count": 6
+    "use_count": 7,
+    "view_count": 7
   },
   "verify-kara-fixes": {
     "archived_at": null,
@@ -1348,14 +1348,14 @@
     "created_by": null,
     "last_patched_at": "2026-09-01T02:55:35.967231+00:00",
     "last_reused_patch_generation": 0,
-    "last_used_at": "2026-12-11T04:45:35.823579+00:00",
-    "last_viewed_at": "2026-12-11T04:45:35.815735+00:00",
+    "last_used_at": "2026-12-11T04:59:59.567843+00:00",
+    "last_viewed_at": "2026-12-11T04:59:59.550236+00:00",
     "patch_count": 7,
     "patch_generation": 0,
     "pinned": false,
     "state": "active",
-    "use_count": 37,
-    "view_count": 37
+    "use_count": 38,
+    "view_count": 38
   },
   "weekly-review-planning": {
     "archived_at": null,

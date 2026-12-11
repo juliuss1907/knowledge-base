@@ -4,23 +4,27 @@ scope: topic
 parent: "[[topic]]"
 topic: effective-learning-methods
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: effective-learning-methods
 
 Auto-generated index of all content with topic `effective-learning-methods`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (5)
 
 - [[cybernetics-learning-model]] — main: #productivity, sub: [#tutorial, #psychology]
+
 - [[error-signal-learning]] — main: #productivity, sub: [#psychology]
+
 - [[goal-directed-learning]] — main: #productivity, sub: [#tutorial, #psychology]
+
 - [[learning-filter]] — main: #productivity, sub: [#psychology]
+
 - [[output-based-learning]] — main: #productivity, sub: [#tutorial, #psychology]
 
 ## Sources (1)
@@ -29,4 +33,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `effective-learning-methods` yet.
+No related topics.

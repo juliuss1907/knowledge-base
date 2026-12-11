@@ -4,20 +4,20 @@ scope: topic
 parent: "[[topic]]"
 topic: better-decisions
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: better-decisions
 
 Auto-generated index of all content with topic `better-decisions`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (0)
 
-No concepts with topic `better-decisions` yet.
+No concepts with this topic yet.
 
 ## Sources (1)
 
@@ -25,4 +25,4 @@ No concepts with topic `better-decisions` yet.
 
 ## Related topics
 
-No topics share files with `better-decisions` yet.
+No related topics.

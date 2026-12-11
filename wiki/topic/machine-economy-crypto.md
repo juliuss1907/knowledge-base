@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: machine-economy-crypto
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: machine-economy-crypto
 
 Auto-generated index of all content with topic `machine-economy-crypto`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[agentic-commerce]] — main: #crypto, sub: [#ai, #tools]
+
 - [[autonomous-agents]] — main: #crypto, sub: [#ai, #tools]
+
 - [[machine-economy]] — main: #crypto, sub: [#ai, #tools]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `machine-economy-crypto` yet.
+No related topics.

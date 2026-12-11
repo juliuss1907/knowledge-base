@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-credit-cycle
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: ai-credit-cycle
 
 Auto-generated index of all content with topic `ai-credit-cycle`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[ai-capex-as-credit-cycle]] — main: #economic, sub: [#opinion, #research]
+
 - [[reflexive-capex-arms-race]] — main: #economic, sub: [#opinion, #strategy]
+
 - [[second-derivative-thinking]] — main: #economic, sub: [#opinion, #research]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `ai-credit-cycle` yet.
+No related topics.

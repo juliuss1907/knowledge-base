@@ -4,20 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: three-levels-of-thinking
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: three-levels-of-thinking
 
 Auto-generated index of all content with topic `three-levels-of-thinking`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (2)
 
 - [[intellectual-obesity]] — main: #productivity, sub: [#psychology]
+
 - [[three-levels-of-thinking]] — main: #productivity, sub: [#psychology]
 
 ## Sources (1)
@@ -26,4 +27,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `three-levels-of-thinking` yet.
+No related topics.

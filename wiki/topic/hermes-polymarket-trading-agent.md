@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: hermes-polymarket-trading-agent
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: hermes-polymarket-trading-agent
 
 Auto-generated index of all content with topic `hermes-polymarket-trading-agent`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[atomic-mac-agent]] — main: #tech, sub: [#tools, #automation]
+
 - [[hermes-agent]] — main: #ai, sub: [#tools, #automation, #vibecode]
+
 - [[polymarket]] — main: #crypto, sub: [#defi, #tools]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `hermes-polymarket-trading-agent` yet.
+No related topics.

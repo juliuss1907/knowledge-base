@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: retrieval-augmented-generation
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: retrieval-augmented-generation
 
 Auto-generated index of all content with topic `retrieval-augmented-generation`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
@@ -21,8 +21,8 @@ Last updated: 2026-12-10 21:02:02
 
 ## Sources (0)
 
-No sources with topic `retrieval-augmented-generation` yet.
+No sources with this topic yet.
 
 ## Related topics
 
-No topics share files with `retrieval-augmented-generation` yet.
+No related topics.

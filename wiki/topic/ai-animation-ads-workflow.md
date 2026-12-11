@@ -4,20 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-animation-ads-workflow
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: ai-animation-ads-workflow
 
 Auto-generated index of all content with topic `ai-animation-ads-workflow`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (2)
 
 - [[ai-animation-ad-pipeline]] — main: #ai, sub: [#tools, #tutorial, #automation]
+
 - [[frame-chaining-continuity]] — main: #ai, sub: [#tools, #tutorial, #coding]
 
 ## Sources (1)
@@ -26,4 +27,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `ai-animation-ads-workflow` yet.
+No related topics.

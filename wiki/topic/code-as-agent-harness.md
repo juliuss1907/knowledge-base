@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: code-as-agent-harness
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: code-as-agent-harness
 
 Auto-generated index of all content with topic `code-as-agent-harness`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[agent-harness]] — main: #ai, sub: [#automation, #tools, #coding]
+
 - [[code-as-substrate]] — main: #ai, sub: [#vibecode, #tools, #coding]
+
 - [[plan-execute-verify-loop]] — main: #ai, sub: [#automation, #research, #coding]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `code-as-agent-harness` yet.
+No related topics.

@@ -4,20 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: post-work-fatigue
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: post-work-fatigue
 
 Auto-generated index of all content with topic `post-work-fatigue`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (2)
 
 - [[amygdala-vs-prefrontal-cortex]] — main: #health, sub: [#psychology, #research]
+
 - [[decision-fatigue-glutamate]] — main: #health, sub: [#psychology, #research]
 
 ## Sources (1)
@@ -26,4 +27,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `post-work-fatigue` yet.
+No related topics.

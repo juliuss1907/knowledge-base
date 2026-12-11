@@ -4,20 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: steve-jobs-stanford-connecting-dots
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: steve-jobs-stanford-connecting-dots
 
 Auto-generated index of all content with topic `steve-jobs-stanford-connecting-dots`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (2)
 
 - [[connecting-the-dots-principle]] — main: #productivity, sub: [#psychology, #opinion]
+
 - [[stay-hungry-stay-foolish]] — main: #productivity, sub: [#psychology, #opinion]
 
 ## Sources (1)
@@ -26,4 +27,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `steve-jobs-stanford-connecting-dots` yet.
+No related topics.

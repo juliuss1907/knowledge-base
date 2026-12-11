@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: game-theory-productivity
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: game-theory-productivity
 
 Auto-generated index of all content with topic `game-theory-productivity`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[asymmetric-positions]] — main: #productivity, sub: [#strategy, #opinion]
+
 - [[game-selection]] — main: #productivity, sub: [#strategy, #opinion]
+
 - [[information-asymmetry]] — main: #productivity, sub: [#strategy, #opinion]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `game-theory-productivity` yet.
+No related topics.

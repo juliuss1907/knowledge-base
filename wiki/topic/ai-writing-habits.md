@@ -4,20 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-writing-habits
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: ai-writing-habits
 
 Auto-generated index of all content with topic `ai-writing-habits`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (2)
 
 - [[ai-writing-hallmarks]] — main: #ai, sub: [#opinion]
+
 - [[paraphrase-test]] — main: #ai, sub: [#opinion]
 
 ## Sources (1)
@@ -26,4 +27,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `ai-writing-habits` yet.
+No related topics.

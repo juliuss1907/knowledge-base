@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: deliberate-practice
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: deliberate-practice
 
 Auto-generated index of all content with topic `deliberate-practice`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
@@ -21,8 +21,8 @@ Last updated: 2026-12-10 21:02:02
 
 ## Sources (0)
 
-No sources with topic `deliberate-practice` yet.
+No sources with this topic yet.
 
 ## Related topics
 
-No topics share files with `deliberate-practice` yet.
+No related topics.

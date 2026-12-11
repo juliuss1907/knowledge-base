@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-workflow-methodology
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: ai-workflow-methodology
 
 Auto-generated index of all content with topic `ai-workflow-methodology`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[ai-coach-prompting]] — main: #productivity, sub: [#ai, #automation, #tutorial]
+
 - [[content-generation-workflow]] — main: #productivity, sub: [#ai, #automation, #tutorial]
+
 - [[expert-knowledge-extraction]] — main: #productivity, sub: [#ai, #tutorial, #automation]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `ai-workflow-methodology` yet.
+No related topics.

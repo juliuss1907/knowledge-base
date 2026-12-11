@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: tribute-system-world-order
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: tribute-system-world-order
 
 Auto-generated index of all content with topic `tribute-system-world-order`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[chinese-culture-confucianism]] — main: #politic, sub: [#geopolitics]
+
 - [[hundred-years-humiliation]] — main: #politic, sub: [#geopolitics]
+
 - [[tribute-system]] — main: #politic, sub: [#geopolitics]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `tribute-system-world-order` yet.
+No related topics.

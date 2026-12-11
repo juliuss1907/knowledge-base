@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: experience-over-achievement
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: experience-over-achievement
 
 Auto-generated index of all content with topic `experience-over-achievement`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[experience-over-achievement]] — main: #productivity, sub: [#psychology, #opinion]
+
 - [[performative-existence]] — main: #productivity, sub: [#psychology, #opinion]
+
 - [[presence]] — main: #productivity, sub: [#psychology, #opinion]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `experience-over-achievement` yet.
+No related topics.

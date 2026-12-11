@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: identity-transformation
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: identity-transformation
 
 Auto-generated index of all content with topic `identity-transformation`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[identity-transformation]] — main: #health, sub: [#psychology, #opinion]
+
 - [[letting-go]] — main: #health, sub: [#psychology, #opinion]
+
 - [[role-playing-self]] — main: #productivity, sub: [#psychology, #opinion]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `identity-transformation` yet.
+No related topics.

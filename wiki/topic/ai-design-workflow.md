@@ -4,20 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-design-workflow
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: ai-design-workflow
 
 Auto-generated index of all content with topic `ai-design-workflow`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (2)
 
 - [[design-process]] — main: #tech, sub: [#tools, #vibecode]
+
 - [[prototype-gravity]] — main: #tech, sub: [#tools, #vibecode]
 
 ## Sources (1)
@@ -26,4 +27,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `ai-design-workflow` yet.
+No related topics.

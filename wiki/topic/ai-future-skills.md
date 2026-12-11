@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-future-skills
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: ai-future-skills
 
 Auto-generated index of all content with topic `ai-future-skills`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[high-agency]] — main: #productivity, sub: [#psychology]
+
 - [[meaning-through-work]] — main: #productivity, sub: [#health, #psychology]
+
 - [[vibe-coding]] — main: #ai, sub: [#tools, #vibecode]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `ai-future-skills` yet.
+No related topics.

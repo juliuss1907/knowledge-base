@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: daily-planning-routine
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: daily-planning-routine
 
 Auto-generated index of all content with topic `daily-planning-routine`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[five-types-of-business-work]] — main: #productivity, sub: [#strategy]
+
 - [[gtd-four-lists]] — main: #productivity, sub: [#strategy, #psychology]
+
 - [[one-thing-daily-priority]] — main: #productivity, sub: [#psychology]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `daily-planning-routine` yet.
+No related topics.

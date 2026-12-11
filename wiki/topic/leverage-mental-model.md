@@ -4,22 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: leverage-mental-model
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: leverage-mental-model
 
 Auto-generated index of all content with topic `leverage-mental-model`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (4)
 
 - [[critical-mass]] — main: #system, sub: [#psychology]
+
 - [[leverage]] — main: #productivity, sub: [#psychology, #tools]
+
 - [[negotiation]] — main: #productivity, sub: [#psychology]
+
 - [[power-law]] — main: #economic, sub: [#psychology]
 
 ## Sources (1)
@@ -28,4 +31,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `leverage-mental-model` yet.
+No related topics.

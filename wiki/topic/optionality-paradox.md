@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: optionality-paradox
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: optionality-paradox
 
 Auto-generated index of all content with topic `optionality-paradox`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[real-options-theory]] — main: #productivity, sub: [#psychology, #research]
+
 - [[reversibility-paradox]] — main: #productivity, sub: [#psychology, #research]
+
 - [[synthetic-happiness]] — main: #productivity, sub: [#psychology, #research]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `optionality-paradox` yet.
+No related topics.

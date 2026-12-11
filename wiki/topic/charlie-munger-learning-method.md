@@ -4,26 +4,27 @@ scope: topic
 parent: "[[topic]]"
 topic: charlie-munger-learning-method
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: charlie-munger-learning-method
 
 Auto-generated index of all content with topic `charlie-munger-learning-method`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (0)
 
-No concepts with topic `charlie-munger-learning-method` yet.
+No concepts with this topic yet.
 
 ## Sources (2)
 
 - [[src_giai-thich-sau-phuong-phap-hoc-charlie-munger]] — main: #productivity, sub: [#psychology, #research]
+
 - [[src_learn-anything-like-charlie-munger]] — main: #productivity, sub: [#psychology, #research]
 
 ## Related topics
 
-No topics share files with `charlie-munger-learning-method` yet.
+No related topics.

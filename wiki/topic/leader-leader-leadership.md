@@ -4,24 +4,29 @@ scope: topic
 parent: "[[topic]]"
 topic: leader-leader-leadership
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: leader-leader-leadership
 
 Auto-generated index of all content with topic `leader-leader-leadership`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (6)
 
 - [[blameless-postmortems]] — main: #productivity, sub: [#research]
+
 - [[google-project-oxygen]] — main: #productivity, sub: [#research]
+
 - [[intent-driven-leadership]] — main: #productivity, sub: [#research]
+
 - [[leader-leader-model]] — main: #productivity, sub: [#research]
+
 - [[organizational-clarity]] — main: #productivity, sub: [#research]
+
 - [[technical-competence-paradox]] — main: #productivity, sub: [#research]
 
 ## Sources (1)
@@ -30,4 +35,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `leader-leader-leadership` yet.
+No related topics.

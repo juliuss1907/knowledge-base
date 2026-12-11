@@ -4,23 +4,27 @@ scope: topic
 parent: "[[topic]]"
 topic: sso-security-risks
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: sso-security-risks
 
 Auto-generated index of all content with topic `sso-security-risks`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (5)
 
 - [[consent-phishing]] — main: #tech, sub: [#hack, #tools]
+
 - [[domain-takeover-vulnerability]] — main: #tech, sub: [#hack, #tools]
+
 - [[oauth-security-risks]] — main: #tech, sub: [#hack, #tools]
+
 - [[sso-single-point-of-failure]] — main: #tech, sub: [#hack, #tools]
+
 - [[token-theft-attack]] — main: #tech, sub: [#hack, #tools]
 
 ## Sources (1)
@@ -29,4 +33,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `sso-security-risks` yet.
+No related topics.

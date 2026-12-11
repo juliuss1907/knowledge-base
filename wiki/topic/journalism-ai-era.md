@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: journalism-ai-era
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: journalism-ai-era
 
 Auto-generated index of all content with topic `journalism-ai-era`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[attention-economy-vs-knowledge-economy]] — main: #ai, sub: [#opinion, #news]
+
 - [[journalism-social-institution]] — main: #ai, sub: [#opinion]
+
 - [[knowledge-builder-journalist]] — main: #ai, sub: [#opinion]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `journalism-ai-era` yet.
+No related topics.

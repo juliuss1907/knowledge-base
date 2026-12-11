@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: active-thinking
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: active-thinking
 
 Auto-generated index of all content with topic `active-thinking`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
@@ -21,8 +21,8 @@ Last updated: 2026-12-10 21:02:02
 
 ## Sources (0)
 
-No sources with topic `active-thinking` yet.
+No sources with this topic yet.
 
 ## Related topics
 
-No topics share files with `active-thinking` yet.
+No related topics.

@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: self-discovery-serendipity
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: self-discovery-serendipity
 
 Auto-generated index of all content with topic `self-discovery-serendipity`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[increasing-surface-area-luck]] — main: #productivity, sub: [#psychology]
+
 - [[recognizing-life-signals]] — main: #productivity, sub: [#psychology, #opinion]
+
 - [[self-discovery-through-conversations]] — main: #productivity, sub: [#psychology]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `self-discovery-serendipity` yet.
+No related topics.

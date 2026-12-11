@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: financial-independence-planning
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: financial-independence-planning
 
 Auto-generated index of all content with topic `financial-independence-planning`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
@@ -21,8 +21,8 @@ Last updated: 2026-12-10 21:02:02
 
 ## Sources (0)
 
-No sources with topic `financial-independence-planning` yet.
+No sources with this topic yet.
 
 ## Related topics
 
-No topics share files with `financial-independence-planning` yet.
+No related topics.

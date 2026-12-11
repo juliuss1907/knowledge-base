@@ -4,20 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: childhood-emotional-wounds
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: childhood-emotional-wounds
 
 Auto-generated index of all content with topic `childhood-emotional-wounds`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (2)
 
 - [[childhood-abandonment-patterns]] — main: #health, sub: [#psychology]
+
 - [[emotional-inheritance]] — main: #health, sub: [#psychology]
 
 ## Sources (1)
@@ -26,4 +27,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `childhood-emotional-wounds` yet.
+No related topics.

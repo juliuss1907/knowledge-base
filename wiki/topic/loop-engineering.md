@@ -4,22 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: loop-engineering
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: loop-engineering
 
 Auto-generated index of all content with topic `loop-engineering`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (4)
 
 - [[cognitive-surrender]] — main: #ai, sub: [#automation, #coding, #psychology]
+
 - [[comprehension-debt]] — main: #ai, sub: [#automation, #coding]
+
 - [[loop-engineering]] — main: #ai, sub: [#automation, #coding]
+
 - [[ralph-wiggum-loop]] — main: #ai, sub: [#automation, #coding]
 
 ## Sources (1)
@@ -28,4 +31,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `loop-engineering` yet.
+No related topics.

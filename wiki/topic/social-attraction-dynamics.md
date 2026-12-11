@@ -4,22 +4,25 @@ scope: topic
 parent: "[[topic]]"
 topic: social-attraction-dynamics
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: social-attraction-dynamics
 
 Auto-generated index of all content with topic `social-attraction-dynamics`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (4)
 
 - [[destination-vs-vehicle]] — main: #health, sub: [#psychology]
+
 - [[dopamine-prediction-gap]] — main: #health, sub: [#psychology]
+
 - [[outcome-independence]] — main: #health, sub: [#psychology]
+
 - [[social-attraction]] — main: #health, sub: [#psychology]
 
 ## Sources (1)
@@ -28,4 +31,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `social-attraction-dynamics` yet.
+No related topics.

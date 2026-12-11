@@ -4,23 +4,27 @@ scope: topic
 parent: "[[topic]]"
 topic: financial-statement-analysis
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: financial-statement-analysis
 
 Auto-generated index of all content with topic `financial-statement-analysis`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (5)
 
 - [[cash-flow-statement]] — main: #economic, sub: [#research, #tutorial]
+
 - [[ebitda-trap]] — main: #economic, sub: [#research, #tutorial]
+
 - [[financial-metrics]] — main: #economic, sub: [#research, #tutorial]
+
 - [[free-cash-flow]] — main: #economic, sub: [#research, #tutorial]
+
 - [[operating-cash-flow]] — main: #economic, sub: [#research, #tutorial]
 
 ## Sources (1)
@@ -29,4 +33,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `financial-statement-analysis` yet.
+No related topics.

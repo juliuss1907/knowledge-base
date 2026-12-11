@@ -4,23 +4,27 @@ scope: topic
 parent: "[[topic]]"
 topic: systems-thinking-cognitive-development
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: systems-thinking-cognitive-development
 
 Auto-generated index of all content with topic `systems-thinking-cognitive-development`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (5)
 
 - [[causal-reasoning]] — main: #productivity, sub: [#psychology]
+
 - [[holistic-thinking]] — main: #productivity, sub: [#psychology]
+
 - [[pattern-recognition]] — main: #productivity, sub: [#psychology]
+
 - [[premature-analysis]] — main: #productivity, sub: [#opinion]
+
 - [[relational-reasoning]] — main: #productivity, sub: [#psychology]
 
 ## Sources (1)
@@ -29,4 +33,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `systems-thinking-cognitive-development` yet.
+No related topics.

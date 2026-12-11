@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: sop-writer
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: sop-writer
 
 Auto-generated index of all content with topic `sop-writer`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
@@ -25,4 +25,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `sop-writer` yet.
+No related topics.

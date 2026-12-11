@@ -3470,3 +3470,10 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 - Raw: `raw/videos/2026-12-09_harvard-giai-ma-ao-tuong-nang-suat-ai.md`
 - Source: https://youtu.be/88zH4TCR1SU
 - Status: unprocessed
+
+## 2026-12-11 21:03:07 +07:00 — Indexed
+- Scanned: 659 concepts + 239 sources
+- Tags indexed: 24 (9 main-tags + 15 sub-tags)
+- Topics indexed: 293
+- Orphans deleted: 0
+- Errors: 0

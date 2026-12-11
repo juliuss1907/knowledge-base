@@ -4,20 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: attention-protection-rules
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: attention-protection-rules
 
 Auto-generated index of all content with topic `attention-protection-rules`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (2)
 
 - [[boredom-as-dopamine-reset]] — main: #productivity, sub: [#psychology]
+
 - [[dopamine-wanting-vs-liking]] — main: #productivity, sub: [#psychology, #research]
 
 ## Sources (1)
@@ -26,4 +27,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `attention-protection-rules` yet.
+No related topics.

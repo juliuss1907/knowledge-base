@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: discipline-and-spontaneity
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: discipline-and-spontaneity
 
 Auto-generated index of all content with topic `discipline-and-spontaneity`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[discipline-as-freedom]] — main: #productivity, sub: [#opinion, #psychology]
+
 - [[habit-automation]] — main: #productivity, sub: [#psychology, #automation]
+
 - [[spontaneity-within-structure]] — main: #productivity, sub: [#opinion, #psychology]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `discipline-and-spontaneity` yet.
+No related topics.

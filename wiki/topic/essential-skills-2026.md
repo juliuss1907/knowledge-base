@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: essential-skills-2026
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: essential-skills-2026
 
 Auto-generated index of all content with topic `essential-skills-2026`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[attention-management]] — main: #productivity, sub: [#psychology]
+
 - [[critical-thinking]] — main: #productivity, sub: [#psychology]
+
 - [[financial-literacy]] — main: #economic, sub: [#psychology]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `essential-skills-2026` yet.
+No related topics.

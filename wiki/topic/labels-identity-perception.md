@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: labels-identity-perception
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: labels-identity-perception
 
 Auto-generated index of all content with topic `labels-identity-perception`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[identity-threat-neuroscience]] — main: #productivity, sub: [#psychology, #opinion]
+
 - [[internal-foundation-identity]] — main: #productivity, sub: [#psychology, #opinion]
+
 - [[label-cognitive-shortcut]] — main: #productivity, sub: [#psychology, #opinion]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `labels-identity-perception` yet.
+No related topics.

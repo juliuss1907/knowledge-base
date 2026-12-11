@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: sleep-hygiene
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: sleep-hygiene
 
 Auto-generated index of all content with topic `sleep-hygiene`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[circadian-rhythm]] — main: #productivity, sub: [#tutorial, #health]
+
 - [[evening-routine]] — main: #productivity, sub: [#tutorial, #health]
+
 - [[sleep-hygiene]] — main: #productivity, sub: [#tutorial, #health]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `sleep-hygiene` yet.
+No related topics.

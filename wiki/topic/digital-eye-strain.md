@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: digital-eye-strain
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: digital-eye-strain
 
 Auto-generated index of all content with topic `digital-eye-strain`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
@@ -25,4 +25,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `digital-eye-strain` yet.
+No related topics.

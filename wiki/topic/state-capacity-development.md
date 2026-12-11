@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: state-capacity-development
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: state-capacity-development
 
 Auto-generated index of all content with topic `state-capacity-development`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[enablement-vs-control]] — main: #economic, sub: [#geopolitics, #opinion]
+
 - [[political-settlement]] — main: #economic, sub: [#geopolitics, #opinion]
+
 - [[state-capacity-theory]] — main: #economic, sub: [#geopolitics, #opinion]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `state-capacity-development` yet.
+No related topics.

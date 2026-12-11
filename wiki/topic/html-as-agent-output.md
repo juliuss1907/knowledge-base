@@ -4,21 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: html-as-agent-output
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: html-as-agent-output
 
 Auto-generated index of all content with topic `html-as-agent-output`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (3)
 
 - [[html-as-agent-output-format]] — main: #ai, sub: [#tools, #opinion, #coding]
+
 - [[multi-file-artifact-workflow]] — main: #ai, sub: [#coding, #tools]
+
 - [[throwaway-editing-interface]] — main: #ai, sub: [#tools, #coding]
 
 ## Sources (1)
@@ -27,4 +29,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `html-as-agent-output` yet.
+No related topics.

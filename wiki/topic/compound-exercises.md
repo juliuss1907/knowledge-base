@@ -4,20 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: compound-exercises
 auto_generated: true
-last_updated: 2026-12-10
+last_updated: 2026-12-11
 ---
 
 # Topic: compound-exercises
 
 Auto-generated index of all content with topic `compound-exercises`.
 
-Last updated: 2026-12-10 21:02:02
+Last updated: 2026-12-11 21:03:07
 
 ---
 
 ## Concepts (2)
 
 - [[compound-exercises]] — main: #health, sub: [#tutorial]
+
 - [[progressive-overload]] — main: #health, sub: [#tutorial]
 
 ## Sources (1)
@@ -26,4 +27,4 @@ Last updated: 2026-12-10 21:02:02
 
 ## Related topics
 
-No topics share files with `compound-exercises` yet.
+No related topics.

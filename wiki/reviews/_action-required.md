@@ -4,6 +4,8 @@
 > Updated automatically after each validation run
 > Julius reviews this file to approve/reject fixes
 
+**Last updated (Output 2026-12-11 23:01 +0700):** Quét cơ học 898 tệp; đọc chi tiết 18 tệp thay đổi, ghi 3 WARNING và 1 INFO. Báo cáo `wiki/reviews/2026-12-11_output-report.md` chờ duyệt.
+
 **Last updated (Output 2026-12-10 23:01 +0700):** Quét cơ học 893 tệp; không có tệp nội dung mới hoặc sửa sau báo cáo 12-09, không phát hiện vấn đề mới qua các phép quét. Báo cáo `wiki/reviews/2026-12-10_output-report.md`; không thêm mục chờ duyệt.
 
 **Last updated (Output 2026-12-09 23:00 +0700):** Quét cơ học 893 tệp; không có tệp nội dung mới hoặc sửa sau báo cáo 12-08, không phát hiện vấn đề mới qua các phép quét. Báo cáo `wiki/reviews/2026-12-09_output-report.md`; không thêm mục chờ duyệt.
@@ -184,7 +186,7 @@
 
 **Lần duyệt gần nhất:** 2 đợt — (1) 2026-09-17 08:57: 7 báo cáo (09-14→09-16). (2) 2026-10-02: 3 báo cáo 10-01 (Output/Format/Hygiene). Cả hai đều là **duyệt để xử lý**, không phải xác nhận đã sửa. Lưu ý: 3 báo cáo 10-01 đã được Fix Agent **áp dụng** 10-02 10:52 — xem cột Action.
 
-**Pending reports awaiting review:** 0 theo bảng trạng thái; các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+**Pending reports awaiting review:** 1 theo bảng trạng thái (Output 2026-12-11); các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
 
 **Duyệt 2026-12-11 11:55 +0700:** Julius duyệt 2 báo cáo kiểm tra lại Format và Hygiene để Kara xử lý trong write zone; chưa xác nhận đã sửa.
 
@@ -243,6 +245,7 @@
 
 | Status | Date | Type | Issues | Action |
 |---|---|---|---|---|
+| 🔍 PENDING | 12-11 | Output | 4 (0E+3W+1I) | [Báo cáo](2026-12-11_output-report.md); chờ duyệt. |
 | ✅ APPROVED | 12-11 | Format | 391 (0E+391W+0I) | [Kiểm tra lại](2026-12-11_format-recheck-report.md); chuyển Kara đối chiếu từng đích, chưa xác nhận đã sửa. |
 | ✅ APPROVED | 12-11 | Hygiene | 8 nhóm theo báo cáo 10-12 | [Kiểm tra lại](2026-12-11_hygiene-recheck-report.md); giữ dữ liệu, xác định tiến trình tạo, không tự di chuyển hay xóa. |
 | ✅ APPLIED | 12-03 | Output | 2 (0E+2W+0I) | [Báo cáo](2026-12-03_output-report.md); Kara đã sửa, Connor đối chiếu 2 WARNING; chưa chạy lại toàn bộ validator. |
@@ -503,6 +506,13 @@
 | ✅ APPLIED | 08-22 | Format | 392W | Applied 2026-08-24 — forward-ref only, archived; `archive/2026-08/` |
 | ✅ APPLIED | 08-22 | Hygiene | 2 (1E+1W) | Applied inline by Connor 08-23; report archived by Fix Agent 2026-08-24 — `archive/2026-08/` |
 ## Pending Reports
+
+### 🔍 Output Validation — 2026-12-11 (23:01)
+
+- **Report:** [2026-12-11_output-report.md](2026-12-11_output-report.md)
+- **Summary:** 4 nhóm vấn đề (0 ERROR, 3 WARNING, 1 INFO); quét cơ học 898 tệp, đọc chi tiết 18 tệp thay đổi.
+- **Actions needed:** Đối soát các nhận định thiếu điều kiện, liên kết không có đích và lỗi tiếng Việt trong báo cáo.
+- **Status:** pending
 
 ## Báo cáo kiểm tra lại đã duyệt — 2026-12-11
 

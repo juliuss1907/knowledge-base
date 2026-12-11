@@ -23,11 +23,12 @@ Long-form articles ingested from external sources (blogs, news sites, technical 
 
 ## Stats
 
-- Total: 168 files
-- By status: 167 processed, 1 unprocessed
-- By date: 1 this week, 1 this month
-- Last updated: 2026-12-06
+- Total: 169 files
+- By status: 167 processed, 2 unprocessed
+- By date: 2 this week, 2 this month
+- Last updated: 2026-12-11
 ## Items
+- [[2026-12-11_how-to-make-real-pixel-art-games-with-ai]] — How to Make Real Pixel Art Games with AI by Mopan (unprocessed)
 - [[2026-12-04_what-happens-money-plan-ai-changes-job]] — What Happens To Your Money Plan If AI Changes Your Job? (unprocessed)
 - [[2026-11-30_building-reliable-ai-agents-gemini-neon-4]] — Building Reliable AI Agents with Gemini Neon 4 (unprocessed)
 - [[2026-04-09_what-becomes-valuable-when-intelligence-is-cheap]] — What Becomes Valuable When Intelligence Is Cheap? by Houda Nait El Barj (unprocessed)

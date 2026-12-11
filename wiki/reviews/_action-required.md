@@ -184,7 +184,7 @@
 
 **Lần duyệt gần nhất:** 2 đợt — (1) 2026-09-17 08:57: 7 báo cáo (09-14→09-16). (2) 2026-10-02: 3 báo cáo 10-01 (Output/Format/Hygiene). Cả hai đều là **duyệt để xử lý**, không phải xác nhận đã sửa. Lưu ý: 3 báo cáo 10-01 đã được Fix Agent **áp dụng** 10-02 10:52 — xem cột Action.
 
-**Pending reports awaiting review:** 0 theo bảng trạng thái; các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+**Pending reports awaiting review:** 2 báo cáo kiểm tra lại ngày 2026-12-11; các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
 
 **Last updated (Hygiene 2026-12-10 23:31 +0700):** Thêm báo cáo Hygiene: 8 nhóm (4 ERROR, 4 WARNING); bộ quét có 313 phát hiện chưa gộp. Các nhóm tiếp nối báo cáo 12-09 đang chờ duyệt.
 
@@ -241,7 +241,9 @@
 
 | Status | Date | Type | Issues | Action |
 |---|---|---|---|---|
-| ✅ APPROVED | 12-03 | Output | 2 (0E+2W+0I) | [Báo cáo](2026-12-03_output-report.md); dòng được bổ sung từ mục Pending Reports và báo cáo gốc. |
+| 🔍 PENDING | 12-11 | Format | 391 (0E+391W+0I) | [Kiểm tra lại](2026-12-11_format-recheck-report.md); chưa xác minh toàn bộ đích và quy tắc. |
+| 🔍 PENDING | 12-11 | Hygiene | 8 nhóm theo báo cáo 10-12 | [Kiểm tra lại](2026-12-11_hygiene-recheck-report.md); 313 phát hiện máy chưa gộp; giữ dữ liệu. |
+| ✅ APPLIED | 12-03 | Output | 2 (0E+2W+0I) | [Báo cáo](2026-12-03_output-report.md); Kara đã sửa, Connor đối chiếu 2 WARNING; chưa chạy lại toàn bộ validator. |
 | ✅ APPROVED | 12-10 | Hygiene | 8 nhóm (4 ERROR, 4 WARNING) | [Báo cáo](2026-12-10_hygiene-report.md); giữ dữ liệu và xử lý tiến trình tạo trước. |
 | ✅ APPROVED | 12-09 | Hygiene | 8 nhóm (4 ERROR, 4 WARNING) | [Báo cáo](2026-12-09_hygiene-report.md); giữ dữ liệu và xử lý tiến trình tạo trước. |
 | ✅ APPROVED | 12-08 | Hygiene | 8 nhóm (4 ERROR, 4 WARNING) | [Báo cáo](2026-12-08_hygiene-report.md); giữ dữ liệu và xử lý tiến trình tạo trước. |
@@ -250,10 +252,10 @@
 | ✅ APPROVED | 12-09 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-12-09_format-report.md](2026-12-09_format-report.md); xác minh các liên kết chưa tìm thấy. |
 | ✅ APPROVED | 12-08 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-12-08_format-report.md](2026-12-08_format-report.md); xác minh các liên kết chưa tìm thấy. |
 | ✅ APPROVED | 12-07 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-12-07_format-report.md](2026-12-07_format-report.md); xác minh các liên kết chưa tìm thấy. |
-| ✅ APPROVED | 12-07 | Output | 4 (0E+4W+0I) | [Báo cáo](2026-12-07_output-report.md): điều kiện mô hình tài chính, human capital và ba liên kết. |
+| ✅ APPLIED | 12-07 | Output | 4 (0E+4W+0I) | [Báo cáo](2026-12-07_output-report.md): Kara đã sửa, Connor đối chiếu 4 WARNING; chưa chạy lại toàn bộ validator. |
 | ✅ APPROVED | 12-06 | Hygiene | 8 nhóm (4 ERROR, 4 WARNING) | [Báo cáo](2026-12-06_hygiene-report.md); giữ dữ liệu và xử lý tiến trình tạo trước. |
 | ✅ APPROVED | 12-06 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-12-06_format-report.md](2026-12-06_format-report.md); xác minh các liên kết chưa tìm thấy. |
-| ✅ APPROVED | 12-06 | Output | 3 (0E+3W+0I) | [Báo cáo](2026-12-06_output-report.md): giới hạn khái quát, bảo đảm handoff và định nghĩa. |
+| ✅ APPLIED | 12-06 | Output | 3 (0E+3W+0I) | [Báo cáo](2026-12-06_output-report.md): Kara đã sửa, Connor đối chiếu 3 WARNING; chưa chạy lại toàn bộ validator. |
 | ✅ APPROVED | 12-05 | Hygiene | 8 nhóm (4 ERROR, 4 WARNING) | [Báo cáo](2026-12-05_hygiene-report.md); giữ dữ liệu và xử lý tiến trình tạo trước. |
 | ✅ APPROVED | 12-05 | Format | 394 (0E+394W+0I) | Xem [wiki/reviews/2026-12-05_format-report.md](2026-12-05_format-report.md); xác minh các liên kết chưa tìm thấy. |
 | ✅ APPROVED | 12-04 | Hygiene | 8 nhóm (4 ERROR, 4 WARNING) | [Báo cáo](2026-12-04_hygiene-report.md); giữ dữ liệu và xử lý tiến trình tạo trước. |
@@ -499,6 +501,18 @@
 | ✅ APPLIED | 08-22 | Format | 392W | Applied 2026-08-24 — forward-ref only, archived; `archive/2026-08/` |
 | ✅ APPLIED | 08-22 | Hygiene | 2 (1E+1W) | Applied inline by Connor 08-23; report archived by Fix Agent 2026-08-24 — `archive/2026-08/` |
 ## Pending Reports
+
+### 🔍 Format Validation — 2026-12-11 (kiểm tra lại)
+
+- **Report:** [2026-12-11_format-recheck-report.md](2026-12-11_format-recheck-report.md)
+- **Status:** pending
+- **Summary:** 391 WARNING; 372 liên kết đơn và 19 nhóm; 0 ERROR theo bộ quét. Giảm 3 so với báo cáo 10-12.
+
+### 🔍 Hygiene Inspection — 2026-12-11 (kiểm tra lại)
+
+- **Report:** [2026-12-11_hygiene-recheck-report.md](2026-12-11_hygiene-recheck-report.md)
+- **Status:** pending
+- **Summary:** 313 phát hiện máy chưa gộp; 4 ERROR còn hiện diện. Kiểm tra bổ sung khớp các nhóm WARNING báo cáo 10-12.
  
 ### ✅ Hygiene Inspection — 2026-11-21
 
@@ -706,7 +720,7 @@
 - **Report:** [2026-12-07_output-report.md](2026-12-07_output-report.md)
 - **Summary:** Quét cơ học 893 tệp; đọc chi tiết 5 tệp mới hoặc cập nhật; 4 WARNING, 0 ERROR, 0 INFO.
 - **Actions needed:** Làm rõ điều kiện mô hình độc lập tài chính và human capital; sửa khẳng định tuyệt đối về tỷ lệ tiết kiệm; đối soát ba liên kết chưa có đích.
-- **Status:** approved — Approved by: Julius
+- **Status:** applied — Approved by: Julius; Kara sửa, Connor đối chiếu 4 WARNING ngày 2026-12-11; chưa chạy lại toàn bộ validator.
  
 ### ✅ Hygiene Inspection — 2026-12-06
 
@@ -728,7 +742,7 @@
 - **Report:** [2026-12-06_output-report.md](2026-12-06_output-report.md)
 - **Summary:** Quét cơ học 889 tệp; đọc chi tiết 6 tệp cập nhật; 3 WARNING, 0 ERROR, 0 INFO.
 - **Actions needed:** Giới hạn nhận định về model; làm rõ handoff không tự bảo đảm chính xác; bổ sung định nghĩa ba vai trò.
-- **Status:** approved — Approved by: Julius
+- **Status:** applied — Approved by: Julius; Kara sửa, Connor đối chiếu 3 WARNING ngày 2026-12-11; chưa chạy lại toàn bộ validator.
 
 ### ✅ Hygiene Inspection — 2026-12-05
 
@@ -783,7 +797,7 @@
 - **Report:** [2026-12-03_output-report.md](2026-12-03_output-report.md)
 - **Summary:** Quét cơ học 886 tệp, đọc chi tiết 4 tệp thay đổi; 2 WARNING, 0 ERROR, 0 INFO. Cả 5 vấn đề của báo cáo 12-01 đã được xử lý trong nội dung được nêu.
 - **Actions needed:** Quy thuộc hoặc kiểm chứng các khẳng định tuyệt đối về high agency và AI evals.
-- **Status:** approved — Approved by: Julius
+- **Status:** applied — Approved by: Julius; Kara sửa, Connor đối chiếu 2 WARNING ngày 2026-12-11; chưa chạy lại toàn bộ validator.
  
 
 ## Báo cáo vừa duyệt — 2026-12-03

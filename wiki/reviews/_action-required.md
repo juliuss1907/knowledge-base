@@ -247,6 +247,7 @@
 
 | Status | Date | Type | Issues | Action |
 |---|---|---|---|---|
+| 🔍 PENDING | 12-11 | Hygiene | 9 nhóm (4 ERROR, 5 WARNING) | [Báo cáo](2026-12-11_hygiene-report.md); giữ dữ liệu, xử lý tiến trình tạo trước. |
 | 🔍 PENDING | 12-11 | Format | 382 (0E+382W+0I) | Xem [wiki/reviews/2026-12-11_format-report.md](2026-12-11_format-report.md); đối chiếu từng liên kết. |
 | 🔍 PENDING | 12-11 | Output | 4 (0E+3W+1I) | [Báo cáo](2026-12-11_output-report.md); chờ duyệt. |
 | ✅ APPROVED | 12-11 | Format | 391 (0E+391W+0I) | [Kiểm tra lại](2026-12-11_format-recheck-report.md); chuyển Kara đối chiếu từng đích, chưa xác nhận đã sửa. |
@@ -509,6 +510,12 @@
 | ✅ APPLIED | 08-22 | Format | 392W | Applied 2026-08-24 — forward-ref only, archived; `archive/2026-08/` |
 | ✅ APPLIED | 08-22 | Hygiene | 2 (1E+1W) | Applied inline by Connor 08-23; report archived by Fix Agent 2026-08-24 — `archive/2026-08/` |
 ## Pending Reports
+
+### 🔍 Hygiene Inspection — 2026-12-11
+
+- **Trạng thái:** pending; 9 nhóm (4 ERROR, 5 WARNING), 315 phát hiện máy chưa gộp.
+- **Báo cáo:** [2026-12-11_hygiene-report.md](2026-12-11_hygiene-report.md).
+- Hai báo cáo kiểm tra lại chưa được whitelist; các vấn đề cũ đã duyệt chưa đồng nghĩa đã sửa. Giữ dữ liệu và xử lý tiến trình tạo trước.
 
 ### 🔍 Format Validation — 2026-12-11 (23:16)
 

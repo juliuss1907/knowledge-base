@@ -186,7 +186,9 @@
 
 **Lần duyệt gần nhất:** 2 đợt — (1) 2026-09-17 08:57: 7 báo cáo (09-14→09-16). (2) 2026-10-02: 3 báo cáo 10-01 (Output/Format/Hygiene). Cả hai đều là **duyệt để xử lý**, không phải xác nhận đã sửa. Lưu ý: 3 báo cáo 10-01 đã được Fix Agent **áp dụng** 10-02 10:52 — xem cột Action.
 
-**Pending reports awaiting review:** 2 theo bảng trạng thái (Output và Format 2026-12-11); các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+**Pending reports awaiting review:** 3 theo bảng trạng thái (Output, Format và Hygiene 2026-12-11); các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+
+**Last updated (Hygiene 2026-12-11 23:31 +0700):** 9 nhóm (4 ERROR, 5 WARNING); 315 phát hiện máy chưa gộp. Hai báo cáo kiểm tra lại chưa được whitelist; các vấn đề đã duyệt trước đó chưa được xác nhận sửa.
 
 **Duyệt 2026-12-11 11:55 +0700:** Julius duyệt 2 báo cáo kiểm tra lại Format và Hygiene để Kara xử lý trong write zone; chưa xác nhận đã sửa.
 

@@ -20,12 +20,13 @@ Video content from YouTube and other platforms.
 
 ## Stats
 
-- Total: 17 files
-- By status: 16 processed, 1 unprocessed
-- By date: 1 this week, 1 this month
-- Last updated: 2026-12-05
+- Total: 18 files
+- By status: 17 processed, 1 unprocessed
+- By date: 1 this week, 2 this month
+- Last updated: 2026-12-11
 
 ## Items
+- [[2026-12-09_harvard-giai-ma-ao-tuong-nang-suat-ai]] — Harvard Giải Mã Ảo Tưởng Năng Suất Khi Sử Dụng AI (unprocessed)
 - [[2026-12-04_stop-prompting-start-delegating]] — Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory (unprocessed)
 - [[2026-11-26_execution-is-free-how-ambitious-are-you-jason-liu]] — Execution Is Free. How Ambitious Are You? — Jason Liu, OpenAI (unprocessed)
 - [[2026-11-29_true-cost-of-ai-coding]] — The True Cost of AI Coding — Scott Tolinski, Syntax (unprocessed)

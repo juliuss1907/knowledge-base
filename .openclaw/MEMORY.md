@@ -3465,3 +3465,8 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 - Raw: `raw/articles/2026-12-11_how-to-make-real-pixel-art-games-with-ai.md`
 - Source: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
 - Status: unprocessed
+
+## 2026-12-11 — Ingested video
+- Raw: `raw/videos/2026-12-09_harvard-giai-ma-ao-tuong-nang-suat-ai.md`
+- Source: https://youtu.be/88zH4TCR1SU
+- Status: unprocessed

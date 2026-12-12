@@ -5,7 +5,9 @@ url: https://youtu.be/88zH4TCR1SU
 author: MYGA
 date_published: 2026-12-09
 date_ingested: 2026-12-11
-status: unprocessed
+status: processed
+compiled_at: 2026-12-12
+compiled_to: "[[src_harvard-giai-ma-ao-tuong-nang-suat-ai]]"
 source: YouTube
 duration: "15:01"
 video_id: 88zH4TCR1SU

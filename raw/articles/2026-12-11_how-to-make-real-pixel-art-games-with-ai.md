@@ -5,7 +5,9 @@ url: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai
 author: Mopan
 date_published: 2026-12-11
 date_ingested: 2026-12-11
-status: unprocessed
+status: processed
+compiled_at: 2026-12-12
+compiled_to: "[[src_how-to-make-real-pixel-art-games-with-ai]]"
 source: mopan.ai
 ---
 

@@ -3476,4 +3476,20 @@ Julius gửi link `https://x.com/AndrewYNg/status/2090840747738374568` (agent-re
 - Tags indexed: 24 (9 main-tags + 15 sub-tags)
 - Topics indexed: 293
 - Orphans deleted: 0
+
+## 2026-12-12 08:00:00 +07:00 — Compiled
+
+- **Raw:** [[raw/articles/2026-12-11_how-to-make-real-pixel-art-games-with-ai.md]]
+- **Source note:** [[wiki/sources/src_how-to-make-real-pixel-art-games-with-ai.md]]
+- **Concepts:** [pixel-art-production-constraints, generated-pixel-art-cleanup]
+- **Tags applied:** main=#tech, sub=[#tools, #coding, #tutorial], topic=ai-pixel-art-games
+- **Action:** created 2 concept files
+
+## 2026-12-12 08:00:00 +07:00 — Compiled
+
+- **Raw:** [[raw/videos/2026-12-09_harvard-giai-ma-ao-tuong-nang-suat-ai.md]]
+- **Source note:** [[wiki/sources/src_harvard-giai-ma-ao-tuong-nang-suat-ai.md]]
+- **Concepts:** [ai-productivity-paradox]
+- **Tags applied:** main=#ai, sub=[#research, #coding], topic=ai-engineering-productivity
+- **Action:** created 1 concept file
 - Errors: 0

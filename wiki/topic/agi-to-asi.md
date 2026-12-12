@@ -4,25 +4,22 @@ scope: topic
 parent: "[[topic]]"
 topic: agi-to-asi
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: agi-to-asi
 
 Auto-generated index of all content with topic `agi-to-asi`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (4)
 
 - [[artificial-superintelligence]] — main: #ai, sub: [#research, #strategy]
-
 - [[cognitive-industrialization]] — main: #ai, sub: [#research, #strategy]
-
 - [[multi-agent-scaling-laws]] — main: #ai, sub: [#research, #strategy]
-
 - [[recursive-self-improvement]] — main: #ai, sub: [#research, #strategy]
 
 ## Sources (1)
@@ -31,4 +28,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `agi-to-asi` yet.

@@ -4,27 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: game-theory-comeback
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: game-theory-comeback
 
 Auto-generated index of all content with topic `game-theory-comeback`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (5)
 
 - [[comeback-strategy]] — main: #productivity, sub: [#strategy, #psychology]
-
 - [[iterated-game-theory]] — main: #productivity, sub: [#strategy, #psychology, #opinion]
-
 - [[sunk-cost-fallacy]] — main: #productivity, sub: [#psychology, #strategy]
-
 - [[survival-first]] — main: #productivity, sub: [#strategy, #psychology]
-
 - [[variance-in-loss]] — main: #productivity, sub: [#strategy, #psychology]
 
 ## Sources (1)
@@ -33,4 +29,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `game-theory-comeback` yet.

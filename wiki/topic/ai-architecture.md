@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-architecture
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: ai-architecture
 
 Auto-generated index of all content with topic `ai-architecture`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
@@ -21,8 +21,8 @@ Last updated: 2026-12-11 21:03:07
 
 ## Sources (0)
 
-No sources with this topic yet.
+No sources with topic `ai-architecture` yet.
 
 ## Related topics
 
-No related topics.
+No topics share files with `ai-architecture` yet.

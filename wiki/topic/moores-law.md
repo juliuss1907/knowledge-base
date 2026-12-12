@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: moores-law
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: moores-law
 
 Auto-generated index of all content with topic `moores-law`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
@@ -21,8 +21,8 @@ Last updated: 2026-12-11 21:03:07
 
 ## Sources (0)
 
-No sources with this topic yet.
+No sources with topic `moores-law` yet.
 
 ## Related topics
 
-No related topics.
+No topics share files with `moores-law` yet.

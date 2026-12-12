@@ -4,20 +4,20 @@ scope: topic
 parent: "[[topic]]"
 topic: brain-health-habits
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: brain-health-habits
 
 Auto-generated index of all content with topic `brain-health-habits`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (0)
 
-No concepts with this topic yet.
+No concepts with topic `brain-health-habits` yet.
 
 ## Sources (1)
 
@@ -25,4 +25,4 @@ No concepts with this topic yet.
 
 ## Related topics
 
-No related topics.
+No topics share files with `brain-health-habits` yet.

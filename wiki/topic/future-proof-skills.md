@@ -4,21 +4,20 @@ scope: topic
 parent: "[[topic]]"
 topic: future-proof-skills
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: future-proof-skills
 
 Auto-generated index of all content with topic `future-proof-skills`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (2)
 
 - [[creativity-as-skill]] — main: #ai, sub: [#opinion, #psychology]
-
 - [[idea-economy]] — main: #ai, sub: [#opinion]
 
 ## Sources (1)
@@ -27,4 +26,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `future-proof-skills` yet.

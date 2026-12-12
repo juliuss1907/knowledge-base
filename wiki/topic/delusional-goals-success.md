@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: delusional-goals-success
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: delusional-goals-success
 
 Auto-generated index of all content with topic `delusional-goals-success`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
@@ -25,4 +25,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `delusional-goals-success` yet.

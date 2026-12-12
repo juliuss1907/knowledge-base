@@ -4,23 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-systems-thinking-augmentation
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: ai-systems-thinking-augmentation
 
 Auto-generated index of all content with topic `ai-systems-thinking-augmentation`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (3)
 
 - [[ai-augmented-systems-thinking]] — main: #ai, sub: [#opinion, #research]
-
 - [[ai-productivity]] — main: #ai, sub: [#tools, #opinion]
-
 - [[human-judgment-ai]] — main: #ai, sub: [#opinion, #research]
 
 ## Sources (1)
@@ -29,4 +27,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `ai-systems-thinking-augmentation` yet.

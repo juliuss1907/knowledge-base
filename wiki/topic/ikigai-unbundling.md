@@ -4,25 +4,22 @@ scope: topic
 parent: "[[topic]]"
 topic: ikigai-unbundling
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: ikigai-unbundling
 
 Auto-generated index of all content with topic `ikigai-unbundling`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (4)
 
 - [[ikigai-unbundling]] — main: #productivity, sub: [#opinion, #psychology]
-
 - [[intrinsic-motivation]] — main: #productivity, sub: [#psychology]
-
 - [[passion-economy-trap]] — main: #economic, sub: [#psychology, #opinion]
-
 - [[sacred-art]] — main: #productivity, sub: [#psychology]
 
 ## Sources (1)
@@ -31,4 +28,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `ikigai-unbundling` yet.

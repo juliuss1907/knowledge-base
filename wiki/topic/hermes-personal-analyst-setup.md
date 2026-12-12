@@ -4,27 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: hermes-personal-analyst-setup
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: hermes-personal-analyst-setup
 
 Auto-generated index of all content with topic `hermes-personal-analyst-setup`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (5)
 
 - [[ai-agent-setup-mistakes]] — main: #ai, sub: [#tools, #tutorial, #opinion]
-
 - [[hermes-persistent-memory]] — main: #ai, sub: [#tools, #automation]
-
 - [[hindsight-skill]] — main: #ai, sub: [#tools, #automation]
-
 - [[last30days-skill]] — main: #ai, sub: [#tools, #automation]
-
 - [[personal-analyst-workflow]] — main: #ai, sub: [#automation, #tools]
 
 ## Sources (1)
@@ -33,4 +29,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `hermes-personal-analyst-setup` yet.

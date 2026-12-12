@@ -4,21 +4,20 @@ scope: topic
 parent: "[[topic]]"
 topic: mental-models-art
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: mental-models-art
 
 Auto-generated index of all content with topic `mental-models-art`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (2)
 
 - [[framing-mental-model]] — main: #productivity, sub: [#research, #psychology]
-
 - [[setting-mental-model]] — main: #productivity, sub: [#research, #psychology]
 
 ## Sources (1)
@@ -27,4 +26,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `mental-models-art` yet.

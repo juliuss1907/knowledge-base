@@ -4,25 +4,22 @@ scope: topic
 parent: "[[topic]]"
 topic: evolutionary-mismatch-modern-life
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: evolutionary-mismatch-modern-life
 
 Auto-generated index of all content with topic `evolutionary-mismatch-modern-life`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (4)
 
 - [[default-mode-network]] — main: #ai, sub: [#research, #health]
-
 - [[dunbar-number]] — main: #productivity, sub: [#research, #psychology]
-
 - [[evolutionary-mismatch]] — main: #productivity, sub: [#research, #opinion]
-
 - [[hunter-gatherer-lifestyle]] — main: #productivity, sub: [#research, #health, #psychology]
 
 ## Sources (1)
@@ -31,4 +28,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `evolutionary-mismatch-modern-life` yet.

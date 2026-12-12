@@ -4,27 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: hermes-operator-builder-pattern
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: hermes-operator-builder-pattern
 
 Auto-generated index of all content with topic `hermes-operator-builder-pattern`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (5)
 
 - [[ai-tool-role-separation]] — main: #ai, sub: [#tools, #automation, #opinion]
-
 - [[claude-builder-role]] — main: #ai, sub: [#tools, #tutorial]
-
 - [[hermes-operator-role]] — main: #ai, sub: [#tools, #automation]
-
 - [[persistent-memory-ai]] — main: #ai, sub: [#tools, #automation]
-
 - [[prediction-market-dashboard]] — main: #crypto, sub: [#tools, #defi]
 
 ## Sources (1)
@@ -33,4 +29,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `hermes-operator-builder-pattern` yet.

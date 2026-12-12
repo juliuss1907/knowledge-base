@@ -4,25 +4,22 @@ scope: topic
 parent: "[[topic]]"
 topic: iatrogenics-naive-interventionism
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: iatrogenics-naive-interventionism
 
 Auto-generated index of all content with topic `iatrogenics-naive-interventionism`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (4)
 
 - [[iatrogenics]] — main: #system, sub: [#psychology, #opinion]
-
 - [[naive-interventionism]] — main: #system, sub: [#psychology, #opinion]
-
 - [[primum-non-nocere]] — main: #system, sub: [#psychology, #opinion]
-
 - [[skin-in-the-game]] — main: #system, sub: [#psychology, #opinion]
 
 ## Sources (1)
@@ -31,4 +28,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `iatrogenics-naive-interventionism` yet.

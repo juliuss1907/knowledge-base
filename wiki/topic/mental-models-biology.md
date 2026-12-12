@@ -4,27 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: mental-models-biology
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: mental-models-biology
 
 Auto-generated index of all content with topic `mental-models-biology`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (5)
 
 - [[alloying-mental-model]] — main: #productivity, sub: [#research]
-
 - [[catalysts-mental-model]] — main: #productivity, sub: [#research]
-
 - [[cooperation-mental-model]] — main: #productivity, sub: [#research, #psychology]
-
 - [[ecosystems-mental-model]] — main: #productivity, sub: [#research]
-
 - [[red-queen-effect]] — main: #productivity, sub: [#research, #psychology]
 
 ## Sources (1)
@@ -33,4 +29,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `mental-models-biology` yet.

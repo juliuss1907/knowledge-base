@@ -4,27 +4,23 @@ scope: topic
 parent: "[[topic]]"
 topic: let-them-theory-relationships
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: let-them-theory-relationships
 
 Auto-generated index of all content with topic `let-them-theory-relationships`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (5)
 
 - [[anterior-cingulate-cortex]] — main: #health, sub: [#psychology]
-
 - [[control-trap]] — main: #health, sub: [#psychology]
-
 - [[intolerance-of-uncertainty]] — main: #health, sub: [#psychology]
-
 - [[let-them-theory]] — main: #health, sub: [#psychology, #opinion]
-
 - [[stoic-dichotomy-of-control]] — main: #health, sub: [#psychology]
 
 ## Sources (1)
@@ -33,4 +29,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `let-them-theory-relationships` yet.

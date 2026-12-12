@@ -4,20 +4,20 @@ scope: topic
 parent: "[[topic]]"
 topic: loop-native-factory
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: loop-native-factory
 
 Auto-generated index of all content with topic `loop-native-factory`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (0)
 
-No concepts with this topic yet.
+No concepts with topic `loop-native-factory` yet.
 
 ## Sources (1)
 
@@ -25,4 +25,4 @@ No concepts with this topic yet.
 
 ## Related topics
 
-No related topics.
+No topics share files with `loop-native-factory` yet.

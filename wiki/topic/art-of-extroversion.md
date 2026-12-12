@@ -4,23 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: art-of-extroversion
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: art-of-extroversion
 
 Auto-generated index of all content with topic `art-of-extroversion`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (3)
 
 - [[brain-coupling]] — main: #productivity, sub: [#psychology, #research]
-
 - [[dopamine-reward-network]] — main: #productivity, sub: [#psychology, #research]
-
 - [[extroversion-as-skill]] — main: #productivity, sub: [#psychology, #tutorial]
 
 ## Sources (1)
@@ -29,4 +27,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `art-of-extroversion` yet.

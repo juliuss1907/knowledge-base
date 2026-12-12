@@ -4,21 +4,20 @@ scope: topic
 parent: "[[topic]]"
 topic: claude-power-user-system
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: claude-power-user-system
 
 Auto-generated index of all content with topic `claude-power-user-system`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (2)
 
 - [[claude-cowork]] — main: #ai, sub: [#tools, #automation]
-
 - [[socratic-prompting]] — main: #ai, sub: [#tutorial, #psychology]
 
 ## Sources (1)
@@ -27,4 +26,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `claude-power-user-system` yet.

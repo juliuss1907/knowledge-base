@@ -4,25 +4,22 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-motion-design-pipeline
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: ai-motion-design-pipeline
 
 Auto-generated index of all content with topic `ai-motion-design-pipeline`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (4)
 
 - [[closed-form-springs]] — main: #tech, sub: [#coding, #research]
-
 - [[code2video-render-loop]] — main: #ai, sub: [#coding, #tools, #system]
-
 - [[critique-loop-self-scoring]] — main: #ai, sub: [#automation, #research, #tools]
-
 - [[directors-brief]] — main: #ai, sub: [#automation, #strategy, #tools]
 
 ## Sources (1)
@@ -31,4 +28,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `ai-motion-design-pipeline` yet.

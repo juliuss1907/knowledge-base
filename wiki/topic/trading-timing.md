@@ -4,23 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: trading-timing
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: trading-timing
 
 Auto-generated index of all content with topic `trading-timing`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (3)
 
 - [[institutional-trading-cycle]] — main: #economic, sub: [#opinion]
-
 - [[positioning-before-price]] — main: #economic, sub: [#opinion]
-
 - [[timing-over-stock-picking]] — main: #economic, sub: [#opinion]
 
 ## Sources (1)
@@ -29,4 +27,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `trading-timing` yet.

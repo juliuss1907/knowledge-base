@@ -4,25 +4,22 @@ scope: topic
 parent: "[[topic]]"
 topic: mental-models-systems
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: mental-models-systems
 
 Auto-generated index of all content with topic `mental-models-systems`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (4)
 
 - [[bottlenecks-mental-model]] — main: #productivity, sub: [#research]
-
 - [[diminishing-returns-mental-model]] — main: #productivity, sub: [#research]
-
 - [[equilibrium-mental-model]] — main: #productivity, sub: [#research]
-
 - [[margin-of-safety-mental-model]] — main: #productivity, sub: [#research]
 
 ## Sources (1)
@@ -31,4 +28,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `mental-models-systems` yet.

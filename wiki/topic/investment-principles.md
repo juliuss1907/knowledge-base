@@ -4,23 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: investment-principles
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: investment-principles
 
 Auto-generated index of all content with topic `investment-principles`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (3)
 
 - [[diversification-strategy]] — main: #investment, sub: [#research]
-
 - [[five-big-forces]] — main: #investment, sub: [#research]
-
 - [[holy-grail-investing]] — main: #investment, sub: [#research]
 
 ## Sources (1)
@@ -29,4 +27,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `investment-principles` yet.

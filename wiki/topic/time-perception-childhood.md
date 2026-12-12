@@ -4,25 +4,22 @@ scope: topic
 parent: "[[topic]]"
 topic: time-perception-childhood
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: time-perception-childhood
 
 Auto-generated index of all content with topic `time-perception-childhood`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (4)
 
 - [[mindfulness-presence]] — main: #health, sub: [#psychology, #research, #tutorial]
-
 - [[oddball-effect]] — main: #health, sub: [#psychology, #research]
-
 - [[predictability-trap]] — main: #health, sub: [#psychology, #research]
-
 - [[proportional-theory-time-perception]] — main: #health, sub: [#psychology, #research]
 
 ## Sources (1)
@@ -31,4 +28,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `time-perception-childhood` yet.

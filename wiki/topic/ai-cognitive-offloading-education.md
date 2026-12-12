@@ -4,25 +4,22 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-cognitive-offloading-education
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: ai-cognitive-offloading-education
 
 Auto-generated index of all content with topic `ai-cognitive-offloading-education`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (4)
 
 - [[cognitive-offloading]] — main: #ai, sub: [#psychology, #research]
-
 - [[productive-struggle]] — main: #ai, sub: [#psychology, #research]
-
 - [[scaffolded-learning-tools]] — main: #ai, sub: [#psychology, #tools]
-
 - [[transfer-of-learning]] — main: #ai, sub: [#psychology, #research]
 
 ## Sources (1)
@@ -31,4 +28,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `ai-cognitive-offloading-education` yet.

@@ -4,23 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: github-supply-chain-attack-vs-code
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: github-supply-chain-attack-vs-code
 
 Auto-generated index of all content with topic `github-supply-chain-attack-vs-code`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (3)
 
 - [[supply-chain-attack]] — main: #tech, sub: [#hack, #tools]
-
 - [[team-pcp-hacker-group]] — main: #tech, sub: [#hack, #news]
-
 - [[vs-code-marketplace-security]] — main: #tech, sub: [#hack, #tools]
 
 ## Sources (1)
@@ -29,4 +27,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `github-supply-chain-attack-vs-code` yet.

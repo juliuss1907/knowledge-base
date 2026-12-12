@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: cloud-cost-governance
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: cloud-cost-governance
 
 Auto-generated index of all content with topic `cloud-cost-governance`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
@@ -21,8 +21,8 @@ Last updated: 2026-12-11 21:03:07
 
 ## Sources (0)
 
-No sources with this topic yet.
+No sources with topic `cloud-cost-governance` yet.
 
 ## Related topics
 
-No related topics.
+No topics share files with `cloud-cost-governance` yet.

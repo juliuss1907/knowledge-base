@@ -4,23 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-first-business
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: ai-first-business
 
 Auto-generated index of all content with topic `ai-first-business`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (3)
 
 - [[ai-first-business-model]] — main: #economic, sub: [#ai, #tools, #tutorial]
-
 - [[digital-product-flywheel]] — main: #economic, sub: [#automation, #ai, #tools]
-
 - [[personal-branding-ai]] — main: #economic, sub: [#ai, #tools, #psychology]
 
 ## Sources (1)
@@ -29,4 +27,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `ai-first-business` yet.

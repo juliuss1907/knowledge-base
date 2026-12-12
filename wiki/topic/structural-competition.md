@@ -4,25 +4,22 @@ scope: topic
 parent: "[[topic]]"
 topic: structural-competition
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: structural-competition
 
 Auto-generated index of all content with topic `structural-competition`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (4)
 
 - [[four-layer-framework]] — main: #politic, sub: [#research, #opinion]
-
 - [[industrial-scale]] — main: #politic, sub: [#research, #opinion]
-
 - [[institutional-capacity]] — main: #politic, sub: [#research, #opinion]
-
 - [[structural-competition]] — main: #politic, sub: [#research, #opinion]
 
 ## Sources (1)
@@ -31,4 +28,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `structural-competition` yet.

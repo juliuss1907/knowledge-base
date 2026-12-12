@@ -4,23 +4,21 @@ scope: topic
 parent: "[[topic]]"
 topic: attention-mechanism-foundation
 auto_generated: true
-last_updated: 2026-12-11
+last_updated: 2026-12-12
 ---
 
 # Topic: attention-mechanism-foundation
 
 Auto-generated index of all content with topic `attention-mechanism-foundation`.
 
-Last updated: 2026-12-11 21:03:07
+Last updated: 2026-12-12 21:02:28
 
 ---
 
 ## Concepts (3)
 
 - [[attention-mechanism]] — main: #ai, sub: [#research]
-
 - [[language-modeling-ai-complete]] — main: #ai, sub: [#research, #psychology]
-
 - [[transformer-architecture]] — main: #ai, sub: [#research, #coding]
 
 ## Sources (1)
@@ -29,4 +27,4 @@ Last updated: 2026-12-11 21:03:07
 
 ## Related topics
 
-No related topics.
+No topics share files with `attention-mechanism-foundation` yet.

@@ -32,7 +32,7 @@
 
 **Last updated (Output 2026-11-19 23:00):** Thêm báo cáo Output: 4 WARNING; 5 tệp ngày 11-07 được kiểm tra chi tiết. Số chờ bên dưới cần đối soát: trước lượt này ghi 53 nhưng mục Pending Reports có 60 tiêu đề, một mục thiếu trạng thái.
 
-**Last updated:** 2026-12-11 23:16 +0700 — Thêm báo cáo Format: 382 WARNING; 1.225 tệp, giảm ròng 9 WARNING so với lượt kiểm tra lại 11:48. Các mục chờ cũ có trạng thái không nhất quán cần đối soát riêng.
+**Last updated:** 2026-12-12 23:16 +0700 — Thêm báo cáo Format: 382 WARNING; 1.233 tệp, tổng không đổi so với lượt trước. Các mục chờ cũ có trạng thái không nhất quán cần đối soát riêng.
 
 **Last updated:** 2026-11-06
 
@@ -188,7 +188,7 @@
 
 **Lần duyệt gần nhất:** 2 đợt — (1) 2026-09-17 08:57: 7 báo cáo (09-14→09-16). (2) 2026-10-02: 3 báo cáo 10-01 (Output/Format/Hygiene). Cả hai đều là **duyệt để xử lý**, không phải xác nhận đã sửa. Lưu ý: 3 báo cáo 10-01 đã được Fix Agent **áp dụng** 10-02 10:52 — xem cột Action.
 
-**Pending reports awaiting review:** 4 theo hàng đợi hiện hành (Output 2026-12-12; Output, Format và Hygiene 2026-12-11); các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
+**Pending reports awaiting review:** 5 theo hàng đợi hiện hành (Output và Format 2026-12-12; Output, Format và Hygiene 2026-12-11); các mục cũ trong phần chờ có trạng thái không nhất quán và cần đối soát riêng.
 
 **Last updated (Hygiene 2026-12-11 23:31 +0700):** 9 nhóm (4 ERROR, 5 WARNING); 315 phát hiện máy chưa gộp. Hai báo cáo kiểm tra lại chưa được whitelist; các vấn đề đã duyệt trước đó chưa được xác nhận sửa.
 
@@ -251,6 +251,7 @@
 |---|---|---|---|---|
 | 🔍 PENDING | 12-12 | Output | 1 (0E+1W+0I) | [Báo cáo](2026-12-12_output-report.md); chờ duyệt. |
 | 🔍 PENDING | 12-11 | Hygiene | 9 nhóm (4 ERROR, 5 WARNING) | [Báo cáo](2026-12-11_hygiene-report.md); giữ dữ liệu, xử lý tiến trình tạo trước. |
+| 🔍 PENDING | 12-12 | Format | 382 (0E+382W+0I) | Xem [wiki/reviews/2026-12-12_format-report.md](2026-12-12_format-report.md); đối chiếu từng liên kết. |
 | 🔍 PENDING | 12-11 | Format | 382 (0E+382W+0I) | Xem [wiki/reviews/2026-12-11_format-report.md](2026-12-11_format-report.md); đối chiếu từng liên kết. |
 | 🔍 PENDING | 12-11 | Output | 4 (0E+3W+1I) | [Báo cáo](2026-12-11_output-report.md); chờ duyệt. |
 | ✅ APPROVED | 12-11 | Format | 391 (0E+391W+0I) | [Kiểm tra lại](2026-12-11_format-recheck-report.md); chuyển Kara đối chiếu từng đích, chưa xác nhận đã sửa. |
@@ -513,6 +514,12 @@
 | ✅ APPLIED | 08-22 | Format | 392W | Applied 2026-08-24 — forward-ref only, archived; `archive/2026-08/` |
 | ✅ APPLIED | 08-22 | Hygiene | 2 (1E+1W) | Applied inline by Connor 08-23; report archived by Fix Agent 2026-08-24 — `archive/2026-08/` |
 ## Pending Reports
+ 
+### 🔍 Format Validation — 2026-12-12
+
+- Báo cáo: [wiki/reviews/2026-12-12_format-report.md](2026-12-12_format-report.md).
+- 1.233 tệp; 382 WARNING, 0 ERROR, 0 INFO. Tổng không đổi so với lượt 12-11; số tệp tăng 8.
+- Ưu tiên xác minh 18 liên kết đến `[[game-theory]]` và `[[confirmation-bias]]`; không tự động sửa.
 
 ### 🔍 Output Validation — 2026-12-12 (23:01)
 

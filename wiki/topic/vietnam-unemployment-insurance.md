@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: vietnam-unemployment-insurance
 auto_generated: true
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Topic: vietnam-unemployment-insurance
 
 Auto-generated index of all content with topic `vietnam-unemployment-insurance`.
 
-Last updated: 2026-12-12 21:02:28
+Last updated: 2026-12-13 21:01:41
 
 ---
 
@@ -25,4 +25,3 @@ No concepts with topic `vietnam-unemployment-insurance` yet.
 
 ## Related topics
 
-No topics share files with `vietnam-unemployment-insurance` yet.

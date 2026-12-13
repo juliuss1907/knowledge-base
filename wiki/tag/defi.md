@@ -5,16 +5,10 @@ scope: tag
 parent: "[[tag]]"
 tag: defi
 auto_generated: true
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Tag: #defi
-
-Auto-generated index of all content tagged with `#defi`.
-
-Last updated: 2026-12-12 21:02:28
-
----
 
 ## Parent
 
@@ -25,7 +19,7 @@ Last updated: 2026-12-12 21:02:28
 - Total files: 7
 - Sources: 1
 - Concepts: 6
-- Last updated: 2026-12-12
+- Last updated: 2026-12-13
 
 ## Files with this tag
 

@@ -5,16 +5,10 @@ scope: tag
 parent: "[[tag]]"
 tag: coding
 auto_generated: true
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Tag: #coding
-
-Auto-generated index of all content tagged with `#coding`.
-
-Last updated: 2026-12-12 21:02:28
-
----
 
 ## Parent
 
@@ -25,7 +19,7 @@ Last updated: 2026-12-12 21:02:28
 - Total files: 75
 - Sources: 27
 - Concepts: 48
-- Last updated: 2026-12-12
+- Last updated: 2026-12-13
 
 ## Files with this tag
 

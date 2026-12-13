@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: claude-power-user-system
 auto_generated: true
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Topic: claude-power-user-system
 
 Auto-generated index of all content with topic `claude-power-user-system`.
 
-Last updated: 2026-12-12 21:02:28
+Last updated: 2026-12-13 21:01:41
 
 ---
 
@@ -26,4 +26,3 @@ Last updated: 2026-12-12 21:02:28
 
 ## Related topics
 
-No topics share files with `claude-power-user-system` yet.

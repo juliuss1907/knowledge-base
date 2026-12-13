@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-lab-business-model
 auto_generated: true
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Topic: ai-lab-business-model
 
 Auto-generated index of all content with topic `ai-lab-business-model`.
 
-Last updated: 2026-12-12 21:02:28
+Last updated: 2026-12-13 21:01:41
 
 ---
 
@@ -25,4 +25,3 @@ Last updated: 2026-12-12 21:02:28
 
 ## Related topics
 
-No topics share files with `ai-lab-business-model` yet.

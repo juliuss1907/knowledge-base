@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: systematic-trading-transition
 auto_generated: true
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Topic: systematic-trading-transition
 
 Auto-generated index of all content with topic `systematic-trading-transition`.
 
-Last updated: 2026-12-12 21:02:28
+Last updated: 2026-12-13 21:01:41
 
 ---
 
@@ -25,4 +25,3 @@ No concepts with topic `systematic-trading-transition` yet.
 
 ## Related topics
 
-No topics share files with `systematic-trading-transition` yet.

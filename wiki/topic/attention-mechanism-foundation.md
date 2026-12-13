@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: attention-mechanism-foundation
 auto_generated: true
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Topic: attention-mechanism-foundation
 
 Auto-generated index of all content with topic `attention-mechanism-foundation`.
 
-Last updated: 2026-12-12 21:02:28
+Last updated: 2026-12-13 21:01:41
 
 ---
 
@@ -27,4 +27,3 @@ Last updated: 2026-12-12 21:02:28
 
 ## Related topics
 
-No topics share files with `attention-mechanism-foundation` yet.

@@ -5,16 +5,10 @@ scope: tag
 parent: "[[tag]]"
 tag: politic
 auto_generated: true
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Tag: #politic
-
-Auto-generated index of all content tagged with `#politic`.
-
-Last updated: 2026-12-12 21:02:28
-
----
 
 ## Parent
 
@@ -25,7 +19,7 @@ Last updated: 2026-12-12 21:02:28
 - Total files: 21
 - Sources: 4
 - Concepts: 17
-- Last updated: 2026-12-12
+- Last updated: 2026-12-13
 
 ## Files with this tag
 

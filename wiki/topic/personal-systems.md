@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: personal-systems
 auto_generated: true
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Topic: personal-systems
 
 Auto-generated index of all content with topic `personal-systems`.
 
-Last updated: 2026-12-12 21:02:28
+Last updated: 2026-12-13 21:01:41
 
 ---
 
@@ -25,4 +25,3 @@ Last updated: 2026-12-12 21:02:28
 
 ## Related topics
 
-No topics share files with `personal-systems` yet.

@@ -5,16 +5,10 @@ scope: tag
 parent: "[[tag]]"
 tag: layer1
 auto_generated: true
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Tag: #layer1
-
-Auto-generated index of all content tagged with `#layer1`.
-
-Last updated: 2026-12-12 21:02:28
-
----
 
 ## Parent
 
@@ -25,7 +19,7 @@ Last updated: 2026-12-12 21:02:28
 - Total files: 4
 - Sources: 1
 - Concepts: 3
-- Last updated: 2026-12-12
+- Last updated: 2026-12-13
 
 ## Files with this tag
 

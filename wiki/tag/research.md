@@ -5,16 +5,10 @@ scope: tag
 parent: "[[tag]]"
 tag: research
 auto_generated: true
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Tag: #research
-
-Auto-generated index of all content tagged with `#research`.
-
-Last updated: 2026-12-12 21:02:28
-
----
 
 ## Parent
 
@@ -22,10 +16,10 @@ Last updated: 2026-12-12 21:02:28
 
 ## Stats
 
-- Total files: 326
+- Total files: 328
 - Sources: 84
-- Concepts: 242
-- Last updated: 2026-12-12
+- Concepts: 244
+- Last updated: 2026-12-13
 
 ## Files with this tag
 
@@ -240,6 +234,7 @@ Last updated: 2026-12-12 21:02:28
 - [[second-derivative-thinking]] — Second Derivative Thinking (concept, main: #economic, sub: [#opinion, #research], topic: ai-credit-cycle)
 - [[second-order-effects]] — Second-Order Effects (concept, main: #system, sub: [#research, #opinion], topic: post-systems-thinking)
 - [[self-reinforcing-systems]] — Self-Reinforcing Systems (concept, main: #economic, sub: [#research, #research], topic: system-dynamics)
+- [[self-reinforcing-systems]] — Self-Reinforcing Systems (concept, main: #economic, sub: [#research, #research], topic: system-dynamics)
 - [[semantic-memory]] — Semantic Memory (concept, main: #ai, sub: [#tools, #research], topic: agent-memory-systems)
 - [[sequence-of-returns-risk]] — Sequence-of-Returns Risk (concept, main: #investment, sub: [#research], topic: retirement-withdrawal-risk)
 - [[setting-mental-model]] — Setting (Mental Model) (concept, main: #productivity, sub: [#research, #psychology], topic: mental-models-art)
@@ -343,6 +338,7 @@ Last updated: 2026-12-12 21:02:28
 - [[technical-competence-paradox]] — Technical Competence Paradox (concept, main: #productivity, sub: [#research], topic: leader-leader-leadership)
 - [[thermodynamics]] — Thermodynamics (concept, main: #productivity, sub: [#psychology, #research], topic: mental-models)
 - [[tokenization]] — Tokenization (concept, main: #ai, sub: [#research, #tools], topic: tokenization-llm)
+- [[trading-policy-pi]] — Trading Policy (π) (concept, main: #economic, sub: [#research, #research], topic: trading-state-policy)
 - [[trading-policy-pi]] — Trading Policy (π) (concept, main: #economic, sub: [#research, #research], topic: trading-state-policy)
 - [[transfer-of-learning]] — Transfer of Learning (concept, main: #ai, sub: [#psychology, #research], topic: ai-cognitive-offloading-education)
 - [[transformer-architecture]] — Transformer Architecture (concept, main: #ai, sub: [#research, #coding], topic: attention-mechanism-foundation)

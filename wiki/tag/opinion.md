@@ -5,16 +5,10 @@ scope: tag
 parent: "[[tag]]"
 tag: opinion
 auto_generated: true
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Tag: #opinion
-
-Auto-generated index of all content tagged with `#opinion`.
-
-Last updated: 2026-12-12 21:02:28
-
----
 
 ## Parent
 
@@ -22,10 +16,10 @@ Last updated: 2026-12-12 21:02:28
 
 ## Stats
 
-- Total files: 289
+- Total files: 290
 - Sources: 104
-- Concepts: 185
-- Last updated: 2026-12-12
+- Concepts: 186
+- Last updated: 2026-12-13
 
 ## Files with this tag
 
@@ -58,6 +52,7 @@ Last updated: 2026-12-12 21:02:28
 - [[business-idiot-archetype]] — Business Idiot Archetype (concept, main: #economic, sub: [#opinion, #tools], topic: ai-business-criticism)
 - [[busywork-vs-deep-work]] — Busywork vs Deep Work (concept, main: #productivity, sub: [#psychology, #opinion], topic: pareto-principle-priorities)
 - [[career-compounding]] — Career Compounding (concept, main: #productivity, sub: [#strategy, #opinion], topic: career-strategy)
+- [[casino-culture]] — Casino Culture (concept, main: #productivity, sub: [#opinion, #opinion], topic: compounding-growth)
 - [[casino-culture]] — Casino Culture (concept, main: #productivity, sub: [#opinion, #opinion], topic: compounding-growth)
 - [[category-kings-dynamics]] — Category Kings Dynamics (concept, main: #economic, sub: [#opinion, #ai], topic: market-structure)
 - [[challenge-skills-balance]] — challenge-skills-balance (concept, main: #productivity, sub: [#psychology, #opinion], topic: procrastination-neuroscience)

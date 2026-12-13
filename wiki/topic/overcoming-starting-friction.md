@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: overcoming-starting-friction
 auto_generated: true
-last_updated: 2026-12-12
+last_updated: 2026-12-13
 ---
 
 # Topic: overcoming-starting-friction
 
 Auto-generated index of all content with topic `overcoming-starting-friction`.
 
-Last updated: 2026-12-12 21:02:28
+Last updated: 2026-12-13 21:01:41
 
 ---
 
@@ -25,4 +25,3 @@ No sources with topic `overcoming-starting-friction` yet.
 
 ## Related topics
 
-No topics share files with `overcoming-starting-friction` yet.

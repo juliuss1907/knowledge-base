@@ -5,7 +5,7 @@ scope: tag
 parent: "[[tag]]"
 tag: ai
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Tag: #ai
@@ -19,7 +19,7 @@ last_updated: 2026-12-13
 - Total files: 288
 - Sources: 80
 - Concepts: 208
-- Last updated: 2026-12-13
+- Last updated: 2026-12-14
 
 ## Files with this tag
 

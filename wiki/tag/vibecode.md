@@ -5,7 +5,7 @@ scope: tag
 parent: "[[tag]]"
 tag: vibecode
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Tag: #vibecode
@@ -19,7 +19,7 @@ last_updated: 2026-12-13
 - Total files: 18
 - Sources: 7
 - Concepts: 11
-- Last updated: 2026-12-13
+- Last updated: 2026-12-14
 
 ## Files with this tag
 

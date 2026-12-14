@@ -5,7 +5,7 @@ scope: tag
 parent: "[[tag]]"
 tag: coding
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Tag: #coding
@@ -19,7 +19,7 @@ last_updated: 2026-12-13
 - Total files: 75
 - Sources: 27
 - Concepts: 48
-- Last updated: 2026-12-13
+- Last updated: 2026-12-14
 
 ## Files with this tag
 

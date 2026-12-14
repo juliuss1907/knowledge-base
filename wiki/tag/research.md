@@ -5,7 +5,7 @@ scope: tag
 parent: "[[tag]]"
 tag: research
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Tag: #research
@@ -19,7 +19,7 @@ last_updated: 2026-12-13
 - Total files: 328
 - Sources: 84
 - Concepts: 244
-- Last updated: 2026-12-13
+- Last updated: 2026-12-14
 
 ## Files with this tag
 

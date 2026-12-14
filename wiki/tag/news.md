@@ -5,7 +5,7 @@ scope: tag
 parent: "[[tag]]"
 tag: news
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Tag: #news
@@ -19,7 +19,7 @@ last_updated: 2026-12-13
 - Total files: 16
 - Sources: 6
 - Concepts: 10
-- Last updated: 2026-12-13
+- Last updated: 2026-12-14
 
 ## Files with this tag
 

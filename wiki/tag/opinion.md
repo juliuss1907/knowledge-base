@@ -5,7 +5,7 @@ scope: tag
 parent: "[[tag]]"
 tag: opinion
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Tag: #opinion
@@ -19,7 +19,7 @@ last_updated: 2026-12-13
 - Total files: 290
 - Sources: 104
 - Concepts: 186
-- Last updated: 2026-12-13
+- Last updated: 2026-12-14
 
 ## Files with this tag
 

@@ -5,7 +5,7 @@ scope: tag
 parent: "[[tag]]"
 tag: strategy
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Tag: #strategy
@@ -19,7 +19,7 @@ last_updated: 2026-12-13
 - Total files: 44
 - Sources: 13
 - Concepts: 31
-- Last updated: 2026-12-13
+- Last updated: 2026-12-14
 
 ## Files with this tag
 

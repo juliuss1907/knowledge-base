@@ -5,7 +5,7 @@ scope: tag
 parent: "[[tag]]"
 tag: productivity
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Tag: #productivity
@@ -19,7 +19,7 @@ last_updated: 2026-12-13
 - Total files: 340
 - Sources: 101
 - Concepts: 239
-- Last updated: 2026-12-13
+- Last updated: 2026-12-14
 
 ## Files with this tag
 

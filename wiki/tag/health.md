@@ -5,7 +5,7 @@ scope: tag
 parent: "[[tag]]"
 tag: health
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Tag: #health
@@ -19,7 +19,7 @@ last_updated: 2026-12-13
 - Total files: 72
 - Sources: 19
 - Concepts: 53
-- Last updated: 2026-12-13
+- Last updated: 2026-12-14
 
 ## Files with this tag
 

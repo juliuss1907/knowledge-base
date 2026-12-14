@@ -5,7 +5,7 @@ scope: tag
 parent: "[[tag]]"
 tag: psychology
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Tag: #psychology
@@ -19,7 +19,7 @@ last_updated: 2026-12-13
 - Total files: 358
 - Sources: 101
 - Concepts: 257
-- Last updated: 2026-12-13
+- Last updated: 2026-12-14
 
 ## Files with this tag
 

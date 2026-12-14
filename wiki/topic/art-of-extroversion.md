@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: art-of-extroversion
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: art-of-extroversion
 
 Auto-generated index of all content with topic `art-of-extroversion`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -26,4 +26,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_how-to-talk-to-anyone-at-any-time]] — main: #productivity, sub: [#psychology, #tutorial]
 
 ## Related topics
-

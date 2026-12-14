@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-workflow-methodology
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: ai-workflow-methodology
 
 Auto-generated index of all content with topic `ai-workflow-methodology`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -26,4 +26,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_dan-koe-workflow-analysis-markus]] — main: #productivity, sub: [#tutorial, #ai, #automation]
 
 ## Related topics
-

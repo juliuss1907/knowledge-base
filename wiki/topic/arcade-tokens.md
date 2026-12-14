@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: arcade-tokens
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: arcade-tokens
 
 Auto-generated index of all content with topic `arcade-tokens`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -25,4 +25,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_the-most-underrated-token-type]] — main: #crypto, sub: [#defi, #tools]
 
 ## Related topics
-

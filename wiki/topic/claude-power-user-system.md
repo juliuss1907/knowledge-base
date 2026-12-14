@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: claude-power-user-system
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: claude-power-user-system
 
 Auto-generated index of all content with topic `claude-power-user-system`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -25,4 +25,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_claude-best-practices-power-user-guide]] — main: #ai, sub: [#tools, #tutorial]
 
 ## Related topics
-

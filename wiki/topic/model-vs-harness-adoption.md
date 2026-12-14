@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: model-vs-harness-adoption
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: model-vs-harness-adoption
 
 Auto-generated index of all content with topic `model-vs-harness-adoption`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -24,4 +24,3 @@ Last updated: 2026-12-13 21:01:41
 No sources with topic `model-vs-harness-adoption` yet.
 
 ## Related topics
-

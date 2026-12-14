@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: long-term-thinking
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: long-term-thinking
 
 Auto-generated index of all content with topic `long-term-thinking`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -25,4 +25,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_play-long-term-games-with-long-term-people]] — main: #productivity, sub: [#psychology, #opinion]
 
 ## Related topics
-

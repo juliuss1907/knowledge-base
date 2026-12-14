@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: digital-renaissance
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: digital-renaissance
 
 Auto-generated index of all content with topic `digital-renaissance`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -27,4 +27,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_we-are-in-the-middle-of-the-digital-renaissance]] — main: #productivity, sub: [#opinion, #psychology]
 
 ## Related topics
-

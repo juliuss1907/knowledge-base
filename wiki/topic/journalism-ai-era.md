@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: journalism-ai-era
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: journalism-ai-era
 
 Auto-generated index of all content with topic `journalism-ai-era`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -26,4 +26,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_nha-bao-lam-gi]] — main: #ai, sub: [#opinion, #news]
 
 ## Related topics
-

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: life-advice-20s
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: life-advice-20s
 
 Auto-generated index of all content with topic `life-advice-20s`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -27,4 +27,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_im-57-if-youre-in-your-20s-please-watch-this]] — main: #productivity, sub: [#psychology, #opinion]
 
 ## Related topics
-

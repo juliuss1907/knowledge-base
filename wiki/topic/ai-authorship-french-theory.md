@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-authorship-french-theory
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: ai-authorship-french-theory
 
 Auto-generated index of all content with topic `ai-authorship-french-theory`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -24,4 +24,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_this-essay-is-10-percent-ai-generated]] — main: #ai, sub: [#research, #opinion]
 
 ## Related topics
-

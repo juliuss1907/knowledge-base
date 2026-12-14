@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: neuroplasticity
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: neuroplasticity
 
 Auto-generated index of all content with topic `neuroplasticity`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -24,4 +24,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_once-you-understand-neuroplasticity]] — main: #productivity, sub: [#psychology]
 
 ## Related topics
-

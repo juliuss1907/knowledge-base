@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: mental-models-latticework
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: mental-models-latticework
 
 Auto-generated index of all content with topic `mental-models-latticework`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -27,4 +27,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_building-latticework-mental-models]] — main: #economic, sub: [#research, #psychology]
 
 ## Related topics
-

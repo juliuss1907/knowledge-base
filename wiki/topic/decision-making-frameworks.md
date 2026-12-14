@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: decision-making-frameworks
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: decision-making-frameworks
 
 Auto-generated index of all content with topic `decision-making-frameworks`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -28,4 +28,3 @@ Last updated: 2026-12-13 21:01:41
 No sources with topic `decision-making-frameworks` yet.
 
 ## Related topics
-

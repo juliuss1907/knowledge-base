@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: writing-content-system
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: writing-content-system
 
 Auto-generated index of all content with topic `writing-content-system`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -27,4 +27,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_the-writing-habit-that-saved-my-brain]] — main: #productivity, sub: [#tutorial, #tools]
 
 ## Related topics
-

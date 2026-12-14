@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: systems-thinking-cognitive-development
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: systems-thinking-cognitive-development
 
 Auto-generated index of all content with topic `systems-thinking-cognitive-development`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -28,4 +28,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_systems-thinking-rabbit-hole]] — main: #productivity, sub: [#research, #opinion]
 
 ## Related topics
-

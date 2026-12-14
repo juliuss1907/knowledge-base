@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: childhood-emotional-wounds
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: childhood-emotional-wounds
 
 Auto-generated index of all content with topic `childhood-emotional-wounds`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -25,4 +25,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_our-first-heartbreaks-were-our-parents]] — main: #health, sub: [#psychology, #opinion]
 
 ## Related topics
-

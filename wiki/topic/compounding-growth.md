@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: compounding-growth
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: compounding-growth
 
 Auto-generated index of all content with topic `compounding-growth`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -30,4 +30,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_how-some-people-become-unrecognizable]] — main: #productivity, sub: [#opinion, #tools]
 
 ## Related topics
-

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: authenticity-competition
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: authenticity-competition
 
 Auto-generated index of all content with topic `authenticity-competition`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -26,4 +26,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_you-escape-competition-by-figuring-out-who-you-are]] — main: #productivity, sub: [#psychology, #opinion]
 
 ## Related topics
-

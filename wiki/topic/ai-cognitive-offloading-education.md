@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-cognitive-offloading-education
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: ai-cognitive-offloading-education
 
 Auto-generated index of all content with topic `ai-cognitive-offloading-education`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -27,4 +27,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_cognitive-offloading-learning-ai]] — main: #ai, sub: [#psychology, #research]
 
 ## Related topics
-

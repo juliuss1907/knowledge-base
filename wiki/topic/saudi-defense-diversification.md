@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: saudi-defense-diversification
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: saudi-defense-diversification
 
 Auto-generated index of all content with topic `saudi-defense-diversification`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -24,4 +24,3 @@ Last updated: 2026-12-13 21:01:41
 No sources with topic `saudi-defense-diversification` yet.
 
 ## Related topics
-

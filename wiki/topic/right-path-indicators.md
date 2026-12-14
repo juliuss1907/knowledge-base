@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: right-path-indicators
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: right-path-indicators
 
 Auto-generated index of all content with topic `right-path-indicators`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -24,4 +24,3 @@ No concepts with topic `right-path-indicators` yet.
 - [[src_3-indicators-your-building-the-right-future]] — main: #productivity, sub: [#psychology, #opinion]
 
 ## Related topics
-

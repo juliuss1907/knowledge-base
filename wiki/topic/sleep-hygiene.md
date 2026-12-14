@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: sleep-hygiene
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: sleep-hygiene
 
 Auto-generated index of all content with topic `sleep-hygiene`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -26,4 +26,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_japanese-evening-routine-fix-sleep]] — main: #productivity, sub: [#tutorial, #health]
 
 ## Related topics
-

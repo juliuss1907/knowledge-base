@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: shared-agent-workspace
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: shared-agent-workspace
 
 Auto-generated index of all content with topic `shared-agent-workspace`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -24,4 +24,3 @@ Last updated: 2026-12-13 21:01:41
 No sources with topic `shared-agent-workspace` yet.
 
 ## Related topics
-

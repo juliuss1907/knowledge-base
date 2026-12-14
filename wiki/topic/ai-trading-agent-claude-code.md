@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-trading-agent-claude-code
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: ai-trading-agent-claude-code
 
 Auto-generated index of all content with topic `ai-trading-agent-claude-code`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -29,4 +29,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_build-ai-trading-agent-claude-code-alpaca]] — main: #tech, sub: [#tutorial, #automation, #tools]
 
 ## Related topics
-

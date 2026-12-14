@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: reality-distortion-field
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: reality-distortion-field
 
 Auto-generated index of all content with topic `reality-distortion-field`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -24,4 +24,3 @@ Last updated: 2026-12-13 21:01:41
 No sources with topic `reality-distortion-field` yet.
 
 ## Related topics
-

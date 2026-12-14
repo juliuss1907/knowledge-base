@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-frontend-design-guidance
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: ai-frontend-design-guidance
 
 Auto-generated index of all content with topic `ai-frontend-design-guidance`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -25,4 +25,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_impeccable]] — main: #tech, sub: [#tools, #coding, #vibecode]
 
 ## Related topics
-

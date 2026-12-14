@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: five-types-of-wealth
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: five-types-of-wealth
 
 Auto-generated index of all content with topic `five-types-of-wealth`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -25,4 +25,3 @@ Last updated: 2026-12-13 21:01:41
 - [[src_money-is-the-easiest-way-to-measure-your-life]] — main: #investment, sub: [#psychology, #opinion]
 
 ## Related topics
-

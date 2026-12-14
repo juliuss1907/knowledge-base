@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: talent-stack
 auto_generated: true
-last_updated: 2026-12-13
+last_updated: 2026-12-14
 ---
 
 # Topic: talent-stack
 
 Auto-generated index of all content with topic `talent-stack`.
 
-Last updated: 2026-12-13 21:01:41
+Last updated: 2026-12-14 21:00:00
 
 ---
 
@@ -24,4 +24,3 @@ Last updated: 2026-12-13 21:01:41
 No sources with topic `talent-stack` yet.
 
 ## Related topics
-

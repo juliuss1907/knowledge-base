@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-legal-personhood
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: ai-legal-personhood
 
 Auto-generated index of all content with topic `ai-legal-personhood`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
@@ -24,5 +24,3 @@ Last updated: 2026-12-14 21:00:00
 ## Sources (1)
 
 - [[src_aaron-wright-ai-agents-legal-body]] — main: #ai, sub: [#law, #tools]
-
-## Related topics

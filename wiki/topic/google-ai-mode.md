@@ -4,23 +4,17 @@ scope: topic
 parent: "[[topic]]"
 topic: google-ai-mode
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: google-ai-mode
 
 Auto-generated index of all content with topic `google-ai-mode`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
 ## Concepts (1)
 
 - [[google-ai-mode]] — main: #ai, sub: [#tools, #research]
-
-## Sources (0)
-
-No sources with topic `google-ai-mode` yet.
-
-## Related topics

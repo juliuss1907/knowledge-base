@@ -4,23 +4,17 @@ scope: topic
 parent: "[[topic]]"
 topic: tacit-knowledge
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: tacit-knowledge
 
 Auto-generated index of all content with topic `tacit-knowledge`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
 ## Concepts (1)
 
 - [[tacit-knowledge]] — main: #productivity, sub: [#psychology, #opinion]
-
-## Sources (0)
-
-No sources with topic `tacit-knowledge` yet.
-
-## Related topics

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: loop-engineering
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: loop-engineering
 
 Auto-generated index of all content with topic `loop-engineering`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
@@ -25,5 +25,3 @@ Last updated: 2026-12-14 21:00:00
 ## Sources (1)
 
 - [[src_loop-engineering-14-step-roadmap]] — main: #ai, sub: [#automation, #coding, #tutorial]
-
-## Related topics

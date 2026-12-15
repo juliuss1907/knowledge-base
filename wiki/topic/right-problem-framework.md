@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: right-problem-framework
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: right-problem-framework
 
 Auto-generated index of all content with topic `right-problem-framework`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
@@ -22,5 +22,3 @@ Last updated: 2026-12-14 21:00:00
 ## Sources (1)
 
 - [[src_bai-toan-dung-la-gi-va-cach-giai]] — main: #productivity, sub: [#psychology, #system]
-
-## Related topics

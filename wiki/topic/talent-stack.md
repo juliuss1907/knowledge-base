@@ -4,23 +4,17 @@ scope: topic
 parent: "[[topic]]"
 topic: talent-stack
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: talent-stack
 
 Auto-generated index of all content with topic `talent-stack`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
 ## Concepts (1)
 
 - [[talent-stack]] — main: #productivity, sub: [#psychology]
-
-## Sources (0)
-
-No sources with topic `talent-stack` yet.
-
-## Related topics

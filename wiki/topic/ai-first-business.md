@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-first-business
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: ai-first-business
 
 Auto-generated index of all content with topic `ai-first-business`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
@@ -24,5 +24,3 @@ Last updated: 2026-12-14 21:00:00
 ## Sources (1)
 
 - [[src_how-average-people-will-get-rich-with-ai]] — main: #economic, sub: [#tutorial, #ai, #tools]
-
-## Related topics

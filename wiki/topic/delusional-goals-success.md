@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: delusional-goals-success
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: delusional-goals-success
 
 Auto-generated index of all content with topic `delusional-goals-success`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
@@ -22,5 +22,3 @@ Last updated: 2026-12-14 21:00:00
 ## Sources (1)
 
 - [[src_delusional-goals-drive-success]] — main: #productivity, sub: [#psychology, #opinion]
-
-## Related topics

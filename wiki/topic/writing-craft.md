@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: writing-craft
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: writing-craft
 
 Auto-generated index of all content with topic `writing-craft`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
@@ -23,5 +23,3 @@ Last updated: 2026-12-14 21:00:00
 ## Sources (1)
 
 - [[src_the-golden-rule-for-becoming-a-better-writer]] — main: #productivity, sub: [#psychology, #opinion]
-
-## Related topics

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: r3-get-in-shape
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: r3-get-in-shape
 
 Auto-generated index of all content with topic `r3-get-in-shape`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
@@ -23,5 +23,3 @@ Last updated: 2026-12-14 21:00:00
 ## Sources (1)
 
 - [[src_get-in-shape-r3-notes]] — main: #health, sub: [#psychology, #system]
-
-## Related topics

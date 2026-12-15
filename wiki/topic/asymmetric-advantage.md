@@ -4,23 +4,17 @@ scope: topic
 parent: "[[topic]]"
 topic: asymmetric-advantage
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: asymmetric-advantage
 
 Auto-generated index of all content with topic `asymmetric-advantage`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
-
-## Concepts (0)
-
-No concepts with topic `asymmetric-advantage` yet.
 
 ## Sources (1)
 
 - [[src_0xhvdes-seven-ways-to-get-ahead]] — main: #productivity, sub: [#strategy, #psychology]
-
-## Related topics

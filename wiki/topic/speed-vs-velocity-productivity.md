@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: speed-vs-velocity-productivity
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: speed-vs-velocity-productivity
 
 Auto-generated index of all content with topic `speed-vs-velocity-productivity`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
@@ -23,5 +23,3 @@ Last updated: 2026-12-14 21:00:00
 ## Sources (1)
 
 - [[src_speed-velocity]] — main: #productivity, sub: [#automation, #tutorial]
-
-## Related topics

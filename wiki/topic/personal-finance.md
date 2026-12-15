@@ -4,23 +4,17 @@ scope: topic
 parent: "[[topic]]"
 topic: personal-finance
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: personal-finance
 
 Auto-generated index of all content with topic `personal-finance`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
 ## Concepts (1)
 
 - [[lifestyle-inflation]] — main: #economic, sub: [#psychology, #tutorial]
-
-## Sources (0)
-
-No sources with topic `personal-finance` yet.
-
-## Related topics

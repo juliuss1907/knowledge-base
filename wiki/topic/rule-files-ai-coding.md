@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: rule-files-ai-coding
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: rule-files-ai-coding
 
 Auto-generated index of all content with topic `rule-files-ai-coding`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
@@ -22,5 +22,3 @@ Last updated: 2026-12-14 21:00:00
 ## Sources (1)
 
 - [[src_ultimate-guide-rule-files-ai-coding]] — main: #ai, sub: [#coding, #tutorial, #tools]
-
-## Related topics

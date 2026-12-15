@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-engineering-skills
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: ai-engineering-skills
 
 Auto-generated index of all content with topic `ai-engineering-skills`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
@@ -25,5 +25,3 @@ Last updated: 2026-12-14 21:00:00
 - [[src_ai-eng-skills-map-se-fundamentals]] — main: #ai, sub: [#coding, #research]
 - [[src_ai-engineering-skills-map]] — main: #ai, sub: [#coding, #vibecode]
 - [[src_ai-skills-map-building-deploying-ai-apps]] — main: #ai, sub: [#coding, #research]
-
-## Related topics

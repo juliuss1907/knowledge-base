@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-pixel-art-games
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: ai-pixel-art-games
 
 Auto-generated index of all content with topic `ai-pixel-art-games`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
@@ -22,5 +22,3 @@ Last updated: 2026-12-14 21:00:00
 ## Sources (1)
 
 - [[src_how-to-make-real-pixel-art-games-with-ai]] — main: #tech, sub: [#tools, #coding, #tutorial]
-
-## Related topics

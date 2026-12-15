@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: steve-jobs-stanford-connecting-dots
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: steve-jobs-stanford-connecting-dots
 
 Auto-generated index of all content with topic `steve-jobs-stanford-connecting-dots`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
@@ -23,5 +23,3 @@ Last updated: 2026-12-14 21:00:00
 ## Sources (1)
 
 - [[src_steve-jobs-stanford-2005-commencement]] — main: #productivity, sub: [#psychology, #opinion]
-
-## Related topics

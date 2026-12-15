@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: gamification-design-patterns
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: gamification-design-patterns
 
 Auto-generated index of all content with topic `gamification-design-patterns`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
@@ -25,5 +25,3 @@ Last updated: 2026-12-14 21:00:00
 ## Sources (1)
 
 - [[src_gamification-app-truth]] — main: #tech, sub: [#tools, #psychology, #research]
-
-## Related topics

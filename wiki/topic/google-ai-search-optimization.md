@@ -4,23 +4,17 @@ scope: topic
 parent: "[[topic]]"
 topic: google-ai-search-optimization
 auto_generated: true
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Topic: google-ai-search-optimization
 
 Auto-generated index of all content with topic `google-ai-search-optimization`.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
-
-## Concepts (0)
-
-No concepts with topic `google-ai-search-optimization` yet.
 
 ## Sources (1)
 
 - [[src_google-generative-ai-search-guide]] — main: #ai, sub: [#tools, #research]
-
-## Related topics

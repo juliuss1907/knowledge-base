@@ -5,14 +5,14 @@ scope: tags
 parent: "[[wiki]]"
 auto_generated: false
 items_managed_by: index-agent
-last_updated: 2026-12-14
+last_updated: 2026-12-15
 ---
 
 # Tag Index
 
 Master index of all tags in the Knowledge Base.
 
-Last updated: 2026-12-14 21:00:00
+Last updated: 2026-12-15 21:00:45
 
 ---
 
@@ -30,7 +30,7 @@ Auto-generated master index of all tags used in the Knowledge Base. Tracks stati
 - Main tags: 9
 - Sub tags: 15
 - Most used: #psychology (358), #productivity (340), #research (328)
-- Last updated: 2026-12-14
+- Last updated: 2026-12-15
 ## Items
 
 ### Main Tags (Pool A)

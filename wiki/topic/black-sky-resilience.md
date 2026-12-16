@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: black-sky-resilience
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: black-sky-resilience
 
 Auto-generated index of all content with topic `black-sky-resilience`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -22,3 +22,7 @@ Last updated: 2026-12-15 21:00:45
 ## Sources (1)
 
 - [[src_what-happens-all-lights-go-out-black-sky]] — main: #system, sub: [#news, #geopolitics]
+
+## Related topics
+
+None.

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: skill-tiers-framework
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: skill-tiers-framework
 
 Auto-generated index of all content with topic `skill-tiers-framework`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -24,3 +24,7 @@ Last updated: 2026-12-15 21:00:45
 ## Sources (1)
 
 - [[src_3-tang-skill-dang-hoc]] — main: #productivity, sub: [#opinion, #psychology]
+
+## Related topics
+
+None.

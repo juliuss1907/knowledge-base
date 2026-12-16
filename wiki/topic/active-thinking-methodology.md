@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: active-thinking-methodology
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: active-thinking-methodology
 
 Auto-generated index of all content with topic `active-thinking-methodology`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -27,3 +27,7 @@ Last updated: 2026-12-15 21:00:45
 ## Sources (1)
 
 - [[src_active-vs-lazy-thinking]] — main: #productivity, sub: [#opinion, #research]
+
+## Related topics
+
+None.

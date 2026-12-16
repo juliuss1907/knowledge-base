@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: state-capacity-development
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: state-capacity-development
 
 Auto-generated index of all content with topic `state-capacity-development`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -24,3 +24,7 @@ Last updated: 2026-12-15 21:00:45
 ## Sources (1)
 
 - [[src_why-china-got-rich-and-india-didnt]] — main: #economic, sub: [#geopolitics, #opinion]
+
+## Related topics
+
+None.

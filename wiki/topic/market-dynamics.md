@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: market-dynamics
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: market-dynamics
 
 Auto-generated index of all content with topic `market-dynamics`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -19,3 +19,11 @@ Last updated: 2026-12-15 21:00:45
 
 - [[dynamic-edge-trading]] — main: #economic, sub: [#research, #opinion]
 - [[reflexivity-soros]] — main: #economic, sub: [#research, #opinion]
+
+## Sources (0)
+
+None.
+
+## Related topics
+
+None.

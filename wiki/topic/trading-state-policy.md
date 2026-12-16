@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: trading-state-policy
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: trading-state-policy
 
 Auto-generated index of all content with topic `trading-state-policy`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -23,3 +23,7 @@ Last updated: 2026-12-15 21:00:45
 ## Sources (1)
 
 - [[src_setup-is-not-an-edge]] — main: #economic, sub: [#opinion, #research]
+
+## Related topics
+
+None.

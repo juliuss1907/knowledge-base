@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: investment-principles
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: investment-principles
 
 Auto-generated index of all content with topic `investment-principles`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -24,3 +24,7 @@ Last updated: 2026-12-15 21:00:45
 ## Sources (1)
 
 - [[src_investment-principles-dalio]] — main: #investment, sub: [#opinion, #research]
+
+## Related topics
+
+None.

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: uae-opec-exit-geopolitics
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: uae-opec-exit-geopolitics
 
 Auto-generated index of all content with topic `uae-opec-exit-geopolitics`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -27,3 +27,7 @@ Last updated: 2026-12-15 21:00:45
 ## Sources (1)
 
 - [[src_uae-opec-exit-end-of-era]] — main: #economic, sub: [#research, #opinion]
+
+## Related topics
+
+None.

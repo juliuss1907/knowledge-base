@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: procrastination-nervous-system
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: procrastination-nervous-system
 
 Auto-generated index of all content with topic `procrastination-nervous-system`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -22,3 +22,7 @@ Last updated: 2026-12-15 21:00:45
 ## Sources (1)
 
 - [[src_why-you-never-start-its-not-about-motivation]] — main: #health, sub: [#psychology, #research]
+
+## Related topics
+
+None.

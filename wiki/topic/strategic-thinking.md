@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: strategic-thinking
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: strategic-thinking
 
 Auto-generated index of all content with topic `strategic-thinking`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -23,3 +23,7 @@ Last updated: 2026-12-15 21:00:45
 
 - [[src_strategy-vs-tactics-dan-koe]] — main: #productivity, sub: [#strategy, #psychology]
 - [[src_the-art-of-strategic-thinking]] — main: #productivity, sub: [#strategy, #psychology]
+
+## Related topics
+
+None.

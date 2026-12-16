@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: open-models-us-china
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: open-models-us-china
 
 Auto-generated index of all content with topic `open-models-us-china`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -25,3 +25,7 @@ Last updated: 2026-12-15 21:00:45
 
 - [[src_atom-project-american-truly-open-models]] — main: #ai, sub: [#geopolitics, #research, #opinion]
 - [[src_interconnects-ai]] — main: #ai, sub: [#opinion, #research]
+
+## Related topics
+
+None.

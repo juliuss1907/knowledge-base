@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: nuclear-deterrence
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: nuclear-deterrence
 
 Auto-generated index of all content with topic `nuclear-deterrence`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -22,3 +22,7 @@ Last updated: 2026-12-15 21:00:45
 ## Sources (1)
 
 - [[src_mutually-assured-destruction]] — main: #politic, sub: [#research, #hack]
+
+## Related topics
+
+None.

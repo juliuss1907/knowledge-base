@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: iatrogenics-naive-interventionism
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: iatrogenics-naive-interventionism
 
 Auto-generated index of all content with topic `iatrogenics-naive-interventionism`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -25,3 +25,7 @@ Last updated: 2026-12-15 21:00:45
 ## Sources (1)
 
 - [[src_iatrogenics-farnam-street]] — main: #system, sub: [#psychology, #opinion]
+
+## Related topics
+
+None.

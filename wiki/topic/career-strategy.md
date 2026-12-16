@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: career-strategy
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: career-strategy
 
 Auto-generated index of all content with topic `career-strategy`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -22,3 +22,7 @@ Last updated: 2026-12-15 21:00:45
 ## Sources (1)
 
 - [[src_long-range-career-advice]] — main: #productivity, sub: [#strategy, #opinion]
+
+## Related topics
+
+None.

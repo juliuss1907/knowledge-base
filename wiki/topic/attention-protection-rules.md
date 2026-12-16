@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: attention-protection-rules
 auto_generated: true
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # Topic: attention-protection-rules
 
 Auto-generated index of all content with topic `attention-protection-rules`.
 
-Last updated: 2026-12-15 21:00:45
+Last updated: 2026-12-16 21:01:56
 
 ---
 
@@ -23,3 +23,7 @@ Last updated: 2026-12-15 21:00:45
 ## Sources (1)
 
 - [[src_thiet-ke-quy-tac-bao-ve-su-chu-y]] — main: #productivity, sub: [#psychology, #opinion]
+
+## Related topics
+
+None.

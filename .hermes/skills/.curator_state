@@ -1,9 +1,9 @@
 {
-  "last_report_path": "/home/julius/knowledge-base/.hermes/logs/curator/20261209-040303",
-  "last_run_at": "2026-12-09T04:03:03.494174+00:00",
-  "last_run_duration_seconds": 1.127902,
-  "last_run_summary": "auto: no changes; llm: skipped (consolidation off)",
+  "last_report_path": "/home/julius/knowledge-base/.hermes/logs/curator/20261216-043831",
+  "last_run_at": "2026-12-16T04:38:31.114778+00:00",
+  "last_run_duration_seconds": 6.98299,
+  "last_run_summary": "auto: 15 archived, 1 reactivated; llm: skipped (consolidation off)",
   "last_run_summary_shown_at": "2026-06-21T03:20:16.803962+00:00",
   "paused": false,
-  "run_count": 25
+  "run_count": 26
 }

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: reputation-as-signal
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: reputation-as-signal
 
 Auto-generated index of all content with topic `reputation-as-signal`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:51
 
 ---
 
@@ -21,8 +21,3 @@ Last updated: 2026-12-16 21:01:56
 
 ## Sources (0)
 
-None.
-
-## Related topics
-
-None.

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: daily-planning-routine
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: daily-planning-routine
 
 Auto-generated index of all content with topic `daily-planning-routine`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
@@ -24,7 +24,3 @@ Last updated: 2026-12-16 21:01:56
 ## Sources (1)
 
 - [[src_daily-planning-routine-creativity-productivity]] — main: #productivity, sub: [#tutorial, #psychology, #strategy]
-
-## Related topics
-
-None.

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ui-component-library
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: ui-component-library
 
 Auto-generated index of all content with topic `ui-component-library`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
@@ -22,7 +22,3 @@ Last updated: 2026-12-16 21:01:56
 ## Sources (1)
 
 - [[src_threeui]] — main: #tech, sub: [#tools, #coding]
-
-## Related topics
-
-None.

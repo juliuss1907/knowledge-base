@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: critical-thinking-tools
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: critical-thinking-tools
 
 Auto-generated index of all content with topic `critical-thinking-tools`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
@@ -24,7 +24,3 @@ Last updated: 2026-12-16 21:01:56
 ## Sources (1)
 
 - [[src_critical-thinking-dennett]] — main: #productivity, sub: [#psychology, #research, #tutorial]
-
-## Related topics
-
-None.

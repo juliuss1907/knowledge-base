@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-token-workforce
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: ai-token-workforce
 
 Auto-generated index of all content with topic `ai-token-workforce`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
@@ -26,7 +26,3 @@ Last updated: 2026-12-16 21:01:56
 ## Sources (1)
 
 - [[src_you-just-hired-a-million-bad-employees-a16z]] — main: #ai, sub: [#opinion, #tools, #system]
-
-## Related topics
-
-None.

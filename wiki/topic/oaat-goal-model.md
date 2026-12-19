@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: oaat-goal-model
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: oaat-goal-model
 
 Auto-generated index of all content with topic `oaat-goal-model`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
@@ -22,7 +22,3 @@ Last updated: 2026-12-16 21:01:56
 ## Sources (1)
 
 - [[src_im-begging-you-to-manage-your-goals-like-this]] — main: #productivity, sub: [#psychology, #strategy]
-
-## Related topics
-
-None.

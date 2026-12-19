@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: sso-security-risks
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: sso-security-risks
 
 Auto-generated index of all content with topic `sso-security-risks`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
@@ -26,7 +26,3 @@ Last updated: 2026-12-16 21:01:56
 ## Sources (1)
 
 - [[src_dont-sign-in-with-google]] — main: #tech, sub: [#hack, #tools, #opinion]
-
-## Related topics
-
-None.

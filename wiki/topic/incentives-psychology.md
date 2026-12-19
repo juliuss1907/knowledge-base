@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: incentives-psychology
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: incentives-psychology
 
 Auto-generated index of all content with topic `incentives-psychology`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
@@ -23,7 +23,3 @@ Last updated: 2026-12-16 21:01:56
 ## Sources (1)
 
 - [[src_incentives-hidden-forces]] — main: #productivity, sub: [#research, #psychology]
-
-## Related topics
-
-None.

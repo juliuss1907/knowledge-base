@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-productivity
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: ai-productivity
 
 Auto-generated index of all content with topic `ai-productivity`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
@@ -27,7 +27,3 @@ Last updated: 2026-12-16 21:01:56
 ## Sources (1)
 
 - [[src_how-ai-productivity-fails]] — main: #ai, sub: [#tools, #automation, #opinion]
-
-## Related topics
-
-None.

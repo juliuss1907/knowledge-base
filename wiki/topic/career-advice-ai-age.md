@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: career-advice-ai-age
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: career-advice-ai-age
 
 Auto-generated index of all content with topic `career-advice-ai-age`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
@@ -26,7 +26,3 @@ Last updated: 2026-12-16 21:01:56
 
 - [[src_2026-advice]] — main: #productivity, sub: [#opinion, #psychology, #automation]
 - [[src_career-advice-age-of-ai-phil-chen]] — main: #productivity, sub: [#ai, #opinion]
-
-## Related topics
-
-None.

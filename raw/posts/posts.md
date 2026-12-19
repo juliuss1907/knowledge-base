@@ -20,11 +20,13 @@ Short-form social media posts, threads, and micro-content.
 
 ## Stats
 
-- Total: 33 files
-- By status: 33 processed, 0 unprocessed
-- By date: 6 this week, 10 this month
-- Last updated: 2026-10-04
+- Total: 35 files
+- By status: 33 processed, 2 unprocessed
+- By date: 1 this week, 2 this month
+- Last updated: 2026-12-18
 ## Items
+- [[2026-12-14_gpt-6-3-astra-builds-worlds-games-3d-films]] — GPT-6.3 Astra Builds Worlds Now: Games, 3D and Films (Full Course) by wood (@woodxbt) (unprocessed)
+- [[2026-12-13_motion-studio-millions-views-gpt63-astra]] — How to build a motion studio that makes millions of views with GPT-6.3 Astra (Full Course) by Dumble (@Y0urDumble) (unprocessed)
 - [[2026-02-03_why-you-waste-your-evenings-neuroscience]] — Why You Waste Your Evenings (The Neuroscience of Post-Work Fatigue) by Dr. Dominic Ng (@DrDominicNg) (processed)
 - [[2026-09-24_do-less]] — Do Less by Finlay (@finlayekins) (processed)
 - [[2026-09-23_alex-saint-ai-trading-bot-jev-solana]] — AI Trading Bot Build: Jev + Solana (Two Models, Twelve Words) by alex saint (processed)

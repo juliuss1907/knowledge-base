@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: mental-models-systems
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: mental-models-systems
 
 Auto-generated index of all content with topic `mental-models-systems`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
@@ -25,7 +25,3 @@ Last updated: 2026-12-16 21:01:56
 ## Sources (1)
 
 - [[src_farnam-street-mental-models-systems-thinking]] — main: #productivity, sub: [#research]
-
-## Related topics
-
-None.

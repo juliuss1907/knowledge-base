@@ -6,7 +6,9 @@ sub_tags: [coding, tools, system]
 topic: ai-motion-design-pipeline
 sources:
   - "[[src_motion-design-studio-with-opus-5-5]]"
-last_updated: 2026-10-04
+  - "[[src_motion-studio-millions-views-gpt63-astra]]"
+  - "[[src_gpt-6-3-astra-builds-worlds-games-3d-films]]"
+last_updated: 2026-12-19
 ---
 
 # Code2Video Render Loop
@@ -26,6 +28,8 @@ Code2Video render loop là pipeline tạo video bằng cách bắt model viết 
 - **Một số chi tiết quyết định chất lượng:** phải đợi `document.fonts.ready` trước khi chụp vì canvas text cần font đã tải; tuyệt đối không dùng `will-change` trên phần bị camera scale (chữ sẽ mờ); giữ thống nhất DPR giữa browser và canvas
 - **Đây là cùng nguyên tắc với render deterministic trong kỹ thuật đồ họa:** state phải suy ra được từ thời gian, không tích luỹ theo thứ tự khung hình
 
+- **Kiểm tra chuyển động:** xem lại render cùng âm thanh, ghi lỗi theo timestamp và lặp lại sau khi sửa; kết quả tự động vẫn cần người kiểm duyệt.
+
 ## Related concepts
 
 - [[closed-form-springs]]
@@ -36,5 +40,9 @@ Code2Video render loop là pipeline tạo video bằng cách bắt model viết 
 ## Sources
 
 - [[src_motion-design-studio-with-opus-5-5]]
+
+- [[src_motion-studio-millions-views-gpt63-astra]]
+
+- [[src_gpt-6-3-astra-builds-worlds-games-3d-films]]
 
 ## Notes

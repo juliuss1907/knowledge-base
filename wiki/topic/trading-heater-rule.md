@@ -4,25 +4,20 @@ scope: topic
 parent: "[[topic]]"
 topic: trading-heater-rule
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: trading-heater-rule
 
 Auto-generated index of all content with topic `trading-heater-rule`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
 ## Concepts (0)
 
-None.
 
 ## Sources (1)
 
 - [[src_after-the-heater-rule-keeps-you-alive]] — main: #economic, sub: [#opinion, #tutorial]
-
-## Related topics
-
-None.

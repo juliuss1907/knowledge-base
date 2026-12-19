@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: gemini-4-argon
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: gemini-4-argon
 
 Auto-generated index of all content with topic `gemini-4-argon`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
@@ -22,7 +22,3 @@ Last updated: 2026-12-16 21:01:56
 ## Sources (1)
 
 - [[src_gemini-4-argon-explained-in-5min]] — main: #ai, sub: [#news, #research, #strategy]
-
-## Related topics
-
-None.

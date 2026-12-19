@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: systems-thinking-types
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: systems-thinking-types
 
 Auto-generated index of all content with topic `systems-thinking-types`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
@@ -22,7 +22,3 @@ Last updated: 2026-12-16 21:01:56
 ## Sources (1)
 
 - [[src_markus-four-thinking-types]] — main: #productivity, sub: [#opinion, #psychology]
-
-## Related topics
-
-None.

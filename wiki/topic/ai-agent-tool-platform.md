@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-agent-tool-platform
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: ai-agent-tool-platform
 
 Auto-generated index of all content with topic `ai-agent-tool-platform`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
@@ -24,7 +24,3 @@ Last updated: 2026-12-16 21:01:56
 ## Sources (1)
 
 - [[src_monid-ai-agent-tool-platform]] — main: #ai, sub: [#tools, #automation]
-
-## Related topics
-
-None.

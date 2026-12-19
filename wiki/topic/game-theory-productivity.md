@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: game-theory-productivity
 auto_generated: true
-last_updated: 2026-12-16
+last_updated: 2026-12-18
 ---
 
 # Topic: game-theory-productivity
 
 Auto-generated index of all content with topic `game-theory-productivity`.
 
-Last updated: 2026-12-16 21:01:56
+Last updated: 2026-12-18 21:01:50
 
 ---
 
@@ -24,7 +24,3 @@ Last updated: 2026-12-16 21:01:56
 ## Sources (1)
 
 - [[src_max-results-minimum-effort-game-theory]] — main: #productivity, sub: [#strategy, #opinion]
-
-## Related topics
-
-None.

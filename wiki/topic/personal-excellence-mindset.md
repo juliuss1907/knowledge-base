@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: personal-excellence-mindset
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: personal-excellence-mindset
 
 Auto-generated index of all content with topic `personal-excellence-mindset`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -26,3 +26,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_ill-make-you-believe-you-can-achieve]] — main: #productivity, sub: [#psychology, #opinion]
+
+## Related topics

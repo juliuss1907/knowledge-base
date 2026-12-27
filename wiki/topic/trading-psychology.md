@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: trading-psychology
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: trading-psychology
 
 Auto-generated index of all content with topic `trading-psychology`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -29,3 +29,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_trading-brain-chemistry-ferb]] — main: #economic, sub: [#opinion, #psychology]
+
+## Related topics

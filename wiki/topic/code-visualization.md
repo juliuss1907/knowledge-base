@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: code-visualization
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: code-visualization
 
 Auto-generated index of all content with topic `code-visualization`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -21,3 +21,5 @@ Last updated: 2026-12-18 21:01:50
 
 ## Sources (0)
 
+
+## Related topics

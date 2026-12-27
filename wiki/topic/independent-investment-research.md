@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: independent-investment-research
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: independent-investment-research
 
 Auto-generated index of all content with topic `independent-investment-research`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -23,3 +23,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_an-all-too-common-investment-story]] — main: #investment, sub: [#opinion, #psychology]
+
+## Related topics

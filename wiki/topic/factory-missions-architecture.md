@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: factory-missions-architecture
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: factory-missions-architecture
 
 Auto-generated index of all content with topic `factory-missions-architecture`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -24,3 +24,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_luke-alvoeiro-multi-agent-architecture-factory]] — main: #ai, sub: [#tools, #automation]
+
+## Related topics

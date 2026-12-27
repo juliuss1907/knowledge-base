@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: ai-reflexivity-2026
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: ai-reflexivity-2026
 
 Auto-generated index of all content with topic `ai-reflexivity-2026`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -22,3 +22,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_ai-reflexivity-loop-is-same]] — main: #economic, sub: [#opinion, #tools]
+
+## Related topics

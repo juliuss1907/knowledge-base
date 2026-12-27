@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: mental-models-biology
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: mental-models-biology
 
 Auto-generated index of all content with topic `mental-models-biology`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -26,3 +26,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_farnam-street-mental-models-biology-series]] — main: #productivity, sub: [#research, #psychology]
+
+## Related topics

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: loop-native-factory
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: loop-native-factory
 
 Auto-generated index of all content with topic `loop-native-factory`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -21,3 +21,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_loop-native-factory]] — main: #ai, sub: [#tools, #vibecode, #research]
+
+## Related topics

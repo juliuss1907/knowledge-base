@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: seed-vs-machine-architecture
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: seed-vs-machine-architecture
 
 Auto-generated index of all content with topic `seed-vs-machine-architecture`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -21,3 +21,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_the-seed-and-the-machine]] — main: #ai, sub: [#vibecode, #system, #research]
+
+## Related topics

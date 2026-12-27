@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: essential-skills-2026
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: essential-skills-2026
 
 Auto-generated index of all content with topic `essential-skills-2026`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -24,3 +24,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_5-most-important-skills-2026-stoic-wisdoms]] — main: #productivity, sub: [#psychology, #opinion]
+
+## Related topics

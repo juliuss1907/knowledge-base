@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: human-value-ai-abundance
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: human-value-ai-abundance
 
 Auto-generated index of all content with topic `human-value-ai-abundance`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -21,3 +21,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_what-becomes-valuable-when-intelligence-is-cheap]] — main: #ai, sub: [#opinion, #research]
+
+## Related topics

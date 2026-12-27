@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: pstack-agent-workflow
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: pstack-agent-workflow
 
 Auto-generated index of all content with topic `pstack-agent-workflow`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -22,3 +22,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_pstack-cursor-engineer-ships-code-with-ai]] — main: #ai, sub: [#coding, #tools, #automation]
+
+## Related topics

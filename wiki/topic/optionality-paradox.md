@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: optionality-paradox
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: optionality-paradox
 
 Auto-generated index of all content with topic `optionality-paradox`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -24,3 +24,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_how-to-live-without-options]] — main: #productivity, sub: [#psychology, #opinion, #research]
+
+## Related topics

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: llm-chip-design
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: llm-chip-design
 
 Auto-generated index of all content with topic `llm-chip-design`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -23,3 +23,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_jalapeno-llms-for-chip-design]] — main: #ai, sub: [#research, #tools]
+
+## Related topics

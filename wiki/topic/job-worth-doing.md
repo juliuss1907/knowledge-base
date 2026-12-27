@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: job-worth-doing
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: job-worth-doing
 
 Auto-generated index of all content with topic `job-worth-doing`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -22,3 +22,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_markus-job-worth-doing]] — main: #productivity, sub: [#opinion]
+
+## Related topics

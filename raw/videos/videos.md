@@ -20,12 +20,13 @@ Video content from YouTube and other platforms.
 
 ## Stats
 
-- Total: 18 files
-- By status: 17 processed, 1 unprocessed
-- By date: 1 this week, 2 this month
-- Last updated: 2026-12-11
+- Total: 19 files
+- By status: 18 processed, 1 unprocessed
+- By date: 0 this week, 5 this month
+- Last updated: 2026-12-19
 
 ## Items
+- [[2026-05-26_su-vo-dao-duc-cua-ai-trong-truyen-thong-marketing]] — Sự vô đạo đức của AI (aka những kẻ đứng sau nó) trong Truyền Thông Marketing (unprocessed)
 - [[2026-12-09_harvard-giai-ma-ao-tuong-nang-suat-ai]] — Harvard Giải Mã Ảo Tưởng Năng Suất Khi Sử Dụng AI (unprocessed)
 - [[2026-12-04_stop-prompting-start-delegating]] — Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory (unprocessed)
 - [[2026-11-26_execution-is-free-how-ambitious-are-you-jason-liu]] — Execution Is Free. How Ambitious Are You? — Jason Liu, OpenAI (unprocessed)

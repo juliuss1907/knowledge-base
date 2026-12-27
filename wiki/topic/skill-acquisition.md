@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: skill-acquisition
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: skill-acquisition
 
 Auto-generated index of all content with topic `skill-acquisition`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -23,3 +23,5 @@ Last updated: 2026-12-18 21:01:50
 
 - [[src_neuroscience-of-perfect-skill-acquisition]] — main: #productivity, sub: [#psychology, #research]
 - [[src_personal-mba-generator-skill]] — main: #productivity, sub: [#tools, #psychology]
+
+## Related topics

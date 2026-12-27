@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: attention-mechanism-foundation
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: attention-mechanism-foundation
 
 Auto-generated index of all content with topic `attention-mechanism-foundation`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -24,3 +24,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_is-attention-the-essence-of-intelligence]] — main: #ai, sub: [#research, #psychology]
+
+## Related topics

@@ -20,11 +20,14 @@ Short-form social media posts, threads, and micro-content.
 
 ## Stats
 
-- Total: 35 files
-- By status: 33 processed, 2 unprocessed
-- By date: 1 this week, 2 this month
-- Last updated: 2026-12-18
+- Total: 38 files
+- By status: 36 processed, 2 unprocessed
+- By date: 2 this week, 5 this month
+- Last updated: 2026-12-26
 ## Items
+- [[2026-12-26_how-to-hand-claude-code-bigger-work]] — How to hand Claude Code bigger work (unprocessed)
+- [[2026-12-13_im-30-if-you-feel-lost-in-your-20s-read-this]] — I'm 30. If you feel lost in your 20s, read this (unprocessed)
+- [[2026-12-23_70-most-helpful-tips-and-prompts-of-2026]] — 70 of our most helpful tips and prompts of 2026 (unprocessed)
 - [[2026-12-14_gpt-6-3-astra-builds-worlds-games-3d-films]] — GPT-6.3 Astra Builds Worlds Now: Games, 3D and Films (Full Course) by wood (@woodxbt) (unprocessed)
 - [[2026-12-13_motion-studio-millions-views-gpt63-astra]] — How to build a motion studio that makes millions of views with GPT-6.3 Astra (Full Course) by Dumble (@Y0urDumble) (unprocessed)
 - [[2026-02-03_why-you-waste-your-evenings-neuroscience]] — Why You Waste Your Evenings (The Neuroscience of Post-Work Fatigue) by Dr. Dominic Ng (@DrDominicNg) (processed)

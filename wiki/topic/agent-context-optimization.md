@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: agent-context-optimization
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: agent-context-optimization
 
 Auto-generated index of all content with topic `agent-context-optimization`.
 
-Last updated: 2026-12-18 21:01:51
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -21,3 +21,5 @@ Last updated: 2026-12-18 21:01:51
 
 ## Sources (0)
 
+
+## Related topics

@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: agent-backtesting
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: agent-backtesting
 
 Auto-generated index of all content with topic `agent-backtesting`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -25,3 +25,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_introducing-backsearch-gr-inc]] — main: #ai, sub: [#tools, #research]
+
+## Related topics

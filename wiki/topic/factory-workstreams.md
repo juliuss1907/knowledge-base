@@ -4,14 +4,14 @@ scope: topic
 parent: "[[topic]]"
 topic: factory-workstreams
 auto_generated: true
-last_updated: 2026-12-18
+last_updated: 2026-12-26
 ---
 
 # Topic: factory-workstreams
 
 Auto-generated index of all content with topic `factory-workstreams`.
 
-Last updated: 2026-12-18 21:01:50
+Last updated: 2026-12-26 21:01:23
 
 ---
 
@@ -22,3 +22,5 @@ Last updated: 2026-12-18 21:01:50
 ## Sources (1)
 
 - [[src_stop-prompting-start-delegating]] — main: #ai, sub: [#tools, #automation, #coding]
+
+## Related topics
